@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T14:25:21.924Z",
+  "lastSyncedAt": "2026-12-30T14:32:41.859Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 22,
+  "totalArticles": 27,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -1099,6 +1099,258 @@
         "OS": "Windows 11 Home",
         "Connectivity": "Wi-Fi 7, Bluetooth",
         "Weight": "1.49 kg"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "lenovo-loq-15-ahp11",
+      "title": "Review Lenovo LOQ 15 AHP11: Laptop Gaming Adem dan Ngebut",
+      "productName": "Lenovo LOQ 15 AHP11",
+      "brand": "Lenovo",
+      "category": "midrange",
+      "priceIdr": 25999000,
+      "priceLabel": "~Rp 26 jt",
+      "score": 9.1,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-27",
+      "youtubeUrl": "https://www.youtube.com/watch?v=SA5jRjtpwl4",
+      "youtubeTitle": "Performa Mantap, Suhu Adem, Charging Kencang, Pengaturan Lengkap - Review Lenovo LOQ 15AHP11",
+      "image": "lenovo-loq-15-ahp11.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Lenovo LOQ 15 AHP11",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DLenovo%2520LOQ%252015%2520AHP11%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_midrange_lenovoloq15a",
+      "subId": "webapp_jagatreview_midrange_lenovoloq15a",
+      "tldr": "Lenovo LOQ 15 AHP11 seharga Rp25,9 jutaan ini menawarkan performa tangguh, suhu adem, dan pengisian daya kilat, sangat cocok untuk gamer dan kreator.",
+      "highlights": [
+        "Ditenagai prosesor AMD Ryzen 7 250 dan GPU NVIDIA GeForce RTX 5050",
+        "Sistem pendingin Hyper Chamber yang menjaga suhu CPU dan GPU tetap sangat adem",
+        "Daya tahan baterai mencapai 10 jam dengan fitur pengisian cepat 48 menit penuh",
+        "Layar 15,3 inci beresolusi WUXGA dengan refresh rate 165 Hz dan 100% sRGB",
+        "Dilengkapi garansi resmi Lenovo 2 tahun lengkap dengan ADP dan Premium Care"
+      ],
+      "pros": [
+        "Performa stabil untuk gaming berat maupun content creation kelas profesional",
+        "Suhu kerja sangat dingin dan terjaga dengan baik bahkan saat load tinggi",
+        "Fitur software Legion Space yang sangat lengkap untuk kustomisasi performa"
+      ],
+      "cons": [
+        "Konfigurasi RAM bawaan masih menggunakan single channel 16 GB",
+        "Bobot laptop tergolong cukup berat untuk mobilitas tinggi"
+      ],
+      "buyIf": "Anda mencari laptop gaming dan high performance menengah yang adem, bertenaga, serta siap untuk kerja profesional.",
+      "skipIf": "Anda mengutamakan mobilitas tinggi dengan laptop tipis dan ringan yang mudah dibawa ke mana-mana.",
+      "specs": {
+        "Processor": "AMD Ryzen 7 250",
+        "Graphics": "NVIDIA GeForce RTX 5050 Laptop GPU 8GB GDDR7",
+        "RAM": "16 GB DDR5 5600 SODIM (Upgradeable)",
+        "Storage": "512 GB SSD NVMe PCIe Gen 4",
+        "Display": "15,3 inci IPS, WUXGA, 165 Hz, 100% sRGB",
+        "Battery": "60 Wh",
+        "OS": "Windows 11 Home"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "lenovo-yoga-tab-plus-gen-2",
+      "title": "Review Lenovo Yoga Tab Plus Gen 2: Tablet Kreator Lengkap",
+      "productName": "Lenovo Yoga Tab Plus Gen 2",
+      "brand": "Lenovo",
+      "category": "flagship",
+      "priceIdr": 8500000,
+      "priceLabel": "~Rp 8,5 jt",
+      "score": 8.8,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-26",
+      "youtubeUrl": "https://www.youtube.com/watch?v=LMMFRmhKYlU",
+      "youtubeTitle": "Tablet Luar Biasa, Paket Lengkap, Harganya Gak Melambung Tinggi - Review Lenovo Yoga Tab Plus Gen 2",
+      "image": "lenovo-yoga-tab-plus-gen-2.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Lenovo Yoga Tab Plus Gen 2",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1748558956%2F41935409546&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_lenovoyogata",
+      "subId": "webapp_jagatreview_flagship_lenovoyogata",
+      "tldr": "Lenovo Yoga Tab Plus Gen 2 adalah tablet kreator lengkap dengan layar 4K, stylus, dan keyboard. Sangat worth it untuk produktivitas.",
+      "highlights": [
+        "Layar 13 inci Pure Sight Pro Display 4K dengan refresh rate 144 Hz",
+        "Ditenagai prosesor Snapdragon 8s Gen 4 yang bertenaga",
+        "Paket penjualan lengkap sudah termasuk keyboard dan Lenovo Tab Pen Pro 2",
+        "Baterai jumbo 12.700 mAh dengan dukungan fast charging 68 Watt",
+        "Dilengkapi fitur AI interaktif seperti Lenovo Qira Live Mode dan AI Vision"
+      ],
+      "pros": [
+        "Paket penjualan sangat lengkap termasuk stylus dan keyboard kokoh",
+        "Kualitas layar sangat tajam dengan refresh rate tinggi",
+        "Performa tangguh untuk multitasking dan kreator konten"
+      ],
+      "cons": [
+        "Tidak ada screen protector bawaan dalam paket penjualan",
+        "Rating ketahanan air masih sebatas IP52"
+      ],
+      "buyIf": "Anda seorang kreator konten atau profesional yang membutuhkan tablet lengkap dengan keyboard dan stylus untuk produktivitas harian.",
+      "skipIf": "Anda mencari tablet kecil yang sangat ringkas untuk dibawa-bawa atau hanya untuk kebutuhan gaming kasual.",
+      "specs": {
+        "Display": "13 inch Pure Sight Pro 4K, 144 Hz",
+        "Processor": "Snapdragon 8s Gen 4",
+        "Battery": "12700 mAh with 68W charging",
+        "Stylus": "Lenovo Tab Pen Pro 2",
+        "OS": "Android"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "lenovo-thinkstation-pgx",
+      "title": "Lenovo ThinkStation PGX: Server AI Lokal Mungil & Irit",
+      "productName": "Lenovo ThinkStation PGX",
+      "brand": "Lenovo",
+      "category": "flagship",
+      "priceIdr": 45000000,
+      "priceLabel": "~Rp 45 jt",
+      "score": 9,
+      "verdictBadge": "Server AI Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-25",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6nqV4zV2jWY",
+      "youtubeTitle": "Server AI Powerful tapi Mungil dan Irit Daya: Review Lenovo ThinkStation PGX",
+      "image": "lenovo-thinkstation-pgx.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Lenovo ThinkStation PGX",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DLenovo%2520ThinkStation%2520PGX%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_lenovothinks",
+      "subId": "webapp_jagatreview_flagship_lenovothinks",
+      "tldr": "Lenovo ThinkStation PGX adalah server AI lokal mungil bertenaga Nvidia dengan RAM 128 GB dan daya rendah, cocok untuk enterprise yang mengutamakan privasi data.",
+      "highlights": [
+        "Ditenagai chip Nvidia GB10 dengan arsitektur Blackwell dan CPU 20-core ARM.",
+        "Dibekali memori terpadu 128 GB LPDD5X untuk menangani model AI berparameter besar secara lokal.",
+        "Desain bodi sangat mungil (Small Form Factor) yang hemat tempat di atas meja kerja.",
+        "Konsumsi daya sangat irit di kisaran 140 hingga 188 watt pada beban kerja penuh.",
+        "Mendukung sistem stackable untuk menggabungkan beberapa unit demi performa AI yang lebih masif."
+      ],
+      "pros": [
+        "Kapasitas RAM besar 128 GB yang bisa diakses bersamaan oleh CPU dan GPU secara dinamis.",
+        "Keamanan data terjamin karena pemrosesan AI dilakukan secara offline tanpa bocor ke internet.",
+        "Sangat hemat daya dibandingkan server AI konvensional atau penggunaan discrete GPU daya tinggi."
+      ],
+      "cons": [
+        "Opsi upgrade terbatas dan hanya bisa mengganti komponen SSD M.2 NVMe.",
+        "Menggunakan sistem operasi khusus berbasis Linux Ubuntu (Nvidia DGX OS).",
+        "Waktu respon model AI lokal terkadang lebih lambat dibanding layanan cloud online."
+      ],
+      "buyIf": "Perusahaan atau profesional yang membutuhkan server AI lokal berkapasitas besar untuk menjaga keamanan data tanpa langganan bulanan.",
+      "skipIf": "Anda mencari komputer desktop harian berbasis Windows untuk produktivitas umum atau gaming konvensional.",
+      "specs": {
+        "SoC": "Nvidia GB10 Grace Blackwell Super Chip",
+        "CPU": "20-core ARM (10 Performance + 10 Efficient cores)",
+        "GPU": "Nvidia Blackwell Architecture (6144 CUDA Cores)",
+        "RAM": "128 GB LPDD5X 8533 MHz Unified Memory",
+        "Storage": "1 TB SSD M.2 2242 NVMe PCIe Gen4 (Upgradeable to 4 TB)",
+        "Operating System": "Nvidia DGX OS (Ubuntu Linux base)",
+        "Connectivity": "Wi-Fi 7, Bluetooth 5.3, 10Gbps Ethernet, QSFP ports",
+        "Dimensions": "15 x 15 x 5.05 cm",
+        "Weight": "1.22 kg (Unit only)"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "acer-predator-atlas-8",
+      "title": "Review Acer Predator Atlas 8: Handheld Gaming Kencang",
+      "productName": "Acer Predator Atlas 8",
+      "brand": "Acer",
+      "category": "flagship",
+      "priceIdr": 34999000,
+      "priceLabel": "~Rp 35 jt",
+      "score": 9.1,
+      "verdictBadge": "Handheld Gaming Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-21",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8d_ivYIk8nU",
+      "youtubeTitle": "Handheld Gaming Premium Terkencang dari Acer! Review Acer Predator Atlas 8",
+      "image": "acer-predator-atlas-8.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Acer Predator Atlas 8",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Facer.official.id&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_acerpredator",
+      "subId": "webapp_jagatreview_flagship_acerpredator",
+      "tldr": "Acer Predator Atlas 8 adalah handheld gaming PC premium berperforma tinggi dengan Intel Arc G3 Extreme, RAM 24GB, dan layar 120Hz.",
+      "highlights": [
+        "Ditenagai CPU Intel Arc G3 Extreme dengan 14 core dan GPU Intel Arc B390.",
+        "Dilengkapi RAM 24GB LPDDR5X dan SSD NVMe PCIe Gen 4 berkapasitas 1 TB.",
+        "Layar 8 inci WUXGA dengan refresh rate 120Hz dan dukungan touch screen.",
+        "Menggunakan TMR joystick yang akurat serta trigger hall effect dengan mode ganda.",
+        "Paket penjualan lengkap dengan garansi resmi predator protection hingga 5 tahun."
+      ],
+      "pros": [
+        "Performa CPU dan grafis sangat kencang untuk melibas game triple-A di resolusi Full HD.",
+        "Kualitas build mewah dengan ergonomi grip yang nyaman serta pendingin efektif.",
+        "Fitur kontrol lengkap termasuk tombol makro, TMR joystick, dan trigger dapat diubah."
+      ],
+      "cons": [
+        "Harga jual tergolong tinggi di kelasnya.",
+        "Daya tahan baterai saat bermain game berat memerlukan pengaturan endurance mode."
+      ],
+      "buyIf": "Anda mencari handheld gaming kelas premium dengan performa paling kencang dan fitur lengkap tanpa kompromi.",
+      "skipIf": "Anda memiliki anggaran terbatas atau mencari handheld gaming yang lebih ramah di kantong.",
+      "specs": {
+        "Processor": "Intel Arc G3 Extreme Processor",
+        "Graphics": "Intel Arc B390 GPU",
+        "RAM": "24 GB LPDDR5X 7467 dual channel",
+        "Storage": "1 TB SSD M.2 NVMe PCIe Gen 4",
+        "Display": "8 inci IPS WUXGA 120Hz touch screen",
+        "Operating System": "Windows 11 Home",
+        "Battery": "80 Wh",
+        "Connectivity": "Intel Killer Wi-Fi 7, Bluetooth"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "oppo-find-x10",
+      "title": "Review OPPO Find X10: Flagship Kompak Berbaterai Monster",
+      "productName": "OPPO Find X10",
+      "brand": "OPPO",
+      "category": "flagship",
+      "priceIdr": 20999000,
+      "priceLabel": "~Rp 21 jt",
+      "score": 9.1,
+      "verdictBadge": "Flagship Kompak Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-20",
+      "youtubeUrl": "https://www.youtube.com/watch?v=86p-lZtR_VE",
+      "youtubeTitle": "Dimensity 9600M, Dual Hasselblad 200MP, Baterai 8000 mAh: Review OPPO Find X10, Ternyata Gak Mahal?",
+      "image": "oppo-find-x10.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: OPPO Find X10",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DOPPO%2520Find%2520X10%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_oppofindx10",
+      "subId": "webapp_jagatreview_flagship_oppofindx10",
+      "tldr": "OPPO Find X10 hadir seharga Rp20,9 juta, menawarkan kamera Hasselblad 200MP, baterai silikon karbon 8000 mAh, dan performa gahar untuk kreator.",
+      "highlights": [
+        "Kamera utama dan telefoto menggunakan sensor 200MP hasil kolaborasi dengan Hasselblad.",
+        "Baterai silikon karbon raksasa berkapasitas 8000 mAh dengan daya tahan luar biasa.",
+        "Ditenagai chipset MediaTek Dimensity 9600M dengan RAM 12 GB dan storage 512 GB.",
+        "Layar AMOLED LTPO 6,59 inci dengan refresh rate adaptif hingga 144 Hz.",
+        "Mendukung perekaman video Open Gate, Dolby Vision, dan berbagai fitur AI canggih di ColorOS 17."
+      ],
+      "pros": [
+        "Daya tahan baterai sangat awet untuk kelas smartphone flagship.",
+        "Kualitas kamera konsisten dengan warna natural ala True to Life Hasselblad.",
+        "Bodi relatif kompak dan kokoh dengan sertifikasi IP69 yang tahan air dan debu."
+      ],
+      "cons": [
+        "Video low light pada 30 fps terkadang masih terasa kurang stabil.",
+        "Jarak fokus minimum kamera telefoto tidak bisa terlalu dekat sebagai makro."
+      ],
+      "buyIf": "Anda mencari smartphone flagship kompak dengan kamera berkelas profesional dan baterai sangat awet.",
+      "skipIf": "Anda mengharapkan fleksibilitas jarak fokus makro telefoto yang sangat dekat tanpa kendala.",
+      "specs": {
+        "SoC": "MediaTek Dimensity 9600M",
+        "Display": "AMOLED 6.59 inci, 144Hz LTPO",
+        "RAM/Storage": "12GB / 512GB",
+        "Main Camera": "200MP Utama OIS + 50MP Ultrawide + 200MP Periscope Telephoto",
+        "Front Camera": "50MP",
+        "Battery": "8000 mAh, 80W SuperVOOC",
+        "OS": "ColorOS 17 berbasis Android"
       },
       "featured": false,
       "status": "publish"

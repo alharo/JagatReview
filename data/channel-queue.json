@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-30T14:25:20.158Z",
-  "lastResult": "published:hp-omnibook-3-14-hv0037au",
+  "lastRunAt": "2026-12-30T14:32:39.740Z",
+  "lastResult": "published:5 (lenovo-loq-15-ahp11...)",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -27,7 +27,12 @@
     "JOdVSdZ-3Fo",
     "rFPdG-F7bsA",
     "qNqVECxLZEs",
-    "1e_PbxpM0uI"
+    "1e_PbxpM0uI",
+    "SA5jRjtpwl4",
+    "LMMFRmhKYlU",
+    "6nqV4zV2jWY",
+    "8d_ivYIk8nU",
+    "86p-lZtR_VE"
   ],
   "skipped": [
     {
@@ -77,9 +82,79 @@
       "title": "Performa MediaTek 9600 Pro! Sekencang Apa? Beneran Monster Flagship 2027?",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-30T13:47:33.337Z"
+    },
+    {
+      "videoId": "DzQ45KL3rFI",
+      "title": "10 Jawaban Polytron - Pembuktian Durabilitas dan Kualitas Kulkas & Mesin Cuci!",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-30T14:31:37.552Z"
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-30T14:32:39.740Z",
+      "trigger": "workflow_dispatch",
+      "runId": "52769604225",
+      "batchTarget": 5,
+      "status": "published",
+      "publishedCount": 5,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "lenovo-loq-15-ahp11",
+          "productName": "Lenovo LOQ 15 AHP11",
+          "videoId": "SA5jRjtpwl4",
+          "videoDate": "2026-11-27",
+          "category": "midrange",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "lenovo-yoga-tab-plus-gen-2",
+          "productName": "Lenovo Yoga Tab Plus Gen 2",
+          "videoId": "LMMFRmhKYlU",
+          "videoDate": "2026-11-26",
+          "category": "flagship",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        },
+        {
+          "slug": "lenovo-thinkstation-pgx",
+          "productName": "Lenovo ThinkStation PGX",
+          "videoId": "6nqV4zV2jWY",
+          "videoDate": "2026-11-25",
+          "category": "flagship",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "acer-predator-atlas-8",
+          "productName": "Acer Predator Atlas 8",
+          "videoId": "8d_ivYIk8nU",
+          "videoDate": "2026-11-21",
+          "category": "flagship",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        },
+        {
+          "slug": "oppo-find-x10",
+          "productName": "OPPO Find X10",
+          "videoId": "86p-lZtR_VE",
+          "videoDate": "2026-11-20",
+          "category": "flagship",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "DzQ45KL3rFI",
+          "title": "10 Jawaban Polytron - Pembuktian Durabilitas dan Kualitas Kulkas & Mesin Cuci!",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "5 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-30T14:25:20.158Z",
       "trigger": "cron",
@@ -648,29 +723,29 @@
     {
       "videoId": "SA5jRjtpwl4",
       "title": "Performa Mantap, Suhu Adem, Charging Kencang, Pengaturan Lengkap - Review Lenovo LOQ 15AHP11",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-27",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 992,
-      "description": ""
+      "description": "Despite its name, this laptop is truly a surprise. Its specs are solid, featuring a fast AMD Ryzen 7 250 processor with 8 cores and 16 threads. The GPU is also state-of-the-art, using an NVIDIA GeForce RTX 5050 Laptop GPU with 8 GB of VRAM. Performance is certainly impressive. But the temperature is kept super cool! The battery lasts for 10 hours of work, but it only takes 48 minutes to fully charge! Plus, the performance settings are incredibly comprehensive in the Legion Space software!\n\nHost: Dedy Irvan\nEditor: Nyoman Agil P.S.\nScript: Rifqi S\nTesting: Robin\n\nTimestamp\n00:00 - Opening\n01:14 - Main Specifications\n02:28 - Body, Material & Design\n02:49 - Dimensions & Weight\n03:08 - Display\n03:56 - Camera, Microphone & Audio\n05:16 - Connectors\n05:45 - Keyboard & Touchpad\n06:15 - Cooling System\n06:24 - Performance Aspects\n06:50 - Performance Consistency - Cinebench R23 Stability Test\n07:36 - Content Creation Test\n08:51 - 3DMark\n09:07 - Gaming Test\n12:22 - Storage Test\n12:34 - Battery Test\n13:53 - Price, Sales Package & Warranty\n14:39 - Things to Note\n15:01 - Points Interesting\n15:52 - Conclusion"
     },
     {
       "videoId": "LMMFRmhKYlU",
       "title": "Tablet Luar Biasa, Paket Lengkap, Harganya Gak Melambung Tinggi - Review Lenovo Yoga Tab Plus Gen 2",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-26",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1391,
-      "description": ""
+      "description": "This Lenovo tablet still offers a complete package at a very reasonable price: the Yoga Tab Plus Gen 2! The package includes the Tab Pen Pro Gen 2 and a very solid keyboard. It offers fast performance, a great display, a large battery, and much more. It could even help you earn some money!\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nProofreading: Dzaky Alwan\nEditing: Restu Ardiansyah\n\nPurchase Links:\nJabodetabek\nhttps://id.shp.ee/iM1HeAee\nhttps://id.shp.ee/KFWd5CfP\nhttps://id.shp.ee/Ao15xtsq\nhttps://id.shp.ee/7Hfaf7cj\nhttps://id.shp.ee/Uuvo1azM\nhttps://id.shp.ee/MJ3Retyp\n\nSurabaya and Malang\nhttps://id.shp.ee/sEfg57Dt\nhttps://id.shp.ee/To3jdman\n\nBali\nhttps://id.shp.ee/xUzYmwZ5\n\nYogyakarta\nhttps://id.shp.ee/FPKEgkSV\n\nBandung\nhttps://id.shp.ee/vzMFBYVV\n\nTimestamp:\n00:00 Opening\n00:54 Lenovo Yoga Tab Plus Gen 2\n01:18 Sales Package\n01:58 Design\n03:33 Display\n05:20 Camera\n06:06 Specifications\n07:33 OS\n10:02 Supporting Accessories\n12:44 Benchmark Results\n13:40 Gaming Testing\n15:37 Camera Testing\n17:08 Battery Life\n18:32 Miscellaneous Testing\n18:55 Price\n19:49 Things to Note\n20:58 Interesting Points\n22:07 Closing"
     },
     {
       "videoId": "6nqV4zV2jWY",
       "title": "Server AI Powerful tapi Mungil dan Irit Daya: Review Lenovo ThinkStation PGX",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-25",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1648,
-      "description": ""
+      "description": "Who says AI servers have to be bulky and power-hungry? This AI server, powered by the NVIDIA GB10 chip, is smaller than a Mini-ITX desktop PC. Its power consumption isn't even 200 watts. But interestingly, it can handle a 125 billion-capacity AI model thanks to its built-in 128 GB of memory. Not fast enough? Just add another unit to boost its AI capabilities.\n\n#Lenovo #ThinkStation #NVIDIA #DGXSpark\n\nHost: Dedy Irvan\nScript: Gatot Tri YUWONO\nTesting: Ihsan\nEditor: Deden\n\nTimestamp:\n00:00 Opening\n00:41 Lenovo ThinkStation PGX\n01:05 Specifications\n02:51 Body\n03:39 Connectors\n04:41 Cooling System\n04:52 User Experience\n08:13 User Experience - RAM Usage\n09:20 User Experience - Power Consumption\n09:44 Performance Aspects\n09:49 GeekBench 6\n10:14 Sable Diffusion XL\n10:35 Blender\n10:51 Handbrake\n11:13 ThinkStation PGX VS Online AI Model\n12:44 Operating Temperature\n13:05 SSD Test\n13:25 Electricity Cost\n14:14 Price, Warranty, & Purchase Bonus\n14:27 Podcast with Think.ID\n23:33 Things to Note\n24:48 Points of Interest\n25:24 Closing & Conclusion"
     },
     {
       "videoId": "DzQ45KL3rFI",
@@ -684,20 +759,20 @@
     {
       "videoId": "8d_ivYIk8nU",
       "title": "Handheld Gaming Premium Terkencang dari Acer! Review Acer Predator Atlas 8",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-21",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1529,
-      "description": ""
+      "description": "The long-awaited thing has finally arrived! This is a premium gaming handheld from Acer. Its performance is super fast, because it uses the latest special Handheld processor from Intel, the Intel Arc G3 Extreme. The IGP is also fast, using the Intel Arc B399 which already supports various latest AI technologies such as XeSS Super Sampling, and XeSS Frame Generation. The RAM is generous, 24GB LPDDR5. Storage is also spacious at 1 TB. 8\" WUXGA 120Hz display. The joystick is fun, using a precise TMR joystick. The trigger uses a Hall Effect with two usage modes.\n\nHost: Dedy Irvan & Rifqi S\nScript: Rifqi S\nTesting: Hasfi\nEditor: Dian Syarifudin\n\nProduct Purchase Link: https://store.acer.com/en-id/predator...\n\nOfficial Acer Store Link:\nBlibli OS: https://www.blibli.com/merchant/acer-...\nShopee OS: https://shopee.co.id/acer.official.id\nTokopedia OS: https://www.tokopedia.com/acer-indonesia\nLazada OS: https://www.lazada.co.id/shop/acer\nAku Laku OS: https://ec-mall.akulaku.com/ec-basic/...\nTikTok Shop https://vt.tiktok.com/ZSbUYVU93/?page...\nAcer estore: https://store.acer.com/en-id/\n\nHashtags:\n#PredatorAtlas8 #PCReimagined #PredatorGamingIndonesia #Intelgaming #IntelArc #PCGamePass\n\n00:00 - Opening\n01:15 - Main Specifications\n02:55 - Body, Materials & Design\n03:24 - Dimensions and Weight\n03:42 - Display\n04:27 - Microphone and Audio\n05:21 - Connectors and Buttons\n05:50 - Controller\n07:43 - Cooling System\n08:08 - PredatorSense Software\n09:03 - Performance Consistency - Cinebench R23\n11:15 - 3DMark\n12:20 - Gaming Testing - Cyberpunk 2077 Internal Benchmark\n13:08 - Testing Gaming\n17:19 - Content Creation Test\n18:48 - Storage Test\n19:02 - Battery Test\n20:53 - Price, Sales Package, Warranty & Promos\n22:27 - Things to Note\n22:54 - Interesting Points\n24:26 - Conclusion"
     },
     {
       "videoId": "86p-lZtR_VE",
       "title": "Dimensity 9600M, Dual Hasselblad 200MP, Baterai 8000 mAh: Review OPPO Find X10, Ternyata Gak Mahal?",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-20",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1859,
-      "description": ""
+      "description": "It turns out the OPPO Find X10 isn't as expensive as we thought. At 20 million Rupiah, it's an attractive flagship smartphone for a late 2026 release.\nIt features a Dimensity 9600 SoC, 512GB of storage, dual 200MP cameras for the main and telephoto lenses, an 8000mAh battery, a 144Hz AMOLED display, and more.\nHowever, this product isn't perfect; there are some important points to consider in this video.\n\nProduct purchase information:\nShopee:\nhttps://shopee.co.id/universal-link/m...\n\nblibli\nhttps://www.blibli.com/p/hanya-uang-m...\n\nTimestamp\n00:00 What's interesting?\n00:46 About the OPPO Find X10 Series\n01:27 Sales Package\n01:40 Design and Speakers\n03:32 Display\n05:00 Camera\n06:35 New Camera Features\n08:08 Internal Specifications\n10:07 OS - ColorOS 17\n12:20 Benchmark Testing\n13:32 Gaming Testing\n14:43 Camera Testing\n26:20 Battery and Charging Testing\n27:18 Miscellaneous Testing\n27:30 Price\n28:02 Things to Note\n28:39 Interesting Points\n29:16 Conclusion\n\nHost: Dedy Irvan, Chrissanto Ukardi\nScript: Chrissanto Ukardi\nTester: Hashfi Falevi\nBRoll: Restu\nEditor: Nyoman Agil P.S."
     },
     {
       "videoId": "A5oumqhScdQ",
