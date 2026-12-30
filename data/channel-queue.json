@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-30T16:24:30.990Z",
-  "lastResult": "published:acer-google-book-14",
+  "lastRunAt": "2026-12-30T17:44:27.170Z",
+  "lastResult": "published:vivo-v80",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -34,7 +34,8 @@
     "8d_ivYIk8nU",
     "86p-lZtR_VE",
     "A5oumqhScdQ",
-    "Im1PPefauRk"
+    "Im1PPefauRk",
+    "NWID92DnPhY"
   ],
   "skipped": [
     {
@@ -93,6 +94,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-30T17:44:27.170Z",
+      "trigger": "cron",
+      "runId": "52801761433",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "vivo-v80",
+          "productName": "vivo V80",
+          "videoId": "NWID92DnPhY",
+          "videoDate": "2026-11-17",
+          "category": "smartphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T16:24:30.990Z",
       "trigger": "cron",
@@ -841,11 +864,11 @@
     {
       "videoId": "NWID92DnPhY",
       "title": "Review vivo V80 | Baterai 7200 mAh, 4K60 Stabil, Triple ZEISS Camera System, Makin Mirip Flagship?",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-17",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1565,
-      "description": ""
+      "description": "The vivo V80, vivo's latest mid-range smartphone for late 2026.\nIt features a new design, continues its collaboration with ZEISS, features an autofocus front camera, and a large 7200 mAh battery in a compact body.\nPlus, it comes with ORIGIN OS 7 and Android 17.\nWhat's new? Who is the vivo V80 suitable for? Check out our review.\n\nHost: Dedy Irvan, Chrissanto Ukardi\nScript: Chrissanto Ukardi\nTester: Robinsyah\nEditor: Nyoman Agil P.S.\n\n00:00 vivo V80\n00:31 vivo V80 Series: What's new?\n01:25 Sales Package\n01:43 Design\n02:49 Side View\n03:09 Speakers\n03:31 Display\n05:18 Camera\n06:50 Internal Specifications\n08:09 OS - Origin OS 7\n09:30 Benchmark Testing\n10:31 Gaming Testing\n11:46 Camera Testing\n21:02 Battery Testing\n21:48 Miscellaneous Testing\n22:16 Price\n23:46 Things to Note\n24:28 Points of Interest\n25:06 Conclusion"
     },
     {
       "videoId": "IgxBxXfs0fw",
