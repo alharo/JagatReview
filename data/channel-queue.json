@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-30T15:24:02.880Z",
-  "lastResult": "published:huawei-watch-d3",
+  "lastRunAt": "2026-12-30T16:24:30.990Z",
+  "lastResult": "published:acer-google-book-14",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -33,7 +33,8 @@
     "6nqV4zV2jWY",
     "8d_ivYIk8nU",
     "86p-lZtR_VE",
-    "A5oumqhScdQ"
+    "A5oumqhScdQ",
+    "Im1PPefauRk"
   ],
   "skipped": [
     {
@@ -92,6 +93,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-30T16:24:30.990Z",
+      "trigger": "cron",
+      "runId": "52790945089",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "acer-google-book-14",
+          "productName": "Acer Google Book 14",
+          "videoId": "Im1PPefauRk",
+          "videoDate": "2026-11-30",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T15:24:02.880Z",
       "trigger": "cron",

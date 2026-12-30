@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T15:24:04.676Z",
+  "lastSyncedAt": "2026-12-30T16:24:34.209Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 28,
+  "totalArticles": 29,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -1045,6 +1045,57 @@
         "Graphics": "Qualcomm Adreno GPU A643",
         "Battery": "41 Wh",
         "Operating System": "Windows 11"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "acer-google-book-14",
+      "title": "Review Acer Google Book 14: Laptop Android 2-in-1 OLED",
+      "productName": "Acer Google Book 14",
+      "brand": "Acer",
+      "category": "laptop",
+      "priceIdr": 33000000,
+      "priceLabel": "~Rp 33 jt",
+      "score": 8.5,
+      "verdictBadge": "Inovatif dan Kencang",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-30",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Im1PPefauRk",
+      "youtubeTitle": "Se-Powerful Apa Laptop Android Convertible Pertama Ini? Review Acer Googlebook 14",
+      "image": "acer-google-book-14.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Acer Google Book 14",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DAcer%2520Google%2520Book%252014%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_acergooglebo",
+      "subId": "webapp_jagatreview_laptop_acergooglebo",
+      "tldr": "Acer Google Book 14 adalah laptop Android 2-in-1 berprosesor Intel Core Ultra dengan layar OLED ciamik. Dibanderol sekitar Rp33 juta, cocok untuk mobilitas tinggi.",
+      "highlights": [
+        "Ditenagai prosesor Intel Core Ultra 5 series 3 dengan RAM 16 GB LPDDR5X.",
+        "Layar sentuh 14 inci OLED 2.8K 120 Hz berlapis Corning Gorilla Glass.",
+        "Desain convertible 2-in-1 yang bisa berubah menjadi tablet dengan bobot hanya 1,1 kg.",
+        "Daya tahan baterai mencapai belasan jam dengan dukungan fast charging 100W.",
+        "Fitur AI terintegrasi Gemini serta kamera depan 5 megapiksel yang tajam."
+      ],
+      "pros": [
+        "Performa sangat responsif untuk multitasking dan editing video ringan.",
+        "Bobot sangat ringan untuk ukuran laptop convertible.",
+        "Kualitas layar OLED sangat akurat dan tajam."
+      ],
+      "cons": [
+        "Belum semua aplikasi desktop populer memiliki versi optimal di Google Book OS.",
+        "Stylus harus dibeli secara terpisah.",
+        "Harga relatif tinggi untuk sebuah perangkat bersistem operasi mobile."
+      ],
+      "buyIf": "Anda mencari laptop tipis dan ringan yang bisa menjadi tablet dengan daya tahan baterai lama serta kenyamanan ekosistem Android.",
+      "skipIf": "Anda sangat bergantung pada aplikasi desktop Windows atau macOS yang kompleks untuk pekerjaan utama.",
+      "specs": {
+        "Processor": "Intel Core Ultra 5 processor 325",
+        "RAM": "16 GB LPDDR5X",
+        "Storage": "256 GB SSD M.2 NVMe PCIe Gen 4",
+        "Display": "14 inci OLED 2880 x 1800 piksel, 120 Hz, Touchscreen",
+        "OS": "Google Book OS (basis Android)",
+        "Battery": "71 Wh",
+        "Weight": "1.1 kg"
       },
       "featured": false,
       "status": "publish"
