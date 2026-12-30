@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-30T21:24:32.406Z",
-  "lastResult": "published:anker-maggo-2-pro",
+  "lastRunAt": "2026-12-30T22:24:17.357Z",
+  "lastResult": "published:asus-vivobook-s14-s5454ma",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -39,7 +39,8 @@
     "IgxBxXfs0fw",
     "wdV9dNN785s",
     "ZkDJseDbhOM",
-    "pQwztEN7kv0"
+    "pQwztEN7kv0",
+    "MloD06S9XN8"
   ],
   "skipped": [
     {
@@ -104,6 +105,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-30T22:24:17.357Z",
+      "trigger": "cron",
+      "runId": "52852379578",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "asus-vivobook-s14-s5454ma",
+          "productName": "ASUS Vivobook S14 S5454MA",
+          "videoId": "MloD06S9XN8",
+          "videoDate": "2026-11-05",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T21:24:32.406Z",
       "trigger": "cron",
@@ -1022,11 +1045,11 @@
     {
       "videoId": "MloD06S9XN8",
       "title": "Laptop \"Wildcat Lake\" Terbaik? Review ASUS Vivobook S14 (S5452MA) 2026",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-05",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1041,
-      "description": ""
+      "description": "This laptop's specs may be modern, but its design harkens back to the simple yet elegant ASUS Vivobooks of yore. Its performance is undeniable, powered by an Intel Core 7 Series 3 processor with 16GB of RAM and a 512GB SSD. It also boasts a 100% sRGB IPS display, making it great for serious work or entertainment. The battery lasts for several hours, despite its modest size.\n\n#ASUS #Vivobook #VivobookS14 #Intel #CoreSeries3\n\nHost: Dedy Irvan\nScript: Gatot Tri Yuwono\nTesting: Dzaky\nEditor: Nyoman Agil P.S.\n\nTimestamp:\n00:00 Opening\n00:35 ASUS Vivobook S14 (S5454MA) 2026\n01:01 Specifications\n02:13 Body\n03:10 Display\n04:18 Camera & Microphone\n05:28 Audio\n05:45 Connectors\n06:03 Keyboard\n06:24 Touchpad\n06:49 Cooling System\n06:58 Performance Aspects\n07:11 Synthetic Performance Test\n08:09 Daily Application Test\n09:50 NPU Test\n10:13 3DMark Test\n10:33 Gaming Test\n12:23 Surface Temperature\n12:42 Media Test Storage\n13:03 Battery Test\n14:03 Price, Bonuses, Warranty\n14:50 Things to Note\n15:11 Interesting Points\n15:52 Conclusion & Closing"
     },
     {
       "videoId": "FfjsF9ULnnI",
