@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-30T20:24:04.130Z",
-  "lastResult": "published:iqoo-z11",
+  "lastRunAt": "2026-12-30T21:24:32.406Z",
+  "lastResult": "published:anker-maggo-2-pro",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -38,7 +38,8 @@
     "NWID92DnPhY",
     "IgxBxXfs0fw",
     "wdV9dNN785s",
-    "ZkDJseDbhOM"
+    "ZkDJseDbhOM",
+    "pQwztEN7kv0"
   ],
   "skipped": [
     {
@@ -103,6 +104,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-30T21:24:32.406Z",
+      "trigger": "cron",
+      "runId": "52842815322",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "anker-maggo-2-pro",
+          "productName": "Anker MagGo 2 Pro",
+          "videoId": "pQwztEN7kv0",
+          "videoDate": "2026-11-11",
+          "category": "aksesoris-wearable",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T20:24:04.130Z",
       "trigger": "cron",
@@ -990,11 +1013,11 @@
     {
       "videoId": "pQwztEN7kv0",
       "title": "Power Bank Burgundy, 10000 mAh, 45W, Magsafe, ada Kipas dan Stand: Review Anker MagGo 2 Pro",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-11",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 902,
-      "description": ""
+      "description": "Burgundy is all the rage, and Anker isn't slowing down, offering two accessories in a color that's sure to match the iPhone 18 Pro Series!\n\nThere's the Anker MagGo 2 Pro power bank and the OWS Soundcore AeroClip 2.\nThis time, we're reviewing the power bank, which has a 10,000 mAh capacity, 25W wireless charging, 45W wired charging, and a unique cooling fan. Does it really work?\nAnd at a price of 1.9 million rupiah, is this just a price for prestige? Or is it truly sophisticated?\nCheck out our review.\n\nProduct purchase information:\nTiktok\nhttps://vt.tokopedia.com/t/ZS9fDk7TAB...\nhttps://vt.tokopedia.com/t/ZS9fDkwEjx...\n\nShoppe\nhttps://id.shp.ee/aV2YJNrz\nhttps://id.shp.ee/WVpxKiDt\n\nTokopedia\nhttps://tk.tokopedia.com/ZSpfaNQay/\nhttps://tk.tokopedia.com/ZSpfaPMBm/\n\nBlibli\nhttps://blibli.onelink.me/GNtk/ri5ldxon\n\nTimestamp\n00:00 What Accessory Is This?\n01:12 About Anker\n01:25 Anker MagGo 2 Pro\n01:52 Unboxing\n02:00 Design\n03:11 Specifications\n05:12 Wireless Charging Test with iPhone 17\n06:37 Wireless Charging Test with Samsung Galaxy Z Fold8 Ultra\n07:26 Wired Charging Test with iPhone 17\n07:49 Wired Charging Test with Samsung Galaxy Z Fold8 Ultra\n08:07 Power Bank Charging Test\n08:56 Price and Sales Information\n09:19 Anker OWS Soundcore AeroClip 2\n12:18 Things to Note\n13:32 Interesting Points\n14:11 Conclusion\n\nHost: Dedy Irvan\nScript: Chrissanto Ukardi\nTester: Robinsyah, Ihsanul Ikhwan\nEditor: Dian Syarifudin"
     },
     {
       "videoId": "MloD06S9XN8",

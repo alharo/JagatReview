@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T20:24:07.439Z",
+  "lastSyncedAt": "2026-12-30T21:24:35.633Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 33,
+  "totalArticles": 34,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -1646,6 +1646,57 @@
         "Baterai": "9020 mAh",
         "Pengecasan": "90 Watt",
         "IP Rating": "IP68 / IP69"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "anker-maggo-2-pro",
+      "title": "Review Anker MagGo 2 Pro: Powerbank Magsafe 25W dengan Kipas",
+      "productName": "Anker MagGo 2 Pro",
+      "brand": "Anker",
+      "category": "aksesoris-wearable",
+      "priceIdr": 1949000,
+      "priceLabel": "~Rp 1,9 jt",
+      "score": 8.8,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-11",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pQwztEN7kv0",
+      "youtubeTitle": "Power Bank Burgundy, 10000 mAh, 45W, Magsafe, ada Kipas dan Stand: Review Anker MagGo 2 Pro",
+      "image": "anker-maggo-2-pro.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Anker MagGo 2 Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F21762495%2F57018706060&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_ankermag",
+      "subId": "webapp_jagatreview_aksesoriswearable_ankermaggo2p",
+      "tldr": "Anker MagGo 2 Pro adalah powerbank 10000 mAh premium dengan wireless 25W, kipas pendingin aktif, dan fast charging 45W, ideal untuk pengguna iPhone.",
+      "highlights": [
+        "Kapasitas 10000 mAh dengan dukungan wireless charging magnetik standar Qi2.2 hingga 25 watt.",
+        "Dilengkapi teknologi pendingin aktif SnapCool menggunakan kipas untuk menjaga suhu tetap adem saat pengisian cepat.",
+        "Memiliki smart display real-time yang menampilkan informasi status baterai, suhu, dan mode pengisian.",
+        "Mendukung input dan output kabel USB-C sebesar 45 watt yang bisa diandalkan untuk mengisi daya tablet hingga MacBook.",
+        "Dilengkapi stand bawaan fleksibel yang dapat diatur kemiringannya dari 0 hingga 80 derajat."
+      ],
+      "pros": [
+        "Kecepatan wireless charging 25W yang stabil dan sangat kencang berkat sistem pendingin aktif.",
+        "Desain elegan dengan warna burgundy yang sangat serasi dipadukan dengan seri iPhone terbaru.",
+        "Fitur lengkap termasuk pass-through charging, sertifikasi MFI resmi, dan magnet yang sangat kuat."
+      ],
+      "cons": [
+        "Bobot terasa lebih berat dan bodi lebih tebal dibanding powerbank magnetik standar.",
+        "Harga jual tergolong tinggi untuk ukuran kapasitas 10000 mAh.",
+        "Pengguna Android tertentu memerlukan tambahan casing khusus berfitur magnet agar menempel sempurna."
+      ],
+      "buyIf": "Anda adalah pengguna iPhone seri terbaru yang mencari powerbank magnetik premium dengan performa ngebut, aman, dan dilengkapi pendingin aktif.",
+      "skipIf": "Anda mencari powerbank berkapasitas besar dengan harga terjangkau yang ringan dan tipis untuk penggunaan kasual.",
+      "specs": {
+        "Kapasitas": "10000 mAh",
+        "Wireless Charging": "Hingga 25W (Qi2.2)",
+        "Wired Input/Output": "45W USB-C",
+        "Fitur Pendingin": "SnapCool Active Cooling Fan",
+        "Fitur Tambahan": "Smart Display, Built-in Stand, Pass-through Charging",
+        "Dimensi": "104 x 71 x 17.8 mm",
+        "Bobot": "219 gram"
       },
       "featured": false,
       "status": "publish"
