@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-30T13:30:08.672Z",
+  "lastSyncedAt": "2026-12-30T13:50:15.585Z",
   "source": "csv",
-  "autoBatchSize": 10,
-  "siteTitle": "",
-  "footerText": "",
+  "autoBatchSize": 1,
+  "siteTitle": "Review Gadget Terbaru",
+  "footerText": "Ringkasan Review Gadget Terbaru — Padat, Jujur, Informatif",
   "seoSettings": {
     "metaDescription": "Ringkasan review gadget dan smartphone terbaru dari referensi YouTube JagatReview: kelebihan, kekurangan jujur, spesifikasi inti, dan link toko resmi Shopee. Ringan dibuka dari HP.",
     "titleTemplate": "{product}: Review Ringkas, Harga & Plus-Minus — {site}",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 11,
+  "totalArticles": 21,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -45,7 +45,7 @@
       "youtubeTitle": "Alat Untuk Backup Data Tanpa Takut Ransomware: Review Synology ActiveProtectDP340",
       "image": "alat-untuk-backup-data-tanpa-takut-ransomware-review-synology-ac.webp",
       "imageAlt": "Thumbnail video YouTube JagatReview: Synology ActiveProtect DP340",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=Synology%20ActiveProtect%20DP340%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSynology%2520ActiveProtect%2520DP340%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoris_synologydp340",
       "subId": "webapp_jagatreview_aksesoris_synologydp340",
       "tldr": "Perangkat backup khusus dari Synology yang berjalan di sistem operasi terdedikasi untuk perlindungan data, immutable backup anti-ransomware, dan pemulihan cepat skala kantor.",
       "highlights": [
@@ -91,7 +91,7 @@
       "youtubeTitle": "Tablet HUAWEI Pertama dengan AI WorkAgent! - Review HUAWEI MatePad Air Z",
       "image": "review-huawei-matepad-air-z.webp",
       "imageAlt": "Thumbnail video YouTube JagatReview: HUAWEI MatePad Air Z",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=HUAWEI%20MatePad%20Air%20Z%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHUAWEI%2520MatePad%2520Air%2520Z%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_huaweimatepadairz",
       "subId": "webapp_jagatreview_flagship_huaweimatepadairz",
       "tldr": "Tablet produktivitas terbaru HUAWEI yang membawa AI WorkAgent sekelas PC, WPS Office AI, layar Ultra-Clear PaperMatte anti-silau, serta dukungan HUAWEI Notes AI dan GoPaint.",
       "highlights": [
@@ -137,7 +137,7 @@
       "youtubeTitle": "Apa itu NBD, DOA, RMA, TCO, SLA? Belajar Istilah Dunia IT Korporat Bareng ASUS Expert Series!",
       "image": "apa-itu-nbd-doa-rma-tco-sla-belajar-istilah-dunia-it-korpora.webp",
       "imageAlt": "Thumbnail video YouTube JagatReview: ASUS Expert Series",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=ASUS%20ExpertBook%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DASUS%2520ExpertBook%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoris_asusexpertseries",
       "subId": "webapp_jagatreview_aksesoris_asusexpertseries",
       "tldr": "Ulasan edukatif istilah penting layanan purnajual bisnis (DOA, ADP, CID, RMA, NBD, TCO, SLA) sekaligus bagaimana lini ASUS ExpertBook & ExpertCenter menekan downtime perusahaan.",
       "highlights": [
@@ -182,7 +182,7 @@
       "youtubeTitle": "Desain Mewah, Berkelas, dengan Prosesor Baru! Review HP Omnibook 5 2026",
       "image": "desain-mewah-berkelas-dengan-prosesor-baru-review-hp-omnibook.webp",
       "imageAlt": "Thumbnail video YouTube JagatReview: HP OmniBook 5 2026",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=HP%20OmniBook%205%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHP%2520OmniBook%25205%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_hpomnibook5",
       "subId": "webapp_jagatreview_flagship_hpomnibook5",
       "tldr": "Laptop tipis terbaru HP dengan prosesor Intel Wildcat Lake, bodi full aluminum yang terasa mewah, layar OLED tajam untuk kerja dan kreasi konten, plus garansi internasional dengan ADP.",
       "highlights": [
@@ -228,7 +228,7 @@
       "youtubeTitle": "Laptop Snapdragon Irit & Berkelas: Review ASUS Zenbook 14 OLED (UX3480QA)",
       "image": "asus-zenbook-14-oled.webp",
       "imageAlt": "Thumbnail video YouTube JagatReview: ASUS Zenbook 14 OLED UX3480QA",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=ASUS%20Zenbook%2014%20OLED%20UX3480QA%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DASUS%2520Zenbook%252014%2520OLED%2520UX3480QA%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_asuszenbook14oled",
       "subId": "webapp_jagatreview_flagship_asuszenbook14oled",
       "tldr": "Ultrabook ringan 1,1 kg bermaterial Ceraluminum dengan warna unik terinspirasi Pink Beach Komodo, prosesor 8-Core Snapdragon X, RAM 16 GB, SSD 512 GB, layar OLED, dan daya tahan baterai puluhan jam.",
       "highlights": [
@@ -274,7 +274,7 @@
       "youtubeTitle": "Review OPPO Reno17 5G: 8000 mAh, Desain Unik, Quad 50MP AF, Masih Menarik?",
       "image": "oppo-reno17-5g-comes-with-a-new-and-unique.webp",
       "imageAlt": "Thumbnail video YouTube JagatReview: OPPO Reno17 5G",
-      "affiliateUrl": "https://shopee.co.id/opaanlp/13140292/46822671009?__mobile__=1",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fopaanlp%2F13140292%2F46822671009%3F__mobile__%3D1&affiliate_id=11366240034&sub_id=webapp_jagatreview_midrange_opporeno175g",
       "subId": "webapp_jagatreview_midrange_opporeno175g",
       "tldr": "Smartphone kelas menengah premium OPPO dengan baterai raksasa 8000 mAh, desain bodi segar yang unik, serta konfigurasi kamera Quad 50MP dengan Autofocus yang mumpuni untuk foto dan video harian.",
       "highlights": [
@@ -320,7 +320,7 @@
       "youtubeTitle": "Awas, Kerja Pake Laptop Murah Bisa Bikin Rugi Jutaan Rupiah! Feat. ASUS Expert Series",
       "image": "awas-kerja-pake-laptop-murah-bisa-bikin-rugi-jutaan-rupiah-feat.webp",
       "imageAlt": "Thumbnail video YouTube JagatReview: ASUS ExpertBook & ExpertCenter",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=ASUS%20ExpertCenter%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DASUS%2520ExpertCenter%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoris_asusexpertwork",
       "subId": "webapp_jagatreview_aksesoris_asusexpertwork",
       "tldr": "Analisis biaya tersembunyi saat membeli laptop/PC murah untuk kerja — mulai dari downtime, usia pakai pendek, hingga keamanan data lemah — serta keunggulan perangkat kelas bisnis ASUS Expert Series.",
       "highlights": [
@@ -365,7 +365,7 @@
       "youtubeTitle": "Laptop \"Entry Level\" Bisa Gaming Frame Gen dan Content Creation - Review ASUS Gaming V16",
       "image": "review-asus-gaming-v16.webp",
       "imageAlt": "Thumbnail video YouTube JagatReview: ASUS Gaming V16",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=ASUS%20Gaming%20V16%20RTX%204050%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DASUS%2520Gaming%2520V16%2520RTX%25204050%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_midrange_asusgamingv16",
       "subId": "webapp_jagatreview_midrange_asusgamingv16",
       "tldr": "Laptop gaming entry-level serba bisa dengan prosesor Intel Core 5 210H (8-Core) dan GPU NVIDIA RTX 4050 yang sudah mendukung Frame Generation untuk gaming maupun editing video dan desain 3D ringan.",
       "highlights": [
@@ -411,7 +411,7 @@
       "youtubeTitle": "Laptop Bisnis Klasik Idaman Banyak Orang! Review Lenovo ThinkPad T14 Gen 7 (AMD)",
       "image": "lenovo-thinkpad-t14-gen-7-amd.webp",
       "imageAlt": "Thumbnail video YouTube JagatReview: Lenovo ThinkPad T14 Gen 7 AMD",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=Lenovo%20ThinkPad%20T14%20AMD%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DLenovo%2520ThinkPad%2520T14%2520AMD%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_thinkpadt14g7",
       "subId": "webapp_jagatreview_flagship_thinkpadt14g7",
       "tldr": "Laptop bisnis klasik andalan korporat yang kini memakai AMD Ryzen AI 7 PRO 450 (8-Core/16-Thread), RAM bawaan lega 32 GB yang masih bisa di-upgrade, SSD 512 GB, dan paket keamanan kelas enterprise.",
       "highlights": [
@@ -457,7 +457,7 @@
       "youtubeTitle": "3 Jutaan Rupiah dgn Desain Unik yg Keren, 5G, & Layar 120 Hz - Review TECNO Spark 50S",
       "image": "tecno-spark-50s.webp",
       "imageAlt": "Thumbnail video YouTube JagatReview: TECNO Spark 50S",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=TECNO%20Spark%2050S%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DTECNO%2520Spark%252050S%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_budget_tecnospark50s",
       "subId": "webapp_jagatreview_budget_tecnospark50s",
       "tldr": "Smartphone lini Spark pertama di Indonesia dengan konektivitas 5G di kisaran Rp 3 jutaan, membawa desain unik yang keren, layar mulus 120 Hz, HiOS 16, serta performa cukup mantap untuk kelas harganya.",
       "highlights": [
@@ -503,7 +503,7 @@
       "youtubeTitle": "Power Bank AMAN dengan Semi-Solid Battery - Review ELECOM DE-A07",
       "image": "elecom-de-a07.webp",
       "imageAlt": "Thumbnail video YouTube JagatReview: Elecom DE-A07",
-      "affiliateUrl": "https://shopee.co.id/opaanlp/1913475206/57817955333?__mobile__=1",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fopaanlp%2F1913475206%2F57817955333%3F__mobile__%3D1&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoris_elecomdea07",
       "subId": "webapp_jagatreview_aksesoris_elecomdea07",
       "tldr": "Elecom DE-A07 adalah powerbank 10000mAh berteknologi semi solid yang aman dan tahan lama. Dibanderol sekitar Rp500 ribuan, sangat cocok untuk pengguna yang mencari keamanan ekstra.",
       "highlights": [
@@ -533,6 +533,518 @@
         "Suhu Operasional": "-15 hingga 45 derajat Celsius",
         "Fitur Keamanan": "Thermal protection, overcharge, overdischarge, overcurrent, short circuit",
         "Garansi": "3 tahun resmi Indonesia"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "samsung-m70h",
+      "title": "Review Samsung M70H: Smart TV Mini LED 4K Mulai Rp 4 Jutaan",
+      "productName": "Samsung M70H",
+      "brand": "Samsung",
+      "category": "midrange",
+      "priceIdr": 10499000,
+      "priceLabel": "~Rp 10,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Layak Beli",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-15",
+      "youtubeUrl": "https://www.youtube.com/watch?v=xVaj-LmB9Sc",
+      "youtubeTitle": "Smart TV Mini LED 4K Harga Mulai Rp 4 Jutaan! - Review Samsung M70H",
+      "image": "samsung-m70h.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Samsung M70H",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSamsung%2520M70H%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_midrange_samsungm70h",
+      "subId": "webapp_jagatreview_midrange_samsungm70h",
+      "tldr": "Samsung M70H adalah Smart TV Mini LED 4K dengan harga mulai Rp 4 jutaan yang menawarkan kualitas gambar tajam dan audio seimbang untuk streaming.",
+      "highlights": [
+        "Menggunakan teknologi panel Mini LED dengan resolusi 4K UHD.",
+        "Mendukung refresh rate hingga 120 Hz pada resolusi Full HD untuk gaming.",
+        "Fitur unik seperti karaoke mode menggunakan aplikasi Smart Things.",
+        "Menjalankan Tizen OS dengan jaminan update OS panjang hingga 7 tahun.",
+        "Pilihan ukuran layar yang sangat lengkap dari 43 hingga 85 inci."
+      ],
+      "pros": [
+        "Kualitas tampilan warna dan upscaling 4K yang sangat baik di kelasnya.",
+        "Keluaran audio bawaan 2.0 channel yang jernih dan di atas ekspektasi.",
+        "Dukungan fitur gaming modern termasuk VRR dan ALLM."
+      ],
+      "cons": [
+        "Belum mendukung fitur local diming pada panelnya.",
+        "Tingkat kecerahan HDR masih tergolong standar di kisaran 350 nits.",
+        "Beberapa port konektor menghadap ke belakang sehingga sulit dijangkau saat dipasang menempel dinding."
+      ],
+      "buyIf": "Anda mencari Smart TV 4K berkualitas dengan jaminan update panjang untuk menikmati konten streaming.",
+      "skipIf": "Anda membutuhkan tingkat kecerahan HDR yang sangat tinggi dan local diming mutakhir.",
+      "specs": {
+        "Resolusi": "4K UHD (3840 x 2160)",
+        "Teknologi Layar": "Mini LED",
+        "Refresh Rate": "Up to 120 Hz",
+        "Sistem Operasi": "Tizen Smart TV",
+        "Audio": "2.0 Channel 20 Watt",
+        "Konektivitas": "Wi-Fi 5, Bluetooth 5.3, Ethernet, HDMI, USB"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "asus-expert-series-2026-12",
+      "title": "Review ASUS Expert Series: Laptop & PC Desktop Kerja Awet",
+      "productName": "ASUS Expert Series (2026-12)",
+      "brand": "ASUS",
+      "category": "midrange",
+      "priceIdr": 9000000,
+      "priceLabel": "~Rp 9 jt",
+      "score": 9,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-14",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3fkHVAOOHZ8",
+      "youtubeTitle": "Jangan Asal Beli Laptop/PC Desktop Buat Kerja! Feat. ASUS Expert Series",
+      "image": "asus-expert-series-2026-12.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: ASUS Expert Series (2026-12)",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DASUS%2520Expert%2520Series%2520(2026-12)%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_midrange_asusexpertse",
+      "subId": "webapp_jagatreview_midrange_asusexpertse",
+      "tldr": "ASUS Expert Series menawarkan laptop dan PC desktop kerja yang sangat durabel dengan harga mulai Rp9 jutaan serta garansi panjang berfitur ADP.",
+      "highlights": [
+        "Memiliki kemampuan upgrade RAM menggunakan SODIM dan dual slot M.2 SSD.",
+        "Lolos 157 uji durabilitas superior dan standar militer MIL-STD-810H.",
+        "Garansi internasional hingga 3 tahun mencakup 1 tahun Accidental Damage Protection.",
+        "Dilengkapi fitur AI pendukung produktivitas seperti Expert Meet dan NPU.",
+        "Tersedia dalam lini lengkap mulai dari laptop ExpertBook hingga desktop Expert Center."
+      ],
+      "pros": [
+        "Durabilitas tinggi berstandar militer dan garansi komprehensif termasuk ADP.",
+        "Sangat mudah di-upgrade untuk penggunaan jangka panjang tanpa takut cepat lemot.",
+        "Fitur keamanan lengkap dan bonus software pendukung kerja yang melimpah."
+      ],
+      "cons": [
+        "Beberapa varian layar masih menggunakan panel Full HD IPS standar.",
+        "Desain bodi fokus pada fungsionalitas bisnis sehingga terlihat kaku."
+      ],
+      "buyIf": "Anda mencari perangkat kerja jangka panjang yang tahan banting, mudah di-upgrade, dan memiliki jaminan purna jual terbaik.",
+      "skipIf": "Anda membutuhkan laptop gaming tipis dengan performa GPU kelas atas untuk bermain game berat.",
+      "specs": {
+        "Brand": "ASUS",
+        "Series": "Expert Series",
+        "Category": "Business Laptop and Desktop",
+        "Military Standard": "MIL-STD-810H",
+        "Warranty": "3 Tahun Internasional + 1 Tahun ADP",
+        "RAM Support": "SODIM Upgradeable",
+        "Storage": "Dual M.2 SSD"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "infinix-xpad-30",
+      "title": "Review Infinix XPad 30: Tablet 3 Jutaan Fitur Melimpah",
+      "productName": "Infinix XPad 30",
+      "brand": "Infinix",
+      "category": "budget",
+      "priceIdr": 3699000,
+      "priceLabel": "~Rp 3,7 jt",
+      "score": 8.1,
+      "verdictBadge": "Tablet Belajar Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-13",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tbO3_9xmQ7A",
+      "youtubeTitle": "Review Infinix XPad 30: Standar Tablet Entry Level 2026? 11 Inci, Helio G88, RAM 6GB, XOS 16",
+      "image": "infinix-xpad-30.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Infinix XPad 30",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2FInfinix-XPAD-30-4-128GB-Mediatek-Helio-G88-11%25E2%2580%259D-90Hz-7200-mAh-4G-LTE-i.342033216.56421671862%3Fextra&affiliate_id=11366240034&sub_id=webapp_jagatreview_budget_infinixxpad3",
+      "subId": "webapp_jagatreview_budget_infinixxpad3",
+      "tldr": "Infinix XPad 30 seharga 3 jutaan sangat worth it untuk pelajar dan hiburan keluarga, berkat layar 11 inci 90Hz, XOS 16, dan dukungan 4G LTE.",
+      "highlights": [
+        "Layar 11 inci IPS beresolusi Full HD Plus dengan refresh rate 90 Hz dan sertifikasi TUV Rheinland.",
+        "Ditenagai sistem operasi XOS 16 berbasis Android 16 dengan berbagai fitur AI terintegrasi.",
+        "Mendukung konektivitas 4G LTE dan Wi-Fi untuk kemudahan akses internet di luar rumah.",
+        "Dilengkapi aplikasi edukasi khusus seperti Learning Center, Novi Academy, dan Ebook.",
+        "Baterai 7200 mAh yang mampu bertahan seharian untuk penggunaan kasual dan media sosial."
+      ],
+      "pros": [
+        "Antarmuka XOS 16 kaya fitur dan sudah bukan Android polosan.",
+        "Sudah langsung mendapatkan folio case dalam paket penjualan.",
+        "Mendukung slot micro SD dan kartu SIM untuk konektivitas seluler."
+      ],
+      "cons": [
+        "Performa MediaTek Helio G88 terbatas dan kurang cocok untuk game berat.",
+        "Pengisian daya 18 watt tergolong cukup lambat untuk ukuran baterainya.",
+        "Belum ada sensor gyroskop dan fitur auto brightness."
+      ],
+      "buyIf": "Anda mencari tablet terjangkau untuk kebutuhan belajar anak sekolah, hiburan multimedia, dan mobilitas tinggi dengan dukungan 4G LTE.",
+      "skipIf": "Anda membutuhkan performa tinggi untuk gaming berat seperti Genshin Impact atau produktivitas kelas berat selayaknya laptop.",
+      "specs": {
+        "Layar": "IPS 11 inci, Full HD Plus, 90 Hz",
+        "Chipset": "MediaTek Helio G88",
+        "RAM dan Storage": "RAM hingga 6 GB, Storage 128 GB",
+        "Kamera Depan": "8 Megapiksel",
+        "Kamera Belakang": "8 Megapiksel",
+        "Baterai": "7200 mAh dengan pengisian 18 watt",
+        "Sistem Operasi": "XOS 16 berbasis Android 16",
+        "Konektivitas": "4G LTE, Wi-Fi 5, Bluetooth 5",
+        "Fitur Tambahan": "Audio dual speaker, slot micro SD, folio case dalam paket"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "advan-mini-pc-ryzen-5",
+      "title": "Review Advan Mini PC Ryzen 5: Mungil, Hemat Listrik, dan Murah",
+      "productName": "Advan Mini PC Ryzen 5",
+      "brand": "Advan",
+      "category": "budget",
+      "priceIdr": 6599000,
+      "priceLabel": "~Rp 6,6 jt",
+      "score": 8.2,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-12",
+      "youtubeUrl": "https://www.youtube.com/watch?v=UqtKuoFvZX8",
+      "youtubeTitle": "PC Mungil Anti Ribet yang Hemat Listrik! Review ADVAN Mini PC",
+      "image": "advan-mini-pc-ryzen-5.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Advan Mini PC Ryzen 5",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DAdvan%2520Mini%2520PC%2520Ryzen%25205%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_budget_advanminipcr",
+      "subId": "webapp_jagatreview_budget_advanminipcr",
+      "tldr": "Advan Mini PC Ryzen 5 adalah solusi desktop ringkas dan hemat listrik seharga Rp6 jutaan yang ideal untuk kerja kantoran, sekolah, dan hiburan.",
+      "highlights": [
+        "Ditenagai prosesor AMD Ryzen 5 3501U dengan grafis Radeon Vega 8.",
+        "Konsumsi daya sangat rendah, hanya sekitar 10 hingga 30 watt.",
+        "Dilengkapi dua port Ethernet dan konektivitas I/O yang sangat lengkap.",
+        "Mendukung upgrade RAM SO-DIMM serta penambahan slot SSD M.2.",
+        "Tersedia opsi bundling dengan monitor portable Advan 15.6 inci."
+      ],
+      "pros": [
+        "Desain ringkas, ringan, dan hemat tempat dengan dukungan VESA mount.",
+        "Sangat hemat listrik dan biaya operasional bulanan sangat murah.",
+        "Konektor sangat melimpah termasuk port USB-C dengan power delivery."
+      ],
+      "cons": [
+        "RAM bawaan masih 8 GB single channel dan perlu di-upgrade.",
+        "Monitor portable bawaan belum 100% sRGB untuk content creator profesional."
+      ],
+      "buyIf": "Anda mencari komputer desktop rumahan atau kantor yang hemat listrik, hemat tempat, dan terjangkau untuk produktivitas ringan.",
+      "skipIf": "Anda membutuhkan performa kelas berat untuk gaming AAA atau rendering video profesional beresolusi tinggi.",
+      "specs": {
+        "Processor": "AMD Ryzen 5 3501U",
+        "Graphics": "AMD Radeon Vega 8 Graphics",
+        "RAM": "8 GB DDR4 2400 MHz SODIMM (Upgradeable)",
+        "Storage": "256 GB SSD M.2 NVMe (Extra M.2 Slot available)",
+        "Operating System": "Windows 11 Home",
+        "Connectivity": "Wi-Fi 5, Bluetooth 5, Dual Ethernet Ports",
+        "Ports Front": "1x Audio Jack 3.5mm, 1x USB-C 3.2 Gen 1, 2x USB-A 3.1 Gen 1",
+        "Ports Rear": "1x USB 2.0, 1x USB 3.1 Gen 1, 1x HDMI, 1x DisplayPort, 2x Ethernet",
+        "Weight": "410 gram (Mini PC only)"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "iqoo-16",
+      "title": "Review iQOO 16: Snapdragon 8 Elite Extreme Gen 6 Terkencang",
+      "productName": "iQOO 16",
+      "brand": "iQOO",
+      "category": "flagship",
+      "priceIdr": 21999000,
+      "priceLabel": "~Rp 22 jt",
+      "score": 9,
+      "verdictBadge": "Flagship Performa Monster",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-11",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WHzgebA-R14",
+      "youtubeTitle": "Super Kencang, Gaming Ray-Tracing, Baterai Awet - Review iQOO 16",
+      "image": "iqoo-16.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: iQOO 16",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1568183210%2F49272345069&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_iqoo16",
+      "subId": "webapp_jagatreview_flagship_iqoo16",
+      "tldr": "iQOO 16 hadir dengan Snapdragon 8 Elite Extreme Gen 6, baterai 8300 mAh, dan layar AMOLED 165Hz. Dibanderol mulai Rp21.999.000, sangat layak untuk gamer berat.",
+      "highlights": [
+        "Ditenagai chipset Snapdragon 8 Elite Extreme Gen 6 dengan performa super kencang",
+        "Kapasitas baterai masif 8300 mAh dengan dukungan fast charging 100 watt",
+        "Layar Samsung AMOLED True 2K berukuran 6.85 inci dengan refresh rate 165 Hz",
+        "Sistem pendingin Arctic cooling system dengan vapor chamber seluas 8500 mm persegi",
+        "Dilengkapi sertifikasi tahan air dan debu IP68 serta IP69"
+      ],
+      "pros": [
+        "Performa gaming luar biasa stabil dengan dukungan monster mode",
+        "Daya tahan baterai sangat awet untuk penggunaan seharian penuh",
+        "Fitur konektivitas lengkap termasuk Wi-Fi 7, eSIM, dan display output"
+      ],
+      "cons": [
+        "Kualitas kamera ultrawide dan telephoto kurang optimal di kondisi minim cahaya",
+        "Bobot perangkat terasa agak berat di genggaman"
+      ],
+      "buyIf": "Anda mencari smartphone flagship berorientasi performa ekstrem, baterai besar, dan pengalaman gaming rata kanan terbaik.",
+      "skipIf": "Anda memprioritaskan kualitas kamera kelas atas untuk low-light photography seperti lini Vivo X series.",
+      "specs": {
+        "SoC": "Snapdragon 8 Elite Extreme Gen 6",
+        "RAM": "16 GB LPDDR5X",
+        "Storage": "512 GB UFS 4.1",
+        "Display": "6.85 inci Samsung AMOLED True 2K 165 Hz",
+        "Battery": "8300 mAh Silicon Carbon",
+        "Charging": "100 Watt Flash Charge",
+        "Rear Camera": "50 MP Utama OIS + 50 MP Periscope Telephoto + 50 MP Ultrawide",
+        "Front Camera": "32 MP",
+        "OS": "OriginOS 7 berbasis Android 17",
+        "IP Rating": "IP68 dan IP69"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "huawei-watch-6",
+      "title": "Review Huawei Watch 6: Smartwatch Mewah dengan Fitur Lengkap",
+      "productName": "Huawei Watch 6",
+      "brand": "Huawei",
+      "category": "flagship",
+      "priceIdr": 6999000,
+      "priceLabel": "~Rp 7 jt",
+      "score": 8.8,
+      "verdictBadge": "Smartwatch Mewah Canggih",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-11",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OpQl_gLSxAY",
+      "youtubeTitle": "Smartwatch Kelas Atas yang Mewah, Canggih, dan Fiturnya Melimpah! Review HUAWEI WATCH 6",
+      "image": "huawei-watch-6.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Huawei Watch 6",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHuawei%2520Watch%25206%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_huaweiwatch6",
+      "subId": "webapp_jagatreview_flagship_huaweiwatch6",
+      "tldr": "Huawei Watch 6 adalah smartwatch flagship mewah seharga Rp6.999.000 dengan layar AMOLED sapphire glass dan sensor kesehatan Xtap 2.0 yang sangat canggih.",
+      "highlights": [
+        "Menggunakan sensor kesehatan canggih Xtap 2.0 yang sebelumnya ada di lini Watch Ultimate",
+        "Dilengkapi layar AMOLED 1,5 inci beresolusi tinggi dengan proteksi Spherical Sapphire Glass",
+        "Mendukung lebih dari 100 mode olahraga lengkap dengan fitur AI workout analysis",
+        "Fitur kesehatan komprehensif termasuk health glances dan hypertension risk study",
+        "Mendukung kontrol smart gesture tanpa harus menyentuh layar jam tangan"
+      ],
+      "pros": [
+        "Desain bodi stainless steel yang simpel, minimalis, dan sangat premium",
+        "Sensor kesehatan Xtap 2.0 yang sangat responsif dan kaya fitur",
+        "Ketahanan air mumpuni hingga 5 ATM serta sertifikasi untuk free diving"
+      ],
+      "cons": [
+        "Daya tahan baterai tergolong standar untuk ukuran smartwatch Huawei",
+        "Sinkronisasi data dengan Google Health Connect belum mendukung dua arah secara penuh"
+      ],
+      "buyIf": "Anda mencari smartwatch flagship dengan desain minimalis elegan dan fitur kesehatan kelas atas yang sangat lengkap.",
+      "skipIf": "Anda mengharapkan daya tahan baterai berhari-hari yang sangat badak seperti seri Huawei GT atau tidak membutuhkan fitur kesehatan tingkat lanjut.",
+      "specs": {
+        "Display": "1.5-inch LTPO 2.0 AMOLED, 466 x 466 pixels, 310 PPI, 3000 nits, Spherical Sapphire Glass",
+        "Body": "Stainless steel body with fluoroelastomer strap",
+        "OS": "HarmonyOS 7",
+        "Connectivity": "Bluetooth 5.2, NFC, Wi-Fi, GPS Dual-band",
+        "Water Resistance": "5 ATM, IP69, EN13319 free diving up to 40m",
+        "Sensors": "Xtap 2.0 (ECG, PPG, tactile sensor)",
+        "Battery Life": "Standard mode up to 4 days, Battery saver mode up to 7 days"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "acer-nitro-v-15",
+      "title": "Review Acer Nitro V 15: Laptop Gaming Entry RAM Dual Channel",
+      "productName": "Acer Nitro V 15",
+      "brand": "Acer",
+      "category": "midrange",
+      "priceIdr": 18499000,
+      "priceLabel": "~Rp 18,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-07",
+      "youtubeUrl": "https://www.youtube.com/watch?v=GZDogj70IDg",
+      "youtubeTitle": "Laptop Gaming Entry Level Langsung Siap Pakai! Review Acer Nitro V 15",
+      "image": "acer-nitro-v-15.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Acer Nitro V 15",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DAcer%2520Nitro%2520V%252015%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_midrange_acernitrov15",
+      "subId": "webapp_jagatreview_midrange_acernitrov15",
+      "tldr": "Acer Nitro V 15 adalah laptop gaming entry-level seharga Rp18,4 jutaan yang sudah langsung siap pakai dengan RAM 16GB dual channel dan layar 180Hz.",
+      "highlights": [
+        "Ditenagai prosesor Intel Core 7 240H dengan 10 core dan 16 thread.",
+        "Dilengkapi kartu grafis NVIDIA GeForce RTX 4050 6GB GDDR6.",
+        "RAM 16GB DDR5 langsung dual channel tanpa perlu upgrade tambahan.",
+        "Layar 15,6 inci IPS beresolusi Full HD dengan refresh rate 180Hz dan 100% sRGB.",
+        "Garansi resmi Acer 3 tahun plus bonus perlindungan tambahan jika dibeli di Agress ID."
+      ],
+      "pros": [
+        "Konfigurasi RAM 16GB langsung dual channel dari paket penjualan.",
+        "Performa stabil untuk gaming dan content creation dengan suhu kerja relatif adem.",
+        "Konektivitas lengkap termasuk port Thunderbolt 4."
+      ],
+      "cons": [
+        "Daya tahan baterai tergolong biasa saja sekitar 6 jam untuk video playback.",
+        "Kualitas kamera masih standar di resolusi 720p."
+      ],
+      "buyIf": "Anda mencari laptop gaming entry-level bertenaga yang langsung siap pakai tanpa repot upgrade RAM serta mumpuni untuk content creation.",
+      "skipIf": "Anda membutuhkan laptop dengan mobilitas tinggi dan daya tahan baterai seharian penuh untuk bekerja di luar ruangan.",
+      "specs": {
+        "Processor": "Intel Core 7 processor 240H",
+        "Graphics": "NVIDIA GeForce RTX 4050 Laptop GPU 6GB",
+        "RAM": "16 GB DDR5 5600 MHz Dual Channel",
+        "Storage": "512 GB SSD NVMe PCIe Gen 4 plus satu slot M.2 kosong",
+        "Display": "15.6 inch IPS Full HD 180 Hz 100% sRGB",
+        "Operating System": "Windows 11 Home"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "asus-rog-xbox-ally-x20-bundle",
+      "title": "Review ASUS ROG XBOX Ally X20 Bundle: Handheld Mewah OLED",
+      "productName": "ASUS ROG XBOX Ally X20 Bundle",
+      "brand": "ASUS",
+      "category": "flagship",
+      "priceIdr": 45999000,
+      "priceLabel": "~Rp 46 jt",
+      "score": 9.1,
+      "verdictBadge": "Handheld Gaming Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-05",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JOdVSdZ-3Fo",
+      "youtubeTitle": "Limited Edition! Layar OLED, Baterai irit, Performa Kencang! Review ASUS ROG XBOX Ally X20 Bundle",
+      "image": "asus-rog-xbox-ally-x20-bundle.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: ASUS ROG XBOX Ally X20 Bundle",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DASUS%2520ROG%2520XBOX%2520Ally%2520X20%2520Bundle%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_asusrogxboxa",
+      "subId": "webapp_jagatreview_flagship_asusrogxboxa",
+      "tldr": "ASUS ROG XBOX Ally X20 Bundle menawarkan performa kencang Ryzen Z2 Extreme, layar OLED 7.4 inci, dan baterai sangat awet seharga Rp 45.999.000 untuk kolektor.",
+      "highlights": [
+        "Ditenagai prosesor AMD Ryzen Z2 Extreme dengan grafis RDNA 3.5",
+        "Layar sentuh OLED 7.4 inci beresolusi Full HD dengan refresh rate 120 Hz",
+        "Kapasitas RAM 24 GB LPDDR5X dan storage 1 TB SSD NVMe",
+        "Paket penjualan spesial anniversary mencakup kacamata AR ROG Xreal R1 dan case eksklusif",
+        "Baterai besar 80 Wh yang diklaim mampu bertahan hingga berjam-jam untuk gaming"
+      ],
+      "pros": [
+        "Performa stabil dan kencang untuk game AAA maupun produktivitas",
+        "Kualitas visual luar biasa berkat panel OLED premium",
+        "Daya tahan baterai sangat impresif di kelas handheld gaming PC"
+      ],
+      "cons": [
+        "Harga jual paket bundle tergolong sangat tinggi",
+        "Ketersediaan unit edisi spesial yang sangat terbatas"
+      ],
+      "buyIf": "Anda adalah kolektor sejati atau gamer yang menginginkan handheld gaming PC premium berfitur lengkap tanpa kompromi.",
+      "skipIf": "Anda memiliki anggaran terbatas dan mencari konsol handheld dengan value for money yang lebih terjangkau.",
+      "specs": {
+        "OS": "Windows 11 Home",
+        "Display": "7.4 inch OLED, Full HD (1920 x 1080), 120 Hz, HDR",
+        "Processor": "AMD Ryzen Z2 Extreme",
+        "Graphics": "AMD Radeon Graphics (RDNA 3.5)",
+        "RAM": "24 GB LPDDR5X 8000 MHz",
+        "Storage": "1 TB M.2 2280 NVMe PCIe Gen 4 SSD",
+        "Battery": "80 Wh",
+        "Connectivity": "WiFi 6i, Bluetooth 5.2, 2x USB Type-C"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "vivo-x500-pro-max",
+      "title": "Review Vivo X500 Pro Max: Flagship Kamera 4K 240 FPS",
+      "productName": "Vivo X500 Pro Max",
+      "brand": "Vivo",
+      "category": "flagship",
+      "priceIdr": 29999000,
+      "priceLabel": "~Rp 30 jt",
+      "score": 9.2,
+      "verdictBadge": "Flagship Kamera Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-03",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rFPdG-F7bsA",
+      "youtubeTitle": "Review vivo X500 Pro Max: 4K 240 FPS, Dimensity 9600 Pro, OriginOS 7, Storage 1TB, Layak Upgrade?",
+      "image": "vivo-x500-pro-max.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Vivo X500 Pro Max",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DVivo%2520X500%2520Pro%2520Max%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_flagship_vivox500prom",
+      "subId": "webapp_jagatreview_flagship_vivox500prom",
+      "tldr": "Vivo X500 Pro Max adalah smartphone flagship dengan kamera ZEISS terbaik, perekaman 4K 240 FPS pertama di dunia, dan chipset Dimensity 9600 Pro.",
+      "highlights": [
+        "Kamera utama sensor berkemampuan LOFIC dengan kolaborasi ZEISS dan ZEISS T* Coating",
+        "Mendukung perekaman video 4K 240 FPS dan 4K 120 FPS pada kamera telefoto",
+        "Ditenagai MediaTek Dimensity 9600 Pro dengan fabrikasi 2nm yang sangat kencang",
+        "Baterai besar 7800 mAh berteknologi silikon karbon dengan pengisian 90 watt",
+        "Ekosistem OriginOS 7 yang mendukung integrasi mendalam dengan perangkat Apple"
+      ],
+      "pros": [
+        "Hasil foto dan video kelas atas dengan dynamic range luas dan minim flare",
+        "Tersedia Photographer Kit opsional dengan lensa tambahan 200 mm dan 400 mm",
+        "Fitur konektivitas dan sensor lengkap termasuk IP68/IP69 serta WiFi 7"
+      ],
+      "cons": [
+        "Antarmuka menu kamera bawaan tergolong rumit bagi pengguna awam",
+        "Bobot perangkat masih terasa cukup berat di tangan",
+        "Masih ada sedikit stutter pada stabilisasi video low-light di resolusi 30 fps"
+      ],
+      "buyIf": "Anda adalah content creator atau mobile photographer yang membutuhkan kualitas kamera kelas atas dengan kemampuan zoom dan video profesional.",
+      "skipIf": "Anda mencari smartphone yang ringan, antarmuka kamera yang sangat simpel, atau memiliki anggaran terbatas.",
+      "specs": {
+        "Display": "AMOLED LTPO 6.85 inci, 3168 x 1440 piksel, 144 Hz",
+        "Processor": "MediaTek Dimensity 9600 Pro",
+        "RAM": "12 GB LPDDR5X",
+        "Storage": "512 GB / 1 TB UFS 4.1",
+        "Rear Camera": "50 MP Utama (LOFIC), 50 MP Ultrawide, 200 MP ZEISS Apo Telefoto",
+        "Front Camera": "50 MP Autofokus",
+        "Battery": "7800 mAh, 90W Flash Charge",
+        "OS": "OriginOS 7 berbasis Android 17",
+        "IP Rating": "IP68 dan IP69"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "hp-omnibook-3-16",
+      "title": "Review HP OmniBook 3 16: Snapdragon C Murah dan Irit",
+      "productName": "HP OmniBook 3 16",
+      "brand": "HP",
+      "category": "budget",
+      "priceIdr": 10999000,
+      "priceLabel": "~Rp 11 jt",
+      "score": 8.3,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-01",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qNqVECxLZEs",
+      "youtubeTitle": "Laptop dengan CPU Qualcomm Paling Terjangkau: Review HP OmniBook 3 16-ct0555QU",
+      "image": "hp-omnibook-3-16.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: HP OmniBook 3 16",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHP%2520OmniBook%25203%252016%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_budget_hpomnibook31",
+      "subId": "webapp_jagatreview_budget_hpomnibook31",
+      "tldr": "HP OmniBook 3 16 menawarkan layar lega dan baterai tahan belasan jam dengan harga Rp10.999.000, sangat cocok untuk pelajar dan pekerja kantoran.",
+      "highlights": [
+        "Ditenagai prosesor entry-level Qualcomm Snapdragon C berkonfigurasi 8-core",
+        "Dilengkapi layar IPS 16 inci beresolusi 2K dengan aspek rasio 16:10",
+        "Sistem pendingin pasif tanpa kipas membuat laptop bekerja tanpa suara bising",
+        "Daya tahan baterai sangat impresif mencapai hampir 13 jam untuk pemakaian normal",
+        "Sudah termasuk sistem operasi Windows 11 dan bonus Microsoft Office"
+      ],
+      "pros": [
+        "Baterai sangat awet tembus belasan jam dengan pengisian daya di bawah 2 jam",
+        "Desain bodi tipis, profesional, dan relatif ringan untuk ukuran layar 16 inci",
+        "Konektor sangat lengkap termasuk port USB-C multifungsi dan HDMI"
+      ],
+      "cons": [
+        "RAM 8 GB bersifat onboard dan tidak dapat di-upgrade",
+        "Gamut warna layar belum 100% sRGB sehingga kurang optimal untuk desain profesional",
+        "Kamera belum mendukung fitur Windows Studio Effect"
+      ],
+      "buyIf": "Anda membutuhkan laptop berlayar besar dengan baterai sangat irit untuk menunjang aktivitas kerja harian atau kuliah.",
+      "skipIf": "Anda memerlukan performa tinggi untuk gaming berat, rendering profesional, atau layar dengan akurasi warna tinggi.",
+      "specs": {
+        "Processor": "Qualcomm Snapdragon C110-100",
+        "RAM": "8 GB LPDDR5 6400 MHz",
+        "Storage": "256 GB SSD M.2 NVMe PCIe Gen 3",
+        "Display": "16 inci IPS 2K (1920 x 1200)",
+        "Graphics": "Qualcomm Adreno GPU A643",
+        "Battery": "41 Wh",
+        "Operating System": "Windows 11"
       },
       "featured": false,
       "status": "publish"

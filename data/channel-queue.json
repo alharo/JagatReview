@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-30T13:30:08.300Z",
-  "lastResult": "published:elecom-de-a07",
+  "lastRunAt": "2026-12-30T13:50:12.310Z",
+  "lastResult": "published:10 (samsung-m70h...)",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -16,7 +16,17 @@
     "QQJnsdffCpY",
     "fgk5-DNZMs4",
     "xBLTCmonFJs",
-    "pCqtdb0FZAE"
+    "pCqtdb0FZAE",
+    "xVaj-LmB9Sc",
+    "3fkHVAOOHZ8",
+    "tbO3_9xmQ7A",
+    "UqtKuoFvZX8",
+    "WHzgebA-R14",
+    "OpQl_gLSxAY",
+    "GZDogj70IDg",
+    "JOdVSdZ-3Fo",
+    "rFPdG-F7bsA",
+    "qNqVECxLZEs"
   ],
   "skipped": [
     {
@@ -60,9 +70,124 @@
       "title": "JAJAL XPENG LO3 di Bali, Sambil Lihat Terbang Perdana Aridge X3!",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-30T13:29:58.859Z"
+    },
+    {
+      "videoId": "T1TXAepcTVA",
+      "title": "Performa MediaTek 9600 Pro! Sekencang Apa? Beneran Monster Flagship 2027?",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-30T13:47:33.337Z"
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-30T13:50:12.310Z",
+      "trigger": "workflow_dispatch",
+      "runId": "52760554668",
+      "batchTarget": 10,
+      "status": "published",
+      "publishedCount": 10,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "samsung-m70h",
+          "productName": "Samsung M70H",
+          "videoId": "xVaj-LmB9Sc",
+          "videoDate": "2026-12-15",
+          "category": "midrange",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "asus-expert-series-2026-12",
+          "productName": "ASUS Expert Series (2026-12)",
+          "videoId": "3fkHVAOOHZ8",
+          "videoDate": "2026-12-14",
+          "category": "midrange",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "infinix-xpad-30",
+          "productName": "Infinix XPad 30",
+          "videoId": "tbO3_9xmQ7A",
+          "videoDate": "2026-12-13",
+          "category": "budget",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        },
+        {
+          "slug": "advan-mini-pc-ryzen-5",
+          "productName": "Advan Mini PC Ryzen 5",
+          "videoId": "UqtKuoFvZX8",
+          "videoDate": "2026-12-12",
+          "category": "budget",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "iqoo-16",
+          "productName": "iQOO 16",
+          "videoId": "WHzgebA-R14",
+          "videoDate": "2026-12-11",
+          "category": "flagship",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        },
+        {
+          "slug": "huawei-watch-6",
+          "productName": "Huawei Watch 6",
+          "videoId": "OpQl_gLSxAY",
+          "videoDate": "2026-12-11",
+          "category": "flagship",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "acer-nitro-v-15",
+          "productName": "Acer Nitro V 15",
+          "videoId": "GZDogj70IDg",
+          "videoDate": "2026-12-07",
+          "category": "midrange",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "asus-rog-xbox-ally-x20-bundle",
+          "productName": "ASUS ROG XBOX Ally X20 Bundle",
+          "videoId": "JOdVSdZ-3Fo",
+          "videoDate": "2026-12-05",
+          "category": "flagship",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "vivo-x500-pro-max",
+          "productName": "Vivo X500 Pro Max",
+          "videoId": "rFPdG-F7bsA",
+          "videoDate": "2026-12-03",
+          "category": "flagship",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "hp-omnibook-3-16",
+          "productName": "HP OmniBook 3 16",
+          "videoId": "qNqVECxLZEs",
+          "videoDate": "2026-12-01",
+          "category": "budget",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "T1TXAepcTVA",
+          "title": "Performa MediaTek 9600 Pro! Sekencang Apa? Beneran Monster Flagship 2027?",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "10 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-30T13:30:08.300Z",
       "trigger": "workflow_dispatch",
@@ -392,83 +517,83 @@
     {
       "videoId": "xVaj-LmB9Sc",
       "title": "Smart TV Mini LED 4K Harga Mulai Rp 4 Jutaan! - Review Samsung M70H",
-      "publishedAt": "2026-12-16",
-      "publishedText": "2 mgg lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-12-15",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1033,
-      "description": ""
+      "description": "Smart TV dari Samsung ini sudah tawarkan resolusi 4K dan tersedia mulai harga Rp 4 jutaan saja untuk ukuran 43\". Ini memang terkesan menawarkan fitur esensial saja, cocok untuk yg mencari Smart TV modern untuk streaming konten. Bagaimana kualitas tampilan dan audio yang ditawarkan?\n\nInformasi terkait harga:\nSamsung MiniLED M70H 4K Samsung Vision AI Smart TV (2026)\n\nVarian dan Harga:\n43\" Rp4,999,000\n50\" Rp6,499,000\n55\" Rp7,999,000\n65\" Rp10,499,000\n75\" Rp16,999,000\n85\" Rp28,999,000\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nPengujian: Dzaky Alwan\nEditing: M. Restu Ardiansyah\n\nTimestamp:\n00:00 Pembukaan\n00:48 Samsung Mini LED M70H\n01:15 Paket Penjualan\n01:27 Desain\n02:44 Spesifikasi\n04:06 Konektor I/O\n04:39 Penggunaan\n06:28 Pengalaman Pakai\n12:55 Konsumsi Daya\n13:33 Harga\n14:38 Hal yg Perlu Diperhatikan\n15:15 Poin Menarik\n16:15 Penutup"
     },
     {
       "videoId": "3fkHVAOOHZ8",
       "title": "Jangan Asal Beli Laptop/PC Desktop Buat Kerja! Feat. ASUS Expert Series",
-      "publishedAt": "2026-12-16",
-      "publishedText": "2 mgg lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-12-14",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 686,
-      "description": ""
+      "description": "In this economy, don't make the mistake of buying the wrong laptop/desktop PC to make money. The wrong purchase can result in a loss and unfinished work. What are some tips? Watch this video until the end.\n\n#ASUS #ExpertBook #ExpertCenter #MendingChooseExpertBook #MendingChooseExpertCenter\n\nHost: Dedy Irvan\nScript: Gatot Tri Yuwono\nEditor: Dian\n\nTimestamp:\n00:00 Opening\n00:37 Check This Before Buying!\n00:51 Upgradeability\n01:46 Durability\n02:12 Warranty\n02:42 Which One to Choose?\n03:01 ASUS Expert Series\n03:15 ExpertBook P Series at a glance\n04:25 ExpertBook P1 line\n04:52 ExpertBook P3 line\n05:23 ExpertBook P5 line\n06:17 ExpertBook P Series Upgradeability\n06:28 ExpertBook P Series Features\n07:08 ExpertCenter P Series (Desktop PC)\n07:14 ExpertCenter P500\n07:43 ExpertCenter P700\n08:48 ExpertCenter P AiO Series\n09:06 ExpertCenter P400 AiO\n09:23 ExpertCenter P600 AiO\n10:19 ExpertCenter Guarantee\n10:38 Closing"
     },
     {
       "videoId": "tbO3_9xmQ7A",
       "title": "Review Infinix XPad 30: Standar Tablet Entry Level 2026? 11 Inci, Helio G88, RAM 6GB, XOS 16",
-      "publishedAt": "2026-12-16",
-      "publishedText": "2 mgg lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-12-13",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 940,
-      "description": ""
+      "description": "The Infinix XPad 30 is an entry-level tablet from Infinix for late 2026.\nWith a new normal price of around 3 million rupiah, it features a Helio G88 SoC, 6GB of RAM, an 11-inch display, and comes with XOS 16, Android 16, which is packed with features.\nSoftware is arguably the most improved aspect compared to the previous generation. What are the improvements?\n\nTimestamp\n00:00 What's Interesting?\n\n00:46 About the Infinix XPad 30\n01:08 Sales Package\n01:20 Design\n02:01 Speakers\n02:17 Display\n03:14 Camera\n03:30 Internal Specifications\n05:00 XOS 16 Android 16\n07:10 Productivity\n08:46 Benchmark Testing\n09:10 Gaming Testing\n10:18 Camera Testing\n12:22 Battery and Charging Testing\n13:10 Miscellaneous Testing\n13:34 Price\n13:43 Things to Note\n14:09 Interesting Points\n14:46 Conclusion\n\nHost: Dedy Irvan\nScript: Chrissanto Ukardi\nTester: Hashfi\nB-Roll: Deden\nEditor: Nyoman Agil P.S.\n\nPurchase Link:\nInfinix XPAD 30 4/128GB\nhttps://shopee.co.id/Infinix-XPAD-30-... Params=%7B%22display_model_id%22%3A436740535377%2C%22model_selection_logic%22%3A3%7D&image_ids=id-11134207-81zto-mw5e2vplsm4g89\n\nInfinix XPAD 30 6/128GB\nhttps://shopee.co.id/Infinix-XPAD-30-... Params=%7B%22display_model_id%22%3A311740325541%2C%22model_selection_logic%22%3A3%7D&image_ids=id-11134207-81zti-mw5e2vpl1xce0d"
     },
     {
       "videoId": "UqtKuoFvZX8",
       "title": "PC Mungil Anti Ribet yang Hemat Listrik! Review ADVAN Mini PC",
-      "publishedAt": "2026-12-16",
-      "publishedText": "2 mgg lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-12-12",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 849,
-      "description": ""
+      "description": "With PC component prices skyrocketing, a Mini PC like this could be a solution for those looking for an affordable desktop PC. It's priced at just 5 million rupiah. It already offers excellent performance, powered by an AMD Ryzen 5 3501U, 8GB of RAM, and an SSD for storage. Want to upgrade the RAM? You can. Want to upgrade the SSD? Just add one; no need to replace the existing one. What's clear is that this Mini PC is incredibly easy to set up—just plug it in and it's ready to go.\n\nHost: Dedy Irvan\nEditor: Nyoman Agil P.S.\nScript: Rifqi S\nTesting: Robin\n\nTimestamp\n00:00 - Opening\n01:26 - Main Specifications\n02:32 - Body, Materials, and Design\n03:18 - Dimensions and Weight\n03:33 - Portable Monitor\n05:16 - Connectors and Buttons\n06:28 - Cooling System\n06:37 - Performance Aspects\n06:48 - Performance Consistency - Cinebench R23 Stability Test\n07:15 - Content Creation Test\n08:40 - Gaming Test\n10:22 - Storage Test\n10:33 - Power Consumption and Electricity Cost Calculation\n11:40 - Price and Sales Package\n12:01 - Things to Note\n12:30 - Interesting Points\n13:31 - Conclusion"
     },
     {
       "videoId": "WHzgebA-R14",
       "title": "Super Kencang, Gaming Ray-Tracing, Baterai Awet - Review iQOO 16",
-      "publishedAt": "2026-12-16",
-      "publishedText": "2 mgg lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-12-11",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1615,
-      "description": ""
+      "description": "The premium iQOO smartphone is back! It's the iQOO 16, powered by the Snapdragon 8 Elite Extreme Gen 6, the fastest SoC available today! But is this smartphone solely focused on performance? Does it offer anything else that makes it worthy of competing with other flagship smartphones?\n\nProduct Purchase Information:\n\nTokopedia\niQOO 16 - https://tk.tokopedia.com/ZSGYW3wwj/\niQOO 16s - https://tk.tokopedia.com/ZSGYWvREr/\n\nShopee\niQOO 16 - https://id.shp.ee/6PSQNCx1\niQOO 16s - https://id.shp.ee/zTigEMMg\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nTesting: Yufianto Gunawan, Hashfi Fahlevi\nEditing: Nyoman Agil Putra Sudiana\n\nTimestamp:\n00:00 Opening\n00:49 iQOO 16\n01:04 Sales Package\n01:21 Design\n03:37 Display\n05:33 Camera\n06:52 Specifications\n08:34 Operating System\n09:40 Results Benchmarks\n11:03 Gaming Test\n14:02 Camera Test\n21:20 Battery Life\n22:08 Charging\n22:38 Miscellaneous Tests\n22:59 Price\n24:28 Things to Note\n25:18 Points of Interest\n26:17 Conclusion"
     },
     {
       "videoId": "OpQl_gLSxAY",
       "title": "Smartwatch Kelas Atas yang Mewah, Canggih, dan Fiturnya Melimpah! Review HUAWEI WATCH 6",
-      "publishedAt": "2026-12-16",
-      "publishedText": "2 mgg lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-12-11",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 822,
-      "description": ""
+      "description": "The HUAWEI WATCH 6 is Huawei's latest high-end smartwatch. This marks the first time the HUAWEI WATCH Number series has officially arrived in Indonesia. It has an elegant appearance and features an AMOLED display with Spherical Sapphire Glass. It boasts a wealth of features, including AI features and the XTAP 2.0 sensor, typically only found on the WATCH Ultimate. Curious about its full capabilities? Check out this video!\n\nHost: Dedy Irvan\nScript: Naufal Ramadhan\nTesting: Dzaky Alwan\nEditor: Nyoman\n\nTimestamp:\n00:00 Opening\n00:51 HUAWEI WATCH 6\n01:35 Sales Package\n01:45 Design and Specifications\n04:04 Health Features\n06:13 Sports Features\n07:38 Other Features\n09:18 Battery\n10:44 HUAWEI WATCH 6 Pro\n11:52 Things to Note\n12:12 Interesting Points\n12:57 Conclusion"
     },
     {
       "videoId": "GZDogj70IDg",
       "title": "Laptop Gaming Entry Level Langsung Siap Pakai! Review Acer Nitro V 15",
-      "publishedAt": "2026-12-09",
-      "publishedText": "3 mgg lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-12-07",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 978,
-      "description": ""
+      "description": "Looking for an affordable gaming laptop with dual-channel RAM in 2026? Here's the answer! This latest gaming laptop from Acer comes with an Intel Core 7 240H processor with 10 cores and 16 threads. It comes with 16GB of dual-channel RAM, so no need to upgrade. The discrete GPU is an NVIDIA GeForce RTX 4050 Laptop GPU with 6GB of VRAM. It supports DLSS and Frame Generation. The screen is similar to a high-end gaming laptop, with 100% sRGB coverage and a 180Hz refresh rate. The warranty? It's 3 years, and if you buy it from Agres.ID, you'll get additional Agres Care protection for the first year.\n\nHost: Dedy Irvan\nScript: Rifqi S\nTesting: Robin\nEditor: Dian Syarifudin\n\nTimestamp\n00:00 - Opening\n01:00 - Main Specifications\n02:16 - Body, Materials, and Design\n02:35 - Dimensions and Weight\n02:57 - Display\n03:58 - Camera, Microphone, and Audio\n05:09 - Connectors\n05:31 - Keyboard and Touchpad\n06:18 - Cooling System\n06:35 - Performance Aspects\n06:49 - Performance Consistency - Cinebench R23 Stability Test\n07:27 - Content Creation Test\n08:47 - 3DMark Graphics Score\n09:02 - Gaming Test\n12:47 - Storage Test\n12:58 - Battery Test\n13:30 - Price, Sales Package, and Warranty\n14:37 - Things to Consider\n14:52 - Points Interesting\n15:35 - Conclusion"
     },
     {
       "videoId": "JOdVSdZ-3Fo",
       "title": "Limited Edition! Layar OLED, Baterai irit, Performa Kencang! Review ASUS ROG XBOX Ally X20 Bundle",
-      "publishedAt": "2026-12-09",
-      "publishedText": "3 mgg lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-12-05",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1416,
-      "description": ""
+      "description": "This one could be considered a Super Premium Handheld Gaming PC. Just looking at the design, it already feels luxurious with gold accents and a special ROG 20th Anniversary sticker. Performance remains fast thanks to the AMD Ryzen Z2 Extreme with 8 Cores/16 Threads. It has 24 GB of LPDDR5X RAM and 1 TB of storage. The screen has been upgraded, now using a 7.4-inch OLED panel. The joystick also uses a TMR Joystick, which is more precise and more power efficient. The battery remains the same, 80 Wh, but when we tested it, it lasted up to 12 hours!\n\nBundle Package: https://rog.asus.com/id/gaming-handhe...\n\nStandalone: ​​https://rog.asus.com/id/gaming-handhe...\n\nHost: Dedy Irvan\nScript: Rifqi S\nTesting: Dzaky\nEditor: Dian Syarifudin\n\nTimestamp\n00:00 - Opening\n01:06 - Main Specifications\n02:54 - Body, Material & Design\n03:48 - Dimensions and Weight\n04:11 - Display\n06:15 - Microphone & Audio\n07:07 - Connectors & Buttons\n07:46 - Controller\n09:02 - Security System\n09:09 - Cooling System\n09:22 - Supporting Software\n10:20 - Performance Consistency - Cinebench R23 Stability Test\n11:52 - 3DMark\n12:55 - Gaming Test - Cyberpunk 2077 Internal Benchmark\n14:24 - Gaming Test\n16:41 - Content Creation Test\n17:59 - Storage Test\n18:13 - Battery Test\n19:59 - Price, Sales Package & Warranty\n20:41 - Things to Note\n21:14 - Points of Interest\n22:32 - Conclusion"
     },
     {
       "videoId": "rFPdG-F7bsA",
       "title": "Review vivo X500 Pro Max: 4K 240 FPS, Dimensity 9600 Pro, OriginOS 7, Storage 1TB, Layak Upgrade?",
-      "publishedAt": "2026-12-09",
-      "publishedText": "3 mgg lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-12-03",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 2062,
-      "description": ""
+      "description": "Vivo's best smartphone is finally officially available in Indonesia. So far, only the Vivo X500 Pro Max has been powered by the Dimensity 9600 Pro SoC, MediaTek's fastest SoC for 2026.\nThe camera is also impressive, still in collaboration with ZEISS. The main camera sensor uses LOFIC technology and supports 4K 240 FPS video recording, making it the first time in the world that video recording at this speed has been achieved on a smartphone.\nWho is a smartphone with a camera this advanced? Is it right for you?\n\nHost: Dedy Irvan\nScript: Chrissanto Ukardi\nTester: Ihsanul Ikhwan\nBRoll: Restu\nEditor: Restu\n\nTimestamp\n00:00 Finally Official\n01:01 About the Vivo X500 Series\n01:47 Sales Package\n02:25 Design\n04:21 Speakers\n04:37 Display\n05:53 Camera\n08:50 Photographer Kit\n09:51 Internal Specifications\n11:29 Features\n14:28 Benchmark Testing\n15:42 Gaming Testing\n17:25 Camera Testing\n29:52 Battery and Charging Testing\n30:38 Miscellaneous Testing\n30:50 Price\n31:06 Things to Note\n32:08 Interesting Points\n33:04 Conclusion"
     },
     {
       "videoId": "T1TXAepcTVA",
@@ -482,11 +607,11 @@
     {
       "videoId": "qNqVECxLZEs",
       "title": "Laptop dengan CPU Qualcomm Paling Terjangkau: Review HP OmniBook 3 16-ct0555QU",
-      "publishedAt": "2026-12-02",
-      "publishedText": "4 mgg lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-12-01",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 881,
-      "description": ""
+      "description": "Finally, a laptop with Qualcomm's most affordable processor has arrived. This HP laptop boasts an octa-core configuration and 8GB of LPDDR5-6400 RAM. It boasts a large 16-inch display with an IPS panel. It also comes with a full range of connectors, eliminating the need to carry a converter. Interestingly, the battery lasts for dozens of hours, making it powerful enough for a full day's work. Charging time is even less than two hours.\n\n#Qualcomm #SnapdragonC #HP #OmniBook3\n\nHost: Dedy Irvan\nScript: Gatot Tri YUWONO\nTesting: Hashfi\nEditor: Dian Syarifudin\n\nTimestamp:\n00:00 Opening\n00:57 HP OmniBook 3 16-ct0555QU\n01:16 Specifications\n02:45 Body\n03:42 Display\n04:36 Camera & Microphone\n05:33 Audio\n05:51 Connectors\n06:10 Keyboard\n06:37 Touchpad\n06:56 Cooling System\n07:20 Performance Aspects\n07:27 Synthetic Performance Test\n08:17 Daily Application Test\n09:16 Gaming Test\n10:25 Surface Temperature\n10:40 Storage Test\n10:55 Battery Test\n12:18 Price, Bonuses, Warranty\n12:38 Things to Consider Important Notes\n12:50 Interesting Points\n13:38 Conclusion & Closing"
     },
     {
       "videoId": "1e_PbxpM0uI",
