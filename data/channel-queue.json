@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-30T13:50:12.310Z",
-  "lastResult": "published:10 (samsung-m70h...)",
+  "lastRunAt": "2026-12-30T14:25:20.158Z",
+  "lastResult": "published:hp-omnibook-3-14-hv0037au",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -26,7 +26,8 @@
     "GZDogj70IDg",
     "JOdVSdZ-3Fo",
     "rFPdG-F7bsA",
-    "qNqVECxLZEs"
+    "qNqVECxLZEs",
+    "1e_PbxpM0uI"
   ],
   "skipped": [
     {
@@ -79,6 +80,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-30T14:25:20.158Z",
+      "trigger": "cron",
+      "runId": "52769264324",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "hp-omnibook-3-14-hv0037au",
+          "productName": "HP OmniBook 3 14-hv0037AU",
+          "videoId": "1e_PbxpM0uI",
+          "videoDate": "2026-11-30",
+          "category": "midrange",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T13:50:12.310Z",
       "trigger": "workflow_dispatch",
@@ -617,10 +640,10 @@
       "videoId": "1e_PbxpM0uI",
       "title": "Laptop AMD \"Zen 5\" Entry Level yg Siap Pakai: Review HP OmniBook 3 14-hv0037AU",
       "publishedAt": "2026-11-30",
-      "publishedText": "1 bln lalu",
-      "publishedExact": false,
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 891,
-      "description": ""
+      "description": "This is HP's latest entry-level thin and light laptop, the HP Omnibook 3 AMD 14-hv0037AU. It features a metal chassis, making it feel sturdy in the hand. It uses an AMD Ryzen AI 5 430 processor with 4 cores and 8 threads, perfect for multitasking and other office tasks. It comes with 16GB of RAM and 512GB of storage. The connectors are complete, so you don't need to worry about USB adapters. The warranty is also complete, with an international warranty for the first year.\n\nHost: Dedy Irvan\nScript: Rifqi S\nTesting: Dzaky\nEditor: Restu\n\nTimestamp\n00:00 - Opening\n00:52 - Main Specifications\n01:59 - Body, Materials, and Design\n02:23 - Dimensions and Weight\n02:45 - Display\n03:25 - Camera, Microphone, and Audio\n05:01 - Connectors\n05:19 - Keyboard and Touchpad\n06:02 - Security System\n06:11 - Cooling System\n06:17 - Additional Features\n06:37 - Performance Consistency - Cinebench R23\n07:25 - Disclaimer\n07:38 - Content Creation Testing\n09:50 - Gaming Testing\n11:22 - Storage Testing\n11:34 - Battery Testing\n12:21 - Price, Sales Package, and Warranty\n12:38 - Things to Note\n13:14 - Points Interesting\n2:00 PM - Conclusion"
     },
     {
       "videoId": "SA5jRjtpwl4",

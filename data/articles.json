@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T13:50:15.585Z",
+  "lastSyncedAt": "2026-12-30T14:25:21.924Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 21,
+  "totalArticles": 22,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -1045,6 +1045,60 @@
         "Graphics": "Qualcomm Adreno GPU A643",
         "Battery": "41 Wh",
         "Operating System": "Windows 11"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "hp-omnibook-3-14-hv0037au",
+      "title": "Review HP OmniBook 3 14 inci: Laptop Tipis Baterai Super Awet",
+      "productName": "HP OmniBook 3 14-hv0037AU",
+      "brand": "HP",
+      "category": "midrange",
+      "priceIdr": 17499000,
+      "priceLabel": "~Rp 17,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Layak Beli",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-30",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1e_PbxpM0uI",
+      "youtubeTitle": "Laptop AMD \"Zen 5\" Entry Level yg Siap Pakai: Review HP OmniBook 3 14-hv0037AU",
+      "image": "hp-omnibook-3-14-hv0037au.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: HP OmniBook 3 14-hv0037AU",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHP%2520OmniBook%25203%252014-hv0037AU%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_midrange_hpomnibook31",
+      "subId": "webapp_jagatreview_midrange_hpomnibook31",
+      "tldr": "HP OmniBook 3 14 inci hadir dengan prosesor AMD Ryzen AI 5 430, baterai super awet hingga 16 jam, dan bodi metal kokoh. Dibanderol Rp17,4 jutaan, laptop ini sangat cocok untuk pekerja kantoran, pelajar, dan mahasiswa.",
+      "highlights": [
+        "Ditenagai prosesor AMD Ryzen AI 5 430 lengkap dengan NPU berkinerja 50 TOPS",
+        "Konfigurasi RAM 16 GB DDR5 yang masih bisa di-upgrade ke dual channel dengan slot SODIM ganda",
+        "Daya tahan baterai luar biasa mencapai hingga 16 jam untuk pemutaran video lokal",
+        "Konektivitas sangat lengkap termasuk port USB-C, HDMI, dan dukungan Wi-Fi 7",
+        "Paket penjualan sudah termasuk Windows 11 Home dan Microsoft Office permanen"
+      ],
+      "pros": [
+        "Bodi metal kokoh dengan desain formal yang elegan dan portabel",
+        "Daya tahan baterai sangat awet untuk menemani aktivitas kerja seharian penuh",
+        "Kamera 1080p dengan inframerah untuk Windows Hello dan fitur AI Noise Reduction yang handal"
+      ],
+      "cons": [
+        "RAM bawaan masih menggunakan konfigurasi single channel",
+        "Gamut warna layar belum 100% sRGB sehingga kurang optimal untuk content creator profesional",
+        "Durasi pengisian daya baterai tergolong agak lama"
+      ],
+      "buyIf": "Anda membutuhkan laptop tipis dan ringan dengan baterai sangat awet untuk menunjang produktivitas harian, kuliah, atau kerja kantoran.",
+      "skipIf": "Anda adalah seorang content creator profesional yang membutuhkan akurasi warna layar tinggi 100% sRGB.",
+      "specs": {
+        "Processor": "AMD Ryzen AI 5 430",
+        "NPU": "AMD Ryzen AI up to 50 TOPS",
+        "Graphics": "AMD Radeon 840M Graphics",
+        "RAM": "16 GB DDR5 5600 SODIM (Upgradeable)",
+        "Storage": "512 GB SSD NVMe PCIe Gen 4",
+        "Display": "14 inci IPS, 1920 x 1200 piksel, 60 Hz",
+        "Battery": "60 Wh",
+        "OS": "Windows 11 Home",
+        "Connectivity": "Wi-Fi 7, Bluetooth",
+        "Weight": "1.49 kg"
       },
       "featured": false,
       "status": "publish"
