@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T17:44:30.531Z",
+  "lastSyncedAt": "2026-12-30T18:24:04.663Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 30,
+  "totalArticles": 31,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -1451,6 +1451,53 @@
         "Battery Life": "Hingga 10-11 hari penggunaan normal",
         "Strap": "Airbag strap ukuran M dan L",
         "Health Features": "Minimally Disruptive ABPM, Health Glance, ECG, SPO2, Stress, Sleep"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "hp-printer-series",
+      "title": "Panduan Memilih Printer HP Sesuai Kebutuhan Rumah dan Kantor",
+      "productName": "HP Printer Series",
+      "brand": "HP",
+      "category": "pc-layar",
+      "priceIdr": 1500000,
+      "priceLabel": "~Rp 1,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-17",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IgxBxXfs0fw",
+      "youtubeTitle": "Jangan Asal Pilih Printer! - Mengenal Seri Printer Bersama HP",
+      "image": "hp-printer-series.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: HP Printer Series",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHP%2520Printer%2520Series%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_pclayar_hpprinterser",
+      "subId": "webapp_jagatreview_pclayar_hpprinterser",
+      "tldr": "Printer HP menawarkan beragam lini mulai dari SmartTank, DeskJet, OfficeJet, hingga LaserJet untuk kebutuhan cetak rumahan dan bisnis.",
+      "highlights": [
+        "HP menyediakan lini SmartTank dengan sistem tangki tinta berkapasitas besar dan hemat biaya cetak per halaman.",
+        "Lini HP DeskJet dirancang ringkas dengan sistem cartridge untuk penggunaan rumahan bervolume rendah.",
+        "HP OfficeJet mendukung kebutuhan bisnis dengan cetak warna hingga ukuran A3 dan fitur ADF.",
+        "HP LaserJet menggunakan toner berbasis laser yang ideal untuk cetak dokumen teks hitam putih berkecepatan tinggi.",
+        "Tersedia garansi resmi hingga 3 tahun dengan layanan on-site service di berbagai wilayah Indonesia."
+      ],
+      "pros": [
+        "Pilihan lini produk sangat beragam sesuai kebutuhan spesifik",
+        "Biaya cetak efisien pada model tangki tinta dan laser",
+        "Fitur konektivitas nirkabel dan aplikasi mobile yang praktis"
+      ],
+      "cons": [
+        "Model cartridge standar memiliki biaya cetak lebih tinggi jika dipakai intensif",
+        "Perlu perawatan berkala agar print head printer inkjet tidak mudah menyumbat"
+      ],
+      "buyIf": "Anda membutuhkan perangkat cetak dokumen yang andal untuk keperluan sekolah, rumah, maupun operasional bisnis.",
+      "skipIf": "Anda sama sekali tidak pernah mencetak dokumen fisik dan sudah sepenuhnya menerapkan sistem paperless.",
+      "specs": {
+        "Kategori Utama": "Home Printing dan Office Printing",
+        "Lini Produk": "SmartTank, DeskJet, OfficeJet, LaserJet",
+        "Konektivitas": "USB, Wi-Fi, Mobile App",
+        "Garansi": "1 hingga 3 tahun dengan on-site service"
       },
       "featured": false,
       "status": "publish"

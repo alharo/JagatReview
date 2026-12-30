@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-30T17:44:27.170Z",
-  "lastResult": "published:vivo-v80",
+  "lastRunAt": "2026-12-30T18:24:01.953Z",
+  "lastResult": "published:hp-printer-series",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -35,7 +35,8 @@
     "86p-lZtR_VE",
     "A5oumqhScdQ",
     "Im1PPefauRk",
-    "NWID92DnPhY"
+    "NWID92DnPhY",
+    "IgxBxXfs0fw"
   ],
   "skipped": [
     {
@@ -94,6 +95,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-30T18:24:01.953Z",
+      "trigger": "cron",
+      "runId": "52812325374",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "hp-printer-series",
+          "productName": "HP Printer Series",
+          "videoId": "IgxBxXfs0fw",
+          "videoDate": "2026-11-17",
+          "category": "pc-layar",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T17:44:27.170Z",
       "trigger": "cron",
@@ -873,11 +896,11 @@
     {
       "videoId": "IgxBxXfs0fw",
       "title": "Jangan Asal Pilih Printer! - Mengenal Seri Printer Bersama HP",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-17",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 693,
-      "description": ""
+      "description": "Seiring berjalannya waktu, Printer bukan hanya digunakan untuk mencetak saja. Fungsinya lebih beragam, termasuk bisa scanning, fax, terhubung dengan WiFi, Duplex, dan banyak lagi. Tapi apakah kita semua butuh fitur itu? dan Printer seperti apa yang paling ideal untuk kita? Simak pembahasannya dalam video kali ini!\n\nHost: Dedy Irvan\nScript: Naufal Ramadhan\nEditor: Dian Syarifudin\n\n00:00 Pembukaan\n00:43 Seri Printer HP\n01:39 Home Printing\n01:53 HP SmartTank\n04:33 HP DeskJet\n06:17 Office Printing\n06:40 HP OfficeJet\n08:33 HP LaserJet\n10:29 Garansi dan ketersediaan\n11:02 Penutup"
     },
     {
       "videoId": "wdV9dNN785s",
