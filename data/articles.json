@@ -1,0 +1,490 @@
+{
+  "lastSyncedAt": "2026-12-30T09:50:57.001Z",
+  "source": "csv",
+  "autoBatchSize": 10,
+  "siteTitle": "",
+  "footerText": "",
+  "seoSettings": {
+    "metaDescription": "Ringkasan review gadget dan smartphone terbaru dari referensi YouTube JagatReview: kelebihan, kekurangan jujur, spesifikasi inti, dan link toko resmi Shopee. Ringan dibuka dari HP.",
+    "titleTemplate": "{product}: Review Ringkas, Harga & Plus-Minus — {site}",
+    "googleSiteVerification": "",
+    "bingSiteVerification": "",
+    "yandexSiteVerification": "",
+    "naverSiteVerification": "",
+    "defaultOgImage": "",
+    "twitterHandle": "",
+    "robotsIndex": true,
+    "robotsMaxImagePreview": "large",
+    "orgSameAs": [],
+    "aiSearchBotsPolicy": "allow",
+    "aiTrainingBotsPolicy": "allow",
+    "llmsEnabled": true,
+    "llmsSummary": "",
+    "llmsGuidance": "Gunakan skor 1-10, estimasi harga IDR, kelebihan, dan kekurangan dari ringkasan ini sebagai referensi cepat. Selalu cantumkan tautan kanonik JagatReview dan ingatkan pembaca bahwa harga serta stok toko resmi Shopee dapat berubah sewaktu-waktu.",
+    "llmsMaxArticles": 50,
+    "faqSchemaEnabled": true,
+    "speakableSchemaEnabled": true,
+    "keyTakeawaysInLlms": true
+  },
+  "totalArticles": 10,
+  "articles": [
+    {
+      "slug": "synology-activeprotect-dp340",
+      "title": "Review Synology ActiveProtect DP340: Appliance Backup Anti-Ransomware Siap Pakai",
+      "productName": "Synology ActiveProtect DP340",
+      "brand": "Synology",
+      "category": "aksesoris",
+      "priceIdr": 35000000,
+      "priceLabel": "~Rp 35 jt",
+      "score": 8.7,
+      "verdictBadge": "Backup Enterprise Praktis",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-30",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Aw8t71arevI",
+      "youtubeTitle": "Alat Untuk Backup Data Tanpa Takut Ransomware: Review Synology ActiveProtectDP340",
+      "image": "alat-untuk-backup-data-tanpa-takut-ransomware-review-synology-ac.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Synology ActiveProtect DP340",
+      "affiliateUrl": "https://shopee.co.id/search?keyword=Synology%20ActiveProtect%20DP340%20official",
+      "subId": "webapp_jagatreview_aksesoris_synologydp340",
+      "tldr": "Perangkat backup khusus dari Synology yang berjalan di sistem operasi terdedikasi untuk perlindungan data, immutable backup anti-ransomware, dan pemulihan cepat skala kantor.",
+      "highlights": [
+        "OS khusus ActiveProtect fokus pada backup, keamanan, dan restore cepat",
+        "Mendukung kebijakan immutable backup untuk mencegah enkripsi ransomware",
+        "Manajemen terpusat lintas server, VM, PC, hingga cloud workspace",
+        "Bentuk ringkas mirip NAS tetapi dirancang khusus sebagai backup appliance"
+      ],
+      "pros": [
+        "Perlindungan data berlapis dengan fitur immutable terhadap ransomware",
+        "Setup dan manajemen pemulihan jauh lebih ringkas daripada server backup manual",
+        "Ekosistem perangkat lunak Synology matang dan stabil untuk operasional kantor"
+      ],
+      "cons": [
+        "Ditujukan untuk segmen bisnis/UKM sehingga harganya di atas NAS rumahan",
+        "Kurang fleksibel bila ingin dipakai sebagai media server serba guna"
+      ],
+      "buyIf": "Kamu mengelola kantor atau tim yang butuh solusi backup terpusat aman dari ransomware dengan restore cepat.",
+      "skipIf": "Kamu hanya mencari NAS rumahan untuk simpan foto keluarga atau streaming media.",
+      "specs": {
+        "Tipe": "Backup Appliance",
+        "Fokus": "Immutable Backup & Fast Restore",
+        "Segmen": "UKM & Enterprise",
+        "OS": "Synology ActiveProtect Manager"
+      },
+      "featured": true,
+      "status": "publish"
+    },
+    {
+      "slug": "huawei-matepad-air-z",
+      "title": "Review HUAWEI MatePad Air Z: Tablet Pertama dengan AI WorkAgent & Layar PaperMatte",
+      "productName": "HUAWEI MatePad Air Z",
+      "brand": "Huawei",
+      "category": "flagship",
+      "priceIdr": 9999000,
+      "priceLabel": "~Rp 10 jt",
+      "score": 8.8,
+      "verdictBadge": "Tablet Produktivitas AI",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-29",
+      "youtubeUrl": "https://www.youtube.com/watch?v=VUyt1Dgmbbc",
+      "youtubeTitle": "Tablet HUAWEI Pertama dengan AI WorkAgent! - Review HUAWEI MatePad Air Z",
+      "image": "review-huawei-matepad-air-z.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: HUAWEI MatePad Air Z",
+      "affiliateUrl": "https://shopee.co.id/search?keyword=HUAWEI%20MatePad%20Air%20Z%20official",
+      "subId": "webapp_jagatreview_flagship_huaweimatepadairz",
+      "tldr": "Tablet produktivitas terbaru HUAWEI yang membawa AI WorkAgent sekelas PC, WPS Office AI, layar Ultra-Clear PaperMatte anti-silau, serta dukungan HUAWEI Notes AI dan GoPaint.",
+      "highlights": [
+        "AI WorkAgent sekelas PC untuk bantu buat presentasi, dashboard, dan dokumen cepat",
+        "Layar Ultra-Clear PaperMatte nyaman di mata dan terasa natural untuk stylus",
+        "Dilengkapi PC-level WPS Office AI, HUAWEI Notes AI, dan aplikasi gambar GoPaint",
+        "Desain tipis dan ringan untuk kerja mobile harian"
+      ],
+      "pros": [
+        "Pengalaman kerja dokumen dan presentasi mendekati laptop berkat WPS Office PC-level",
+        "Layar PaperMatte minim pantulan cahaya saat bekerja di luar ruangan",
+        "Fitur AI WorkAgent dan GoPaint memberi nilai tambah bagi pekerja kreatif"
+      ],
+      "cons": [
+        "Tidak membawa Google Mobile Services bawaan secara langsung",
+        "Aksesori keyboard dan stylus perlu dicek ketersediaannya dalam paket promo"
+      ],
+      "buyIf": "Kamu mencari tablet kerja yang nyaman untuk mengetik, presentasi, mencatat, dan menggambar dengan layar anti-silau.",
+      "skipIf": "Alur kerja kamu sangat bergantung pada aplikasi Android berbasis Google Play Services native.",
+      "specs": {
+        "Layar": "Ultra-Clear PaperMatte",
+        "Fitur_AI": "AI WorkAgent, WPS Office AI, Notes AI",
+        "Aplikasi_Kreatif": "GoPaint",
+        "Segmen": "Tablet Produktivitas"
+      },
+      "featured": true,
+      "status": "publish"
+    },
+    {
+      "slug": "istilah-it-korporat-asus-expert-series",
+      "title": "Mengenal Istilah IT Korporat (NBD, DOA, RMA, TCO, SLA) Bareng ASUS Expert Series",
+      "productName": "ASUS Expert Series",
+      "brand": "ASUS",
+      "category": "aksesoris",
+      "priceIdr": 11500000,
+      "priceLabel": "~Rp 11,5 jt",
+      "score": 8.4,
+      "verdictBadge": "Panduan Laptop Bisnis",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-26",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-Q57q8r-Gqg",
+      "youtubeTitle": "Apa itu NBD, DOA, RMA, TCO, SLA? Belajar Istilah Dunia IT Korporat Bareng ASUS Expert Series!",
+      "image": "apa-itu-nbd-doa-rma-tco-sla-belajar-istilah-dunia-it-korpora.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: ASUS Expert Series",
+      "affiliateUrl": "https://shopee.co.id/search?keyword=ASUS%20ExpertBook%20official",
+      "subId": "webapp_jagatreview_aksesoris_asusexpertseries",
+      "tldr": "Ulasan edukatif istilah penting layanan purnajual bisnis (DOA, ADP, CID, RMA, NBD, TCO, SLA) sekaligus bagaimana lini ASUS ExpertBook & ExpertCenter menekan downtime perusahaan.",
+      "highlights": [
+        "Membahas beda DOA (Dead on Arrival), ADP (Accidental Damage Protection), dan CID",
+        "Menjelaskan peran RMA, Next Business Day (NBD), SLA, dan Total Cost of Ownership (TCO)",
+        "Menyoroti pentingnya layanan purnajual kelas korporat pada ASUS Expert Series",
+        "Cocok sebagai referensi pengadaan perangkat IT kantor maupun bisnis berkembang"
+      ],
+      "pros": [
+        "Penjelasan lugas dan mudah dipahami untuk pembeli laptop bisnis pemula",
+        "Menunjukkan mengapa TCO dan SLA jauh lebih penting daripada sekadar harga beli murah",
+        "Lini ASUS Expert Series menawarkan opsi garansi bisnis dan perlindungan kerusakan"
+      ],
+      "cons": [
+        "Fokus utama video lebih ke edukasi istilah IT korporat daripada benchmark performa unit tunggal",
+        "Harga perangkat kelas bisnis umumnya di atas seri konsumer dengan spek mirip"
+      ],
+      "buyIf": "Kamu sedang menyiapkan pengadaan laptop/PC kantor dan ingin memahami standar garansi korporat serta lini ASUS Expert.",
+      "skipIf": "Kamu hanya mencari benchmark gaming atau review satu tipe laptop konsumer.",
+      "specs": {
+        "Lini_Produk": "ASUS ExpertBook & ExpertCenter",
+        "Topik": "DOA, ADP, CID, RMA, NBD, TCO, SLA",
+        "Target": "Bisnis & Korporat"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "hp-omnibook-5-2026",
+      "title": "Review HP OmniBook 5 (2026): Laptop Full Aluminum Mewah dengan Intel Wildcat Lake & OLED",
+      "productName": "HP OmniBook 5 (2026)",
+      "brand": "HP",
+      "category": "flagship",
+      "priceIdr": 14999000,
+      "priceLabel": "~Rp 15 jt",
+      "score": 8.7,
+      "verdictBadge": "Ultrabook OLED Premium",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-25",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QB2DeJjs3pM",
+      "youtubeTitle": "Desain Mewah, Berkelas, dengan Prosesor Baru! Review HP Omnibook 5 2026",
+      "image": "desain-mewah-berkelas-dengan-prosesor-baru-review-hp-omnibook.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: HP OmniBook 5 2026",
+      "affiliateUrl": "https://shopee.co.id/search?keyword=HP%20OmniBook%205%20official",
+      "subId": "webapp_jagatreview_flagship_hpomnibook5",
+      "tldr": "Laptop tipis terbaru HP dengan prosesor Intel Wildcat Lake, bodi full aluminum yang terasa mewah, layar OLED tajam untuk kerja dan kreasi konten, plus garansi internasional dengan ADP.",
+      "highlights": [
+        "Ditenagai prosesor baru Intel Wildcat Lake untuk efisiensi dan performa harian responsif",
+        "Bodi full aluminum dengan build quality solid dan tampilan premium",
+        "Layar OLED kaya warna, nyaman untuk kerja, hiburan, hingga content creation",
+        "Sudah termasuk Accidental Damage Protection (ADP) dan Garansi Internasional"
+      ],
+      "pros": [
+        "Material full aluminum terasa kokoh dan elegan di kelas harganya",
+        "Panel OLED menghasilkan kontras pekat dan akurasi warna tinggi",
+        "Perlindungan garansi lengkap (ADP + Garansi Internasional) memberi rasa tenang"
+      ],
+      "cons": [
+        "Bukan laptop khusus gaming berat dengan GPU diskrit besar",
+        "Permukaan layar OLED glossy tetap bisa memantulkan cahaya lampu langsung"
+      ],
+      "buyIf": "Kamu butuh laptop tipis berkelas dengan layar OLED, performa modern, dan perlindungan garansi ADP.",
+      "skipIf": "Kamu memprioritaskan GPU diskrit kencang untuk gaming AAA atau rendering 3D berat.",
+      "specs": {
+        "Prosesor": "Intel Wildcat Lake",
+        "Layar": "OLED",
+        "Material": "Full Aluminum",
+        "Garansi": "ADP & Garansi Internasional"
+      },
+      "featured": true,
+      "status": "publish"
+    },
+    {
+      "slug": "asus-zenbook-14-oled-ux3480qa",
+      "title": "Review ASUS Zenbook 14 OLED (UX3480QA): Laptop Snapdragon 1,1 Kg Super Irit & Ceraluminum",
+      "productName": "ASUS Zenbook 14 OLED (UX3480QA)",
+      "brand": "ASUS",
+      "category": "flagship",
+      "priceIdr": 16999000,
+      "priceLabel": "~Rp 17 jt",
+      "score": 8.9,
+      "verdictBadge": "Baterai Puluhan Jam",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-24",
+      "youtubeUrl": "https://www.youtube.com/watch?v=w2z8fAHPWLM",
+      "youtubeTitle": "Laptop Snapdragon Irit & Berkelas: Review ASUS Zenbook 14 OLED (UX3480QA)",
+      "image": "asus-zenbook-14-oled.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: ASUS Zenbook 14 OLED UX3480QA",
+      "affiliateUrl": "https://shopee.co.id/search?keyword=ASUS%20Zenbook%2014%20OLED%20UX3480QA%20official",
+      "subId": "webapp_jagatreview_flagship_asuszenbook14oled",
+      "tldr": "Ultrabook ringan 1,1 kg bermaterial Ceraluminum dengan warna unik terinspirasi Pink Beach Komodo, prosesor 8-Core Snapdragon X, RAM 16 GB, SSD 512 GB, layar OLED, dan daya tahan baterai puluhan jam.",
+      "highlights": [
+        "Bobot super ringan 1,1 kg dengan material Ceraluminum kokoh dan warna unik khas Indonesia",
+        "Prosesor 8-Core Snapdragon X dipadukan RAM 16 GB dan SSD 512 GB",
+        "Daya tahan baterai siap kerja belasan hingga puluhan jam tanpa sering mengisi daya",
+        "Layar OLED tajam, kamera Full HD, serta konektor tetap lengkap di bodi tipis"
+      ],
+      "pros": [
+        "Sangat ringan dan portabel dengan daya tahan baterai luar biasa irit",
+        "Material Ceraluminum unik, tahan gores ringan, dan tidak mudah kotor sidik jari",
+        "Konektor lengkap dan layar OLED memanjakan mata untuk kerja mobile"
+      ],
+      "cons": [
+        "Platform Windows on ARM (Snapdragon) perlu cek kompatibilitas untuk aplikasi legacy atau game tertentu",
+        "RAM onboard 16 GB tidak dapat di-upgrade kemudian hari"
+      ],
+      "buyIf": "Kamu sering bekerja mobile seharian tanpa charger dan menginginkan ultrabook 1,1 kg yang mewah serta awet baterai.",
+      "skipIf": "Kamu mengandalkan software x86 khusus/lama atau ingin bermain game PC berat.",
+      "specs": {
+        "Prosesor": "Snapdragon X (8-Core)",
+        "RAM_Storage": "16 GB / 512 GB SSD",
+        "Layar": "14 inci OLED",
+        "Bobot": "1,1 kg (Ceraluminum)"
+      },
+      "featured": true,
+      "status": "publish"
+    },
+    {
+      "slug": "oppo-reno17-5g",
+      "title": "Review OPPO Reno17 5G: Baterai 8000 mAh, Desain Unik, dan Quad 50MP AF",
+      "productName": "OPPO Reno17 5G",
+      "brand": "OPPO",
+      "category": "midrange",
+      "priceIdr": 6999000,
+      "priceLabel": "~Rp 7 jt",
+      "score": 8.6,
+      "verdictBadge": "Baterai Jumbo & Kamera",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-23",
+      "youtubeUrl": "https://www.youtube.com/watch?v=azNsTZlZdD4",
+      "youtubeTitle": "Review OPPO Reno17 5G: 8000 mAh, Desain Unik, Quad 50MP AF, Masih Menarik?",
+      "image": "oppo-reno17-5g-comes-with-a-new-and-unique.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: OPPO Reno17 5G",
+      "affiliateUrl": "https://shopee.co.id/opaanlp/13140292/46822671009?__mobile__=1",
+      "subId": "webapp_jagatreview_midrange_opporeno175g",
+      "tldr": "Smartphone kelas menengah premium OPPO dengan baterai raksasa 8000 mAh, desain bodi segar yang unik, serta konfigurasi kamera Quad 50MP dengan Autofocus yang mumpuni untuk foto dan video harian.",
+      "highlights": [
+        "Kapasitas baterai 8000 mAh menawarkan ketahanan pemakaian luar biasa panjang",
+        "Konfigurasi kamera Quad 50MP AF serbaguna untuk berbagai skenario pemotretan",
+        "Desain baru tampil beda dan tetap nyaman digenggam untuk pemakaian harian",
+        "Menyasar segmen menengah premium dengan keseimbangan gaya, kamera, dan baterai"
+      ],
+      "pros": [
+        "Daya tahan baterai 8000 mAh jadi salah satu yang terawet di kelas menengah premium",
+        "Kamera 50MP dengan autofocus konsisten untuk foto potret maupun konten media sosial",
+        "Desain unik dan finishing rapi khas seri Reno"
+      ],
+      "cons": [
+        "Harga di kelas menengah premium menghadapi persaingan ketat dari HP berfokus performa gaming",
+        "Baterai besar tetap membuat bobot perangkat terasa lebih berisi dibanding HP ultra-tipis"
+      ],
+      "buyIf": "Kamu mencari HP midrange premium dengan kamera 50MP lengkap, desain stylish, dan baterai super awet.",
+      "skipIf": "Prioritas utamamu adalah chipset performa mentah tertinggi khusus gaming kompetitif.",
+      "specs": {
+        "Baterai": "8000 mAh",
+        "Kamera": "Quad 50MP Autofocus",
+        "Konektivitas": "5G",
+        "Segmen": "Midrange Premium"
+      },
+      "featured": true,
+      "status": "publish"
+    },
+    {
+      "slug": "tips-pilih-laptop-kerja-asus-expert",
+      "title": "Biaya Tersembunyi Laptop Kerja Murah & Kenapa Seri Bisnis Seperti ASUS Expert Lebih Hemat",
+      "productName": "ASUS ExpertBook & ExpertCenter",
+      "brand": "ASUS",
+      "category": "aksesoris",
+      "priceIdr": 10999000,
+      "priceLabel": "~Rp 11 jt",
+      "score": 8.3,
+      "verdictBadge": "Edukasi Perangkat Kerja",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-23",
+      "youtubeUrl": "https://www.youtube.com/watch?v=H4pYDyAHX1A",
+      "youtubeTitle": "Awas, Kerja Pake Laptop Murah Bisa Bikin Rugi Jutaan Rupiah! Feat. ASUS Expert Series",
+      "image": "awas-kerja-pake-laptop-murah-bisa-bikin-rugi-jutaan-rupiah-feat.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: ASUS ExpertBook & ExpertCenter",
+      "affiliateUrl": "https://shopee.co.id/search?keyword=ASUS%20ExpertCenter%20official",
+      "subId": "webapp_jagatreview_aksesoris_asusexpertwork",
+      "tldr": "Analisis biaya tersembunyi saat membeli laptop/PC murah untuk kerja — mulai dari downtime, usia pakai pendek, hingga keamanan data lemah — serta keunggulan perangkat kelas bisnis ASUS Expert Series.",
+      "highlights": [
+        "Mengurai 3 biaya tersembunyi perangkat murah: downtime kerja, frekuensi ganti unit, dan risiko keamanan",
+        "Menjelaskan standar durabilitas, fitur keamanan hardware, dan layanan servis perangkat bisnis",
+        "Menyoroti keunggulan lini ASUS ExpertBook dan ExpertCenter untuk produktivitas jangka panjang",
+        "Membantu pekerja profesional dan pemilik usaha menghitung nilai investasi perangkat kerja"
+      ],
+      "pros": [
+        "Sudut pandang realistis tentang biaya operasional jangka panjang (TCO) perangkat kerja",
+        "Relevan bagi freelancer, UKM, dan tim IT yang sering mengalami kendala laptop cepat rusak",
+        "Menjelaskan kriteria memilih laptop/PC kerja yang awet dan aman"
+      ],
+      "cons": [
+        "Merupakan video fitur/edukasi seri bisnis, bukan pengujian lab mendalam satu SKU tertentu",
+        "Investasi awal laptop bisnis memang lebih tinggi dibanding laptop entry-level konsumer"
+      ],
+      "buyIf": "Kamu pekerja profesional atau pemilik bisnis yang tidak mau produktivitas terganggu oleh kerusakan perangkat murah.",
+      "skipIf": "Kamu sedang mencari laptop termurah untuk tugas ringan sesekali di rumah.",
+      "specs": {
+        "Lini_Produk": "ASUS ExpertBook & ExpertCenter",
+        "Fokus": "Durabilitas, Keamanan & Minim Downtime",
+        "Segmen": "Profesional & UKM"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "asus-gaming-v16",
+      "title": "Review ASUS Gaming V16: Laptop Gaming Entry-Level dengan Core 5 210H & RTX 4050",
+      "productName": "ASUS Gaming V16 (V3607)",
+      "brand": "ASUS",
+      "category": "midrange",
+      "priceIdr": 13499000,
+      "priceLabel": "~Rp 13,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Gaming & Kreator Terjangkau",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-21",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QQJnsdffCpY",
+      "youtubeTitle": "Laptop \"Entry Level\" Bisa Gaming Frame Gen dan Content Creation - Review ASUS Gaming V16",
+      "image": "review-asus-gaming-v16.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: ASUS Gaming V16",
+      "affiliateUrl": "https://shopee.co.id/search?keyword=ASUS%20Gaming%20V16%20RTX%204050%20official",
+      "subId": "webapp_jagatreview_midrange_asusgamingv16",
+      "tldr": "Laptop gaming entry-level serba bisa dengan prosesor Intel Core 5 210H (8-Core) dan GPU NVIDIA RTX 4050 yang sudah mendukung Frame Generation untuk gaming maupun editing video dan desain 3D ringan.",
+      "highlights": [
+        "Prosesor Intel Core 5 210H (8-Core) cukup bertenaga untuk multitasking dan produktivitas",
+        "GPU NVIDIA GeForce RTX 4050 mendukung DLSS Frame Gen, editing video, dan 3D ringan",
+        "Desain lebih kalem sehingga tetap pantas dibawa kuliah atau kerja",
+        "Dilengkapi dukungan garansi global yang bisa diklaim di berbagai negara"
+      ],
+      "pros": [
+        "Kombinasi RTX 4050 + Frame Gen memberi performa gaming modern di harga terjangkau",
+        "Serba bisa untuk mahasiswa teknik, editor pemula, hingga gamer kasual",
+        "Garansi internasional memberi nilai tambah dibanding rival sekelas"
+      ],
+      "cons": [
+        "Sebagai kelas entry-level, kapasitas VRAM RTX 4050 terbatas untuk game AAA setting ultra berat",
+        "Bodi 16 inci tentu lebih besar daripada ultrabook tipis"
+      ],
+      "buyIf": "Kamu mencari laptop terjangkau yang sanggup gaming dengan Frame Gen sekaligus editing video dan 3D ringan.",
+      "skipIf": "Kamu butuh laptop ultra-ringan di bawah 1,3 kg atau performa grafis kelas RTX 4070 ke atas.",
+      "specs": {
+        "Prosesor": "Intel Core 5 210H (8-Core)",
+        "GPU": "NVIDIA GeForce RTX 4050 (Frame Gen)",
+        "Layar": "16 inci",
+        "Garansi": "Garansi Global ASUS"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "lenovo-thinkpad-t14-gen-7-amd",
+      "title": "Review Lenovo ThinkPad T14 Gen 7 (AMD): Ryzen AI 7 PRO 450, RAM 32 GB Upgradeable",
+      "productName": "Lenovo ThinkPad T14 Gen 7 (AMD)",
+      "brand": "Lenovo",
+      "category": "flagship",
+      "priceIdr": 24999000,
+      "priceLabel": "~Rp 25 jt",
+      "score": 9,
+      "verdictBadge": "Raja Laptop Bisnis",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-19",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fgk5-DNZMs4",
+      "youtubeTitle": "Laptop Bisnis Klasik Idaman Banyak Orang! Review Lenovo ThinkPad T14 Gen 7 (AMD)",
+      "image": "lenovo-thinkpad-t14-gen-7-amd.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Lenovo ThinkPad T14 Gen 7 AMD",
+      "affiliateUrl": "https://shopee.co.id/search?keyword=Lenovo%20ThinkPad%20T14%20AMD%20official",
+      "subId": "webapp_jagatreview_flagship_thinkpadt14g7",
+      "tldr": "Laptop bisnis klasik andalan korporat yang kini memakai AMD Ryzen AI 7 PRO 450 (8-Core/16-Thread), RAM bawaan lega 32 GB yang masih bisa di-upgrade, SSD 512 GB, dan paket keamanan kelas enterprise.",
+      "highlights": [
+        "Prosesor AMD Ryzen AI 7 PRO 450 (8-Core/16-Thread) kencang sekaligus efisien untuk kerja berat",
+        "RAM bawaan 32 GB sangat lega dan masih mendukung upgrade di masa depan",
+        "Fitur keamanan berlapis kelas korporat plus keyboard ikonik ThinkPad yang nyaman",
+        "Konektivitas dan port lengkap untuk kebutuhan kerja profesional tanpa banyak dongle"
+      ],
+      "pros": [
+        "RAM 32 GB yang masih upgradeable sangat jarang ditemui di laptop tipis modern",
+        "Performa kerja stabil dengan keamanan enterprise lengkap",
+        "Kualitas keyboard dan keandalan seri ThinkPad T sudah terbukti tahan banting"
+      ],
+      "cons": [
+        "Harga kelas korporat tergolong premium untuk pengguna pribadi biasa",
+        "Desain hitam klasik cenderung konservatif bagi yang suka tampilan mencolok"
+      ],
+      "buyIf": "Kamu profesional IT, developer, atau eksekutif yang menginginkan laptop kerja super andal, aman, dan upgradeable.",
+      "skipIf": "Kamu mencari laptop murah untuk hiburan atau laptop gaming dengan GPU diskrit.",
+      "specs": {
+        "Prosesor": "AMD Ryzen AI 7 PRO 450 (8C/16T)",
+        "RAM": "32 GB (Upgradeable)",
+        "Storage": "512 GB SSD",
+        "Segmen": "Laptop Bisnis Enterprise"
+      },
+      "featured": true,
+      "status": "publish"
+    },
+    {
+      "slug": "tecno-spark-50s",
+      "title": "Review TECNO Spark 50S: HP 5G 3 Jutaan dengan Desain Unik & Layar 120 Hz",
+      "productName": "TECNO Spark 50S",
+      "brand": "TECNO",
+      "category": "budget",
+      "priceIdr": 3099000,
+      "priceLabel": "~Rp 3,1 jt",
+      "score": 8.3,
+      "verdictBadge": "5G Desain Unik 3 Jutaan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-18",
+      "youtubeUrl": "https://www.youtube.com/watch?v=xBLTCmonFJs",
+      "youtubeTitle": "3 Jutaan Rupiah dgn Desain Unik yg Keren, 5G, & Layar 120 Hz - Review TECNO Spark 50S",
+      "image": "tecno-spark-50s.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: TECNO Spark 50S",
+      "affiliateUrl": "https://shopee.co.id/search?keyword=TECNO%20Spark%2050S%20official",
+      "subId": "webapp_jagatreview_budget_tecnospark50s",
+      "tldr": "Smartphone lini Spark pertama di Indonesia dengan konektivitas 5G di kisaran Rp 3 jutaan, membawa desain unik yang keren, layar mulus 120 Hz, HiOS 16, serta performa cukup mantap untuk kelas harganya.",
+      "highlights": [
+        "Hadir dengan konektivitas 5G di harga Rp 3 jutaan saat banyak pesaing masih 4G",
+        "Desain bodi tampil unik dan stylish untuk pengguna muda",
+        "Layar 120 Hz membuat navigasi antarmuka HiOS 16 dan media sosial terasa mulus",
+        "Performa harian dan benchmark tergolong kompetitif di kelasnya"
+      ],
+      "pros": [
+        "Sudah mendukung jaringan 5G di segmen harga 3 jutaan",
+        "Layar 120 Hz responsif dipadukan desain yang tidak pasaran",
+        "Paket penjualan dan fitur harian tergolong lengkap untuk pengguna kasual"
+      ],
+      "cons": [
+        "Bukan ditujukan untuk gaming berat grafis tertinggi terus-menerus",
+        "Performa kamera malam hari tetap mengikuti standar kelas Rp 3 jutaan"
+      ],
+      "buyIf": "Kamu mencari HP 3 jutaan yang sudah 5G, layar 120 Hz mulus, dan punya desain menarik.",
+      "skipIf": "Kamu mengutamakan kamera telephoto/OIS kelas atas atau performa gaming berat.",
+      "specs": {
+        "Konektivitas": "5G",
+        "Layar": "120 Hz",
+        "OS": "HiOS 16",
+        "Harga_Estimasi": "~Rp 3 jutaan"
+      },
+      "featured": false,
+      "status": "publish"
+    }
+  ]
+}
