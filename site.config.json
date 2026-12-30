@@ -1,6 +1,7 @@
 {
   "siteName": "JagatReview",
   "brandLabel": "jagatreview.web.app",
+  "brandParts": ["Jagat ", "Review"],
   "siteUrl": "https://jagatreview.web.app",
   "siteTitle": "Review Gadget Terbaru — Padat & Langsung ke Intinya",
   "tagline": "Ringkasan Review Gadget Terbaru — Padat, Jujur, Ringan di HP",
