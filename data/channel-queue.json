@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-30T09:49:35.840Z",
-  "lastResult": "published:10 (alat-untuk-backup-data-tanpa-takut-ransomware-review-synology-ac...)",
+  "lastRunAt": "2026-12-30T13:30:08.300Z",
+  "lastResult": "published:elecom-de-a07",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -15,7 +15,8 @@
     "H4pYDyAHX1A",
     "QQJnsdffCpY",
     "fgk5-DNZMs4",
-    "xBLTCmonFJs"
+    "xBLTCmonFJs",
+    "pCqtdb0FZAE"
   ],
   "skipped": [
     {
@@ -53,9 +54,43 @@
       "title": "SSD 1 TB Ini Setipis Kartu Kredit, Tapi Harganya 7 Jutaan!",
       "reason": "short_video:60s",
       "at": "2026-12-30T09:49:34.404Z"
+    },
+    {
+      "videoId": "hdQg8vBskw4",
+      "title": "JAJAL XPENG LO3 di Bali, Sambil Lihat Terbang Perdana Aridge X3!",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-30T13:29:58.859Z"
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-30T13:30:08.300Z",
+      "trigger": "workflow_dispatch",
+      "runId": "52760058672",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "elecom-de-a07",
+          "productName": "Elecom DE-A07",
+          "videoId": "pCqtdb0FZAE",
+          "videoDate": "2026-12-16",
+          "category": "aksesoris",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "hdQg8vBskw4",
+          "title": "JAJAL XPENG LO3 di Bali, Sambil Lihat Terbang Perdana Aridge X3!",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-30T09:49:35.840Z",
       "trigger": "local",
@@ -349,10 +384,10 @@
       "videoId": "pCqtdb0FZAE",
       "title": "Power Bank AMAN dengan Semi-Solid Battery - Review ELECOM DE-A07",
       "publishedAt": "2026-12-16",
-      "publishedText": "2 mgg lalu",
-      "publishedExact": false,
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 584,
-      "description": ""
+      "description": "Semi-solid battery technology is starting to be widely discussed as an alternative to conventional lithium-ion batteries. In this video, we try out the ELECOM DE-A07, a 10,000mAh power bank from a Japanese brand that uses a semi-solid battery with gel-like electrolyte.\n\nOn paper, ELECOM claims this battery is designed for around 2,000 charge cycles, approximately 4x the life of conventional lithium-ion batteries (ELECOM comparison). It also has a wider operating temperature range, from -15°C to 45°C. It outputs up to 35W via USB-C Power Delivery and up to 33W of PPS.\n\nWe also examine its supporting features, including a Health Monitor to monitor battery health, a 1% percentage display, Low Current Mode for small devices, and pass-through charging. So how does it perform in everyday use? Check out our test in this video.\n\nELECOM DE-A07-10000 Specifications:\n• Capacity: 10,000mAh\n• Technology: Semi-Solid Battery (gel-type electrolyte)\n• Output: USB-C PD up to 35W, PPS up to 33W\n• Charging cycles: ±2,000 times\n• Operating temperature: -15°C – 45°C\n• Features: Health Monitor, 1% display, Low Current Mode, pass-through charging\n• Protection: Thermal protection, multiple protection circuit, Japanese JIS & PSE standards\n• Color options: Black, white, blue, pink\n• Official 3-year warranty in Indonesia\n\nProduct purchase information:\nProduct link: @Naufal Ramadhan, JR.\n\nAlternate 1:\nhttps://s.shopee.co.id/1Li8rzLO4f\nhttps://s.shopee.co.id/20xpfHU1Ke\nhttps://s.shopee.co.id/2BHFrk4W4z\nhttps://s.shopee.co.id/5LEHda9Rwy\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nTesting: Ihsanul Ikhwan S\nEditing: M. Restu A\n\nTimestamp:\n00:00 Opening\n00:56 ELECOM DE-A07\n01:21 Sales Package\n01:36 Design\n02:39 Semi-Solid Power Bank\n03:28 Specifications\n04:38 Testing\n07:48 Price\n08:06 Things to Note\n08:35 Interesting Points\n09:01 Closing"
     },
     {
       "videoId": "xVaj-LmB9Sc",

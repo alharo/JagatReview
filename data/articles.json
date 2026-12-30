@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T09:50:57.001Z",
+  "lastSyncedAt": "2026-12-30T13:30:08.672Z",
   "source": "csv",
   "autoBatchSize": 10,
   "siteTitle": "",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 10,
+  "totalArticles": 11,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -482,6 +482,57 @@
         "Layar": "120 Hz",
         "OS": "HiOS 16",
         "Harga_Estimasi": "~Rp 3 jutaan"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "elecom-de-a07",
+      "title": "Review Elecom DE-A07: Powerbank Semi Solid 10000mAh",
+      "productName": "Elecom DE-A07",
+      "brand": "Elecom",
+      "category": "aksesoris",
+      "priceIdr": 500000,
+      "priceLabel": "~Rp 500 rb",
+      "score": 8.2,
+      "verdictBadge": "Layak Dilirik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-16",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pCqtdb0FZAE",
+      "youtubeTitle": "Power Bank AMAN dengan Semi-Solid Battery - Review ELECOM DE-A07",
+      "image": "elecom-de-a07.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Elecom DE-A07",
+      "affiliateUrl": "https://shopee.co.id/opaanlp/1913475206/57817955333?__mobile__=1",
+      "subId": "webapp_jagatreview_aksesoris_elecomdea07",
+      "tldr": "Elecom DE-A07 adalah powerbank 10000mAh berteknologi semi solid yang aman dan tahan lama. Dibanderol sekitar Rp500 ribuan, sangat cocok untuk pengguna yang mencari keamanan ekstra.",
+      "highlights": [
+        "Menggunakan teknologi baterai semi solid state dengan elektrolit berbentuk gel",
+        "Klaim umur baterai hingga 2000 charging cycle atau 4 kali lipat dari lithium-ion konvensional",
+        "Kapasitas 10000mAh dengan dukungan output USB-C PD hingga 35W",
+        "Dilengkapi layar indikator persentase baterai per 1% dan health monitor",
+        "Garansi resmi lokal di Indonesia hingga 3 tahun"
+      ],
+      "pros": [
+        "Baterai semi solid lebih stabil, tahan suhu ekstrem, dan minim risiko terbakar",
+        "Desain bodi dirancang agar tidak mudah kotor oleh sidik jari",
+        "Mendukung low current mode untuk perangkat kecil seperti TWS dan smartwatch"
+      ],
+      "cons": [
+        "Bobot sedikit lebih berat dibanding powerbank 10000mAh konvensional",
+        "Daya output total terbatas di 20W saat menggunakan banyak port secara bersamaan"
+      ],
+      "buyIf": "Anda mencari powerbank yang sangat aman, awet, dan dilengkapi teknologi baterai semi solid berstandar Jepang.",
+      "skipIf": "Anda membutuhkan powerbank yang sangat ringan atau memerlukan output daya tinggi untuk banyak perangkat sekaligus.",
+      "specs": {
+        "Kapasitas": "10000mAh / 38.5Wh",
+        "Tipe Baterai": "Semi-Solid State (Gel-type electrolyte)",
+        "Output USB-C": "Up to 35W PD / 33W PPS",
+        "Output USB-A": "Up to 22.5W",
+        "Charging Cycles": "Hingga 2000 kali",
+        "Suhu Operasional": "-15 hingga 45 derajat Celsius",
+        "Fitur Keamanan": "Thermal protection, overcharge, overdischarge, overcurrent, short circuit",
+        "Garansi": "3 tahun resmi Indonesia"
       },
       "featured": false,
       "status": "publish"
