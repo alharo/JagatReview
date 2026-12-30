@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-30T22:24:17.357Z",
-  "lastResult": "published:asus-vivobook-s14-s5454ma",
+  "lastRunAt": "2026-12-30T23:24:06.443Z",
+  "lastResult": "published:acer-predator-helios-neo-16-ai",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -40,7 +40,8 @@
     "wdV9dNN785s",
     "ZkDJseDbhOM",
     "pQwztEN7kv0",
-    "MloD06S9XN8"
+    "MloD06S9XN8",
+    "FfjsF9ULnnI"
   ],
   "skipped": [
     {
@@ -105,6 +106,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-30T23:24:06.443Z",
+      "trigger": "cron",
+      "runId": "52861429533",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "acer-predator-helios-neo-16-ai",
+          "productName": "Acer Predator Helios Neo 16 AI",
+          "videoId": "FfjsF9ULnnI",
+          "videoDate": "2026-11-04",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T22:24:17.357Z",
       "trigger": "cron",
@@ -1054,11 +1077,11 @@
     {
       "videoId": "FfjsF9ULnnI",
       "title": "Laptop Gaming Entry Level di Keluarga Predator, Tetap Kencang? Review Acer Predator Helios Neo 16 AI",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-04",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1072,
-      "description": ""
+      "description": "Predator gaming laptops are typically synonymous with high performance, comprehensive features, and a premium class. But what if Acer introduced a Predator with a more affordable positioning?\n\nMeet the Acer Predator Helios Neo 16 AI, an entry-level gaming laptop in the Predator family that still features a 16-core CPU and a number of features typically found on high-end gaming laptops.\n\nInterestingly, despite being in the entry-level Predator class, this laptop still offers a promising design, comprehensive features, and specifications.\n\nBut of course, high specifications on paper don't necessarily tell the whole story.\n\nHow fast does it perform when tested? How are its gaming capabilities? And what compromises has Acer made with this series?\n\nWe'll discuss all of this in our complete review and testing of the Acer Predator Helios Neo 16 AI in this JagatReview video.\n\nIn your opinion, what's most important in a Predator gaming laptop: performance, features, cooling system, or price?\n\nLet us know your thoughts in the comments!\n\nOfficial Store Link:\nBlibli OS: https://www.blibli.com/merchant/acer-... \nShopee OS: https://shopee.co.id/acer.official.id \nOS Tokopedia: https://www.tokopedia.com/acer-indonesia\nLazada OS https://www.lazada.co.id/shop/acer\nMy OS Sells https://ec-mall.akulaku.com/ec-basic/...\nTikTok Shop https://vt.tiktok.com/ZSbUYVU93/?page...\nAcer estore: https://store.acer.com/en-id/\n\n#HeliosNeo16AI #RTX5050 #Predatorgamingindonesia #5 TahunSiapTempur #ChampionsDeal #Intelgaming\n\n#JagatReview #AcerPredator #PredatorHeliosNeo16AI #LaptopGaming #LaptopReview\n\nHost: Dedy Irvan\nScript: Gatot Tri Yuwono\nEditor: Dian Syarifudin\n\nTimestamp:\n00:00 Opening\n00:41 Acer Predator Helios Neo 16 AI\n00:59 Specifications\n02:37 Body\n03:46 Display\n04:40 Camera & Microphone\n05:55 Audio\n06:16 Connectors\n06:48 Keyboard\n07:19 Touchpad\n07:31 Cooling System\n07:55 Performance Aspects\n08:17 Synthetic Performance Test\n09:03 Daily Application Test\n10:50 3DMark Test\n11:08 Gaming Test\n13:12 Surface Temperature\n13:31 Storage Test\n13:45 Test Battery\n14:19 Price, Bonuses, Warranty\n15:20 Things to Consider\n16:09 Points of Interest\n16:53 Conclusion & Closing"
     },
     {
       "videoId": "qOGAyXCaSqw",
