@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T18:24:04.663Z",
+  "lastSyncedAt": "2026-12-30T19:28:58.231Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 31,
+  "totalArticles": 32,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -1547,6 +1547,55 @@
         "OS": "OriginOS 7 (Android 17)",
         "Rear Camera": "ZEISS Camera System",
         "Protection": "IP68 & IP69"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "infinix-xenergy-l1000",
+      "title": "Review Infinix XEnergy L1000: Power Station 1kWh Andal",
+      "productName": "Infinix XEnergy L1000",
+      "brand": "Infinix",
+      "category": "aksesoris-wearable",
+      "priceIdr": 6599000,
+      "priceLabel": "~Rp 6,6 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Layak",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-16",
+      "youtubeUrl": "https://www.youtube.com/watch?v=wdV9dNN785s",
+      "youtubeTitle": "Bukan Power Bank Biasa! Output 500 W, Baterai Tahan Lama - Review Infinix XEnergy L1000",
+      "image": "infinix-xenergy-l1000.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Infinix XEnergy L1000",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DInfinix%2520XEnergy%2520L1000%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_infinixx",
+      "subId": "webapp_jagatreview_aksesoriswearable_infinixxener",
+      "tldr": "Infinix XEnergy L1000 adalah portable power station berkapasitas 1kWh dengan output 500W. Cocok untuk backup darurat dan camping dengan harga mulai Rp5 jutaan.",
+      "highlights": [
+        "Kapasitas baterai besar 1 kWh atau 314 Ah dengan jenis litium iron fosfat.",
+        "Mendukung output AC hingga 500 watt dan dilengkapi fungsi mode UPS.",
+        "Dilengkapi berbagai port modern termasuk USB Type-C dan DC5521.",
+        "Proses pengisian daya dari kosong hingga penuh memakan waktu sekitar 2 jam 20 menit.",
+        "Desain ringkas dan modern dengan handle yang memudahkan pemindahan."
+      ],
+      "pros": [
+        "Daya tahan baterai sangat baik untuk berbagai skenario penggunaan darurat maupun rumah.",
+        "Mendukung pengisian daya menggunakan solar panel untuk kegiatan luar ruangan.",
+        "Memiliki fitur mode UPS yang aman untuk perangkat komputer desktop."
+      ],
+      "cons": [
+        "Output daya dari port USB terasa agak kurang maksimal untuk kebutuhan masa kini.",
+        "Layar kurang informatif karena hanya menampilkan persentase sisa baterai.",
+        "Bobot perangkat mencapai 9.3 kg sehingga cukup berat untuk dibawa bepergian jauh."
+      ],
+      "buyIf": "Anda membutuhkan cadangan daya listrik portabel berkapasitas besar untuk mengantisipasi pemadaman listrik di rumah atau kegiatan luar ruangan.",
+      "skipIf": "Anda mencari perangkat power bank yang ringan dan ringkas untuk dibawa dalam ransel sehari-hari.",
+      "specs": {
+        "Kapasitas Baterai": "1000 Wh / 314 Ah",
+        "Tipe Baterai": "Litium Iron Fosfat",
+        "AC Output": "Maksimal 500 Watt",
+        "Bobot": "9.3 kg",
+        "Waktu Pengisian": "~2 jam 20 menit"
       },
       "featured": false,
       "status": "publish"
