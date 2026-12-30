@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T19:28:58.231Z",
+  "lastSyncedAt": "2026-12-30T20:24:07.439Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 32,
+  "totalArticles": 33,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -1596,6 +1596,56 @@
         "AC Output": "Maksimal 500 Watt",
         "Bobot": "9.3 kg",
         "Waktu Pengisian": "~2 jam 20 menit"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "iqoo-z11",
+      "title": "Rekomendasi 10 Smartphone Baterai Paling Awet Terbaik",
+      "productName": "iQOO Z11",
+      "brand": "iQOO",
+      "category": "smartphone",
+      "priceIdr": 7500000,
+      "priceLabel": "~Rp 7,5 jt",
+      "score": 9,
+      "verdictBadge": "Baterai Paling Awet",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-12",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZkDJseDbhOM",
+      "youtubeTitle": "10 Smartphone Baterai Awet di Bawah Rp10 Juta Pilihan Kami! Rekomendasi Akhir Tahun 2026!",
+      "image": "iqoo-z11.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: iQOO Z11",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DiQOO%2520Z11%2520official&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_iqooz11",
+      "subId": "webapp_jagatreview_smartphone_iqooz11",
+      "tldr": "iQOO Z11 menawarkan daya tahan baterai superior berkapasitas 9020 mAh dengan performa tangguh, sangat layak dibeli di kisaran harga 7,5 juta rupiah.",
+      "highlights": [
+        "Kapasitas baterai masif 9020 mAh dengan daya tahan uji video playback mencapai lebih dari 40 jam.",
+        "Ditenagai chipset Snapdragon 7s Gen 4 yang efisien dan bertenaga untuk penggunaan harian maupun gaming.",
+        "Dukungan pengisian daya cepat 90 Watt yang mampu mengisi daya dengan sangat efisien dalam waktu sekitar 1 jam.",
+        "Dilengkapi sertifikasi ketahanan air IP68 dan IP69 yang handal di berbagai kondisi.",
+        "Layar AMOLED berkualitas tinggi berukuran 6,83 inci dengan refresh rate 144 Hz yang mulus."
+      ],
+      "pros": [
+        "Daya tahan baterai luar biasa hingga 40 jam lebih untuk pemutaran video offline.",
+        "Fitur perlindungan bodi tahan air IP68/IP69 yang sangat lengkap.",
+        "Performa stabil berkat prosesor kelas menengah modern yang efisien daya."
+      ],
+      "cons": [
+        "Ketiadaan kamera ultrawide pada modul kamera belakang.",
+        "Implementasi fitur Always On Display yang masih terbatas durasinya."
+      ],
+      "buyIf": "Anda mencari smartphone kelas menengah dengan daya tahan baterai terbesar dan performa kencang untuk penggunaan jangka panjang.",
+      "skipIf": "Anda sangat mengutamakan kelengkapan lensa kamera ultrawide untuk fotografi lanskap.",
+      "specs": {
+        "Layar": "AMOLED 6,83 inci Full HD+ 144 Hz",
+        "Chipset": "Snapdragon 7s Gen 4",
+        "Kamera Belakang": "50 MP Utama",
+        "Kamera Depan": "32 MP",
+        "Baterai": "9020 mAh",
+        "Pengecasan": "90 Watt",
+        "IP Rating": "IP68 / IP69"
       },
       "featured": false,
       "status": "publish"

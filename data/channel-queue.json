@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-30T19:28:54.937Z",
-  "lastResult": "published:infinix-xenergy-l1000",
+  "lastRunAt": "2026-12-30T20:24:04.130Z",
+  "lastResult": "published:iqoo-z11",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -37,7 +37,8 @@
     "Im1PPefauRk",
     "NWID92DnPhY",
     "IgxBxXfs0fw",
-    "wdV9dNN785s"
+    "wdV9dNN785s",
+    "ZkDJseDbhOM"
   ],
   "skipped": [
     {
@@ -93,9 +94,43 @@
       "title": "10 Jawaban Polytron - Pembuktian Durabilitas dan Kualitas Kulkas & Mesin Cuci!",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-30T14:31:37.552Z"
+    },
+    {
+      "videoId": "0NwB0O-wDX0",
+      "title": "JAJAL Kecepatan Internet XL di Sirkuit Mandalika!",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-30T20:23:55.046Z"
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-30T20:24:04.130Z",
+      "trigger": "cron",
+      "runId": "52832932748",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "iqoo-z11",
+          "productName": "iQOO Z11",
+          "videoId": "ZkDJseDbhOM",
+          "videoDate": "2026-11-12",
+          "category": "smartphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "0NwB0O-wDX0",
+          "title": "JAJAL Kecepatan Internet XL di Sirkuit Mandalika!",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-30T19:28:54.937Z",
       "trigger": "cron",
@@ -946,11 +981,11 @@
     {
       "videoId": "ZkDJseDbhOM",
       "title": "10 Smartphone Baterai Awet di Bawah Rp10 Juta Pilihan Kami! Rekomendasi Akhir Tahun 2026!",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-12",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 861,
-      "description": ""
+      "description": "In 2026, there are plenty of new smartphones with impressive batteries. Starting from 7000 mAh to 10000 mAh, we can find them on the market. But are all those with large batteries guaranteed to last? This time, we've selected 10 smartphones in 2026 under Rp10 million with quite long battery life based on our tests! Watch the video!\n\nWant to find information about these phones from our YouTube channel without wasting your data? Just use the free 1-hour unlimited YouTube bonus every day from XL. As long as your main package is active, simply claim the bonus through the myXL app. This bonus is valid on the XL Ultra 5G+ network. Want to try surfing the internet and streaming with XL Ultra 5G+, the number one network in Indonesia, verified by Ookla Speedtest?\n\nGet a free XL eSIM at bit.ly/XLFreeESIM!\n\nProduct reviewed\neSIM: https://bit.ly/eSIMFlexMaxShopee\nFlexMax: https://bit.ly/PerdanaFlexMaxShopee\n\nHost: Dedy Irvan\nScript: Naufal Ramadhan\nEditor: Deden Abdul Aziz\n\nTimestamp:\n00:00 Opening\n00:32 Disclaimer\n00:43 REDMI A7 Pro\n01:33 realme P4x\n02:26 realme C100\n03:13 iQOO Z11x\n04:25 REDMI Note 17 Pro 5G\n05:42 Infinix Note 60 Pro 5G\n06:48 iQOO Z11\n07:49 REDMI Note 17 Pro Max 5G\n08:54 iQOO 15R\n10:04 POCO X8 Pro Max\n11:06 YouTube Shopping\n12:44 PM XL Ultra 5G+\n1:46 PM Closing"
     },
     {
       "videoId": "pQwztEN7kv0",
