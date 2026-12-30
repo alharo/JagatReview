@@ -1,7 +1,7 @@
 name: Hourly JagatReview Auto-Article & Deploy
 
 on:
-  # Penjadwalan per jam (23 * * * *) sekarang ditangani oleh Cloudflare Worker `jagatreview-cron`
+  # Penjadwalan per jam (23 * * * *) sekarang ditangani oleh Cloudflare Worker `gadgetku-cron`
   # yang memanggil workflow_dispatch agar tidak pernah di-drop oleh scheduler GitHub Actions.
   workflow_dispatch:
     inputs:
