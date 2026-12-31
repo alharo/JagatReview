@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T06:24:09.467Z",
+  "lastSyncedAt": "2026-12-31T07:24:07.429Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 43,
+  "totalArticles": 44,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -2156,6 +2156,59 @@
         "IP Rating": "IP55 (Earbuds saja)",
         "Battery Life": "Hingga 11,5 jam (tanpa ANC) / total 45 jam dengan case",
         "Charging Port": "USB Type-C"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "samsung-galaxy-a08",
+      "title": "Review Samsung Galaxy A08: Harga 3 Juta Update 6 Tahun",
+      "productName": "Samsung Galaxy A08",
+      "brand": "Samsung",
+      "category": "smartphone",
+      "priceIdr": 2999000,
+      "priceLabel": "~Rp 3 jt",
+      "score": 8.2,
+      "verdictBadge": "Value Layak Beli",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-16",
+      "youtubeUrl": "https://www.youtube.com/watch?v=VrJUsCgb_TY",
+      "youtubeTitle": "2.9 Juta, Helio G99+, Update 6 Tahun, dan bonus bundling. Opsi Masuk Akal? Review Samsung Galaxy A08",
+      "image": "samsung-galaxy-a08.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Samsung Galaxy A08",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSamsung%2520Galaxy%2520A08&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_samsunggalax",
+      "subId": "webapp_jagatreview_smartphone_samsunggalax",
+      "tldr": "Samsung Galaxy A08 hadir dengan harga mulai Rp2.999.000, menawarkan performa Helio G99 Plus, memori UFS, serta jaminan update panjang 6 tahun.",
+      "highlights": [
+        "Ditenagai chipset MediaTek Helio G99 Plus dengan RAM 4 GB dan storage UFS 2.2.",
+        "Paket penjualan sangat lengkap mencakup charger 25W, clear case, dan earphone Type-C.",
+        "Mendukung jaminan update OS Android hingga 6 tahun dan 6 tahun security patch.",
+        "Kapasitas baterai besar 6000 mAh dengan ketahanan yang sangat baik untuk penggunaan harian.",
+        "Dilengkapi fitur keamanan tingkat lanjut seperti Samsung Knox Vault dan Auto Blocker."
+      ],
+      "pros": [
+        "Paket penjualan dalam box sangat melimpah termasuk kepala charger dan earphone.",
+        "Dukungan software dan update keamanan yang sangat panjang di kelas harganya.",
+        "Penyimpanan internal menggunakan tipe UFS yang kencang dibanding kompetitor."
+      ],
+      "cons": [
+        "RAM 4 GB terasa terbatas untuk multitasking berat atau gaming kelas atas.",
+        "Belum dilengkapi dengan sensor gyroscope hardware dan fitur NFC.",
+        "Perekaman video kamera utama dan selfie belum memiliki stabilisasi OIS."
+      ],
+      "buyIf": "Anda mencari HP Samsung terjangkau dengan dukungan update software sangat panjang dan baterai awet untuk penggunaan harian ringan.",
+      "skipIf": "Anda membutuhkan performa tinggi untuk gaming berat, multitasking intensif, atau fitur NFC untuk transaksi harian.",
+      "specs": {
+        "Display": "6.7 inci PLS LCD, 90Hz, HD+",
+        "Chipset": "MediaTek Helio G99 Plus",
+        "RAM": "4 GB",
+        "Storage": "64 GB / 128 GB dengan UFS 2.2",
+        "Rear Camera": "50 MP utama + 2 MP",
+        "Front Camera": "8 MP",
+        "Battery": "6000 mAh, 25W charging",
+        "OS": "One UI 9 berbasis Android 17",
+        "IP Rating": "IP64"
       },
       "featured": false,
       "status": "publish"
