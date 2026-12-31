@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T18:24:04.733Z",
+  "lastSyncedAt": "2026-12-31T19:23:58.401Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 55,
+  "totalArticles": 56,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2718,6 +2718,57 @@
         "Baterai": "10000 mAh Silicon Carbon",
         "Charging": "100W Hypercharge",
         "OS": "Xiaomi HyperOS"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "huawei-watch-gt-7-pro",
+      "title": "Review Huawei Watch GT 7 Pro: Smartwatch Premium Baterai Awet",
+      "productName": "Huawei Watch GT 7 Pro",
+      "brand": "Huawei",
+      "category": "aksesoris-wearable",
+      "priceIdr": 4500000,
+      "priceLabel": "~Rp 4,5 jt",
+      "score": 9.1,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-30",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3aatgs18Gqs",
+      "youtubeTitle": "Medical Grade Health Management, Ultra Sports Tracking, Baterai 21 Hari: Huawei Watch GT 7 Pro",
+      "image": "huawei-watch-gt-7-pro.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Huawei Watch GT 7 Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHuawei%2520Watch%2520GT%25207%2520Pro&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_huaweiwa",
+      "subId": "webapp_jagatreview_aksesoriswearable_huaweiwatchg",
+      "tldr": "Huawei Watch GT 7 Pro menawarkan desain titanium-ceramic premium, fitur kesehatan medical-grade, dan baterai hingga 21 hari. Sangat worth it untuk pencari smartwatch flagship.",
+      "highlights": [
+        "Dilengkapi studi risiko penyakit jantung koroner dan diabetes berstandar medical-grade",
+        "Material bodi menggunakan aerospace-grade titanium alloy dan nanotech ceramic",
+        "Daya tahan baterai sangat impresif, diklaim hingga 21 hari untuk pemakaian ringan",
+        "Mendukung lebih dari 110 mode olahraga termasuk padel, golf, dan free diving hingga 40 meter",
+        "Smartwatch Huawei pertama di Indonesia yang mendukung pembayaran QRIS melalui LinkAja"
+      ],
+      "pros": [
+        "Desain mewah, sporty, dan tangguh dengan perlindungan Sapphire Glass",
+        "Fitur pemantau kesehatan dan olahraga yang sangat lengkap serta akurat",
+        "Kompatibel dengan baik di perangkat Android maupun iOS"
+      ],
+      "cons": [
+        "Belum memiliki dukungan konektivitas Wi-Fi",
+        "Ada beberapa limitasi fitur untuk pengguna iOS seperti belum bisa balas chat langsung"
+      ],
+      "buyIf": "Anda mencari smartwatch flagship dengan baterai tahan lama, fitur kesehatan medis yang lengkap, dan desain premium yang sporty.",
+      "skipIf": "Anda pengguna iOS yang membutuhkan fungsionalitas balas pesan instan langsung dari jam tangan atau membutuhkan konektivitas Wi-Fi.",
+      "specs": {
+        "Display": "AMOLED 1.47 inci, 466 x 466 piksel, 317 ppi, Sapphire Glass",
+        "Brightness": "Peak brightness hingga 3.000 nits",
+        "OS": "HarmonyOS 7.0",
+        "Battery Life": "Hingga 21 hari pemakaian ringan, 7 hari dengan Always-On Display",
+        "Water Resistance": "IP69 dan 5 ATM, sertifikasi EN1319 untuk free diving hingga 40 meter",
+        "Connectivity": "Bluetooth 6.0, NFC, QRIS support",
+        "Sensors": "ECG, TrueSeen, TrueSleep 5.0, PPG, Temperature sensor",
+        "Compatibility": "Android 9.0 ke atas, iOS 13.0 ke atas"
       },
       "featured": false,
       "status": "publish"
