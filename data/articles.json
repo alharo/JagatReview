@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T08:24:12.937Z",
+  "lastSyncedAt": "2026-12-31T09:23:58.924Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,8 +26,57 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 45,
+  "totalArticles": 46,
   "articles": [
+    {
+      "slug": "mediatek-dimensity-9600m",
+      "title": "Performa Gahar MediaTek Dimensity 9600M di Smartphone Flagship",
+      "productName": "MediaTek Dimensity 9600M",
+      "brand": "MediaTek",
+      "category": "smartphone",
+      "priceIdr": 12000000,
+      "priceLabel": "~Rp 12 jt",
+      "score": 9,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-31",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hXO29uCam1E",
+      "youtubeTitle": "Sekencang dan Secanggih Apa MediaTek Dimensity 9600M?",
+      "image": "mediatek-dimensity-9600m.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: MediaTek Dimensity 9600M",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMediaTek%2520Dimensity%25209600M&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_mediatekdime",
+      "subId": "webapp_jagatreview_smartphone_mediatekdime",
+      "tldr": "MediaTek Dimensity 9600M menawarkan performa kelas atas yang sangat kencang untuk gaming, multitasking berat, serta kemampuan kamera dan AI canggih.",
+      "highlights": [
+        "Menggunakan konfigurasi All Big Core CPU dengan proses fabrikasi 3nm dari TSMC.",
+        "Mendukung visual kelas konsol dengan MediaTek Neural Graphics Architecture.",
+        "Skor benchmark AnTuTu v11 menembus angka sekitar 3,6 jutaan.",
+        "Fitur kamera unggulan mendukung perekaman video 4K 120fps dan 4K60 cinematic mode.",
+        "Efisiensi daya yang sangat baik untuk penggunaan harian dan aktivitas berat."
+      ],
+      "pros": [
+        "Performa CPU dan GPU sangat kencang untuk melibas game berat rata kanan.",
+        "Kemampuan ISP mendukung fitur video kreatif kelas profesional seperti open gate dan auto framing.",
+        "Fitur AI terintegrasi yang optimal untuk berbagai kebutuhan modern."
+      ],
+      "cons": [
+        "Suhu dapat meningkat saat digenjot untuk gaming berat dalam durasi yang lama."
+      ],
+      "buyIf": "Anda mencari smartphone kelas atas dengan performa gaming, fotografi video profesional, dan efisiensi daya terbaik.",
+      "skipIf": "Anda hanya membutuhkan smartphone untuk penggunaan dasar sehari-hari yang ringan.",
+      "specs": {
+        "CPU": "All Big Core (1x Cortex-X4 up to 4.2 GHz, 3x Cortex-X4 up to 3.5 GHz, 4x Cortex-X4 up to 2.7 GHz)",
+        "GPU": "Arm Mali-G1 Ultra MC12",
+        "Fabrikasi": "3nm TSMC",
+        "NPU": "MediaTek NPU 990 dual NPU",
+        "RAM Support": "LPDDR5X up to 10667 Mbps",
+        "Storage Support": "UFS 4.1",
+        "Konektivitas": "Wi-Fi 7, Bluetooth 6.0, 5G DSDA 3GPP R17"
+      },
+      "featured": false,
+      "status": "publish"
+    },
     {
       "slug": "asus-vivobook-s14-s5408qa",
       "title": "Review ASUS Vivobook S14 OLED: Laptop Snapdragon X",
