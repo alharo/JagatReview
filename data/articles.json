@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T21:24:01.265Z",
+  "lastSyncedAt": "2026-12-31T22:24:50.360Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 58,
+  "totalArticles": 59,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2615,6 +2615,56 @@
         "charging": "67W HyperCharge",
         "os": "HyperOS based on Android 16",
         "ip_rating": "IP66, IP68, IP69, IP69K"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "axioo-hype-5-amd-x6-11",
+      "title": "Review Axioo Hype 5 AMD X6-11: Performa Kencang RAM 16GB",
+      "productName": "Axioo Hype 5 AMD X6-11",
+      "brand": "Axioo",
+      "category": "laptop",
+      "priceIdr": 8899000,
+      "priceLabel": "~Rp 8,9 jt",
+      "score": 9,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-02",
+      "youtubeUrl": "https://www.youtube.com/watch?v=SPLeGdqh0nA",
+      "youtubeTitle": "Prosesor Kenceng, RAM 16 GB LPDDR5, Harga 8 Jutaan? Serius nih?! Review Axioo Hype 5 AMD X6-11",
+      "image": "axioo-hype-5-amd-x6-11.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Axioo Hype 5 AMD X6-11",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DAxioo%2520Hype%25205%2520AMD%2520X6-11&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_axioohype5am",
+      "subId": "webapp_jagatreview_laptop_axioohype5am",
+      "tldr": "Axioo Hype 5 AMD X6-11 menawarkan performa tinggi dengan prosesor Ryzen H-series dan RAM 16GB LPDDR5 seharga 8 jutaan, sangat cocok untuk pelajar dan pekerja.",
+      "highlights": [
+        "Ditenagai prosesor AMD Ryzen 5 6600H dengan grafis Radeon 660M yang bertenaga",
+        "Dilengkapi RAM 16 GB LPDDR5 dual-channel yang kencang untuk multitasking",
+        "Layar 14 inci IPS WUXGA dengan aspek rasio modern 16:10 dan lapisan anti-glare",
+        "Fitur keamanan lengkap dengan privacy shutter dan garansi ADP ekstra selama 3 tahun",
+        "Pengisian daya cepat menggunakan port USB-C dari 0 hingga penuh dalam waktu sekitar 1 jam 13 menit"
+      ],
+      "pros": [
+        "Performa CPU dan grafis sangat kencang di kelas harga 8 jutaan",
+        "Konektivitas sangat lengkap termasuk port USB-C, HDMI, dan pembaca kartu microSD",
+        "Garansi Accidental Damage Protection (ADP) ekstra mencakup kelalaian pengguna hingga 3 tahun"
+      ],
+      "cons": [
+        "Kapasitas SSD bawaan masih tergolong kecil yaitu 256 GB",
+        "Gamut warna layar belum 100% sRGB sehingga kurang optimal untuk content creator profesional"
+      ],
+      "buyIf": "Anda mencari laptop bertenaga tinggi untuk produktivitas, sekolah, kuliah, atau gaming tipis-tipis dengan anggaran terbatas.",
+      "skipIf": "Anda membutuhkan akurasi warna layar tinggi untuk kebutuhan desain grafis profesional atau editing video kelas berat.",
+      "specs": {
+        "Processor": "AMD Ryzen 5 6600H",
+        "GPU": "AMD Radeon 660M",
+        "RAM": "16 GB LPDDR5 Dual Channel",
+        "Storage": "256 GB SSD NVMe PCIe",
+        "Display": "14 inci IPS WUXGA (1920 x 1200 piksel) 60 Hz",
+        "Battery": "52 Wh",
+        "Operating System": "Windows 11 Home"
       },
       "featured": false,
       "status": "publish"
