@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T05:24:07.039Z",
+  "lastSyncedAt": "2026-12-31T06:24:09.467Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 42,
+  "totalArticles": 43,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -2106,6 +2106,56 @@
         "Display": "14 inci IPS WUXGA (1920 x 1200) 16:10",
         "Battery": "50 Wh",
         "OS": "Windows 11 Pro"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "oraimo-space-buds-2",
+      "title": "Review Oraimo Space Buds 2: TWS Baterai Super Awet & Fitur AI",
+      "productName": "Oraimo Space Buds 2",
+      "brand": "Oraimo",
+      "category": "aksesoris-wearable",
+      "priceIdr": 799000,
+      "priceLabel": "~Rp 799 rb",
+      "score": 8.7,
+      "verdictBadge": "Sangat Layak Beli",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-20",
+      "youtubeUrl": "https://www.youtube.com/watch?v=KqxEcjqp_7c",
+      "youtubeTitle": "Baterai Super Irit! TWS Berkelas dgn Desain Unik dan Fitur Menarik - Review Oraimo Spacebuds 2",
+      "image": "oraimo-space-buds-2.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Oraimo Space Buds 2",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DOraimo%2520Space%2520Buds%25202&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_oraimosp",
+      "subId": "webapp_jagatreview_aksesoriswearable_oraimospaceb",
+      "tldr": "Oraimo Space Buds 2 menawarkan TWS di bawah Rp1 juta dengan baterai super awet hingga 12 jam, fitur AI canggih, dan desain case unik ber-lighting.",
+      "highlights": [
+        "Daya tahan baterai luar biasa hingga 12 jam tanpa ANC dan total 45 jam dengan case",
+        "Dilengkapi fitur AI terkini seperti AI translation, voice prompt, dan AI clear calling",
+        "Desain charging case unik berbentuk bundar dengan penutup slider dan efek lighting RGB",
+        "Dukungan konektivitas Bluetooth terbaru dan fitur dual device connection",
+        "Kualitas audio bertenaga dengan tuning heavy bass dan dukungan 360 spatial audio"
+      ],
+      "pros": [
+        "Baterai sangat awet melampaui klaim awal pabrikan",
+        "Fitur AI translation dan kustomisasi voice prompt yang sangat fungsional",
+        "Harga terjangkau dengan fitur berlimpah di kelasnya"
+      ],
+      "cons": [
+        "Touch gesture sangat sensitif sehingga mudah tersentuh tidak sengaja",
+        "Custom equalizer yang sudah disimpan tidak bisa diedit ulang",
+        "Desain case agak sulit dibuka tanpa melihat langsung posisinya"
+      ],
+      "buyIf": "Anda mencari TWS di bawah Rp1 juta dengan daya tahan baterai sangat lama, fitur AI lengkap, dan suara bass mantap.",
+      "skipIf": "Anda terganggu dengan sensitivitas sentuhan earbud yang tinggi atau menginginkan mikrofon yang benar-benar bersih dari suara latar.",
+      "specs": {
+        "Bluetooth": "Bluetooth 6.0",
+        "Driver": "11 mm dynamic driver",
+        "ANC": "Hybrid ANC 52 dB",
+        "IP Rating": "IP55 (Earbuds saja)",
+        "Battery Life": "Hingga 11,5 jam (tanpa ANC) / total 45 jam dengan case",
+        "Charging Port": "USB Type-C"
       },
       "featured": false,
       "status": "publish"
