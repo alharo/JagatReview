@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2026-12-31T15:24:02.766Z",
-  "lastResult": "published:redmi-note-17-pro-5g",
+  "lastRunAt": "2026-12-31T16:24:01.255Z",
+  "lastResult": "published:redmi-note-17-pro-max-5g",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -57,7 +57,8 @@
     "OiNoL5baq90",
     "l6DtXK4OSBQ",
     "tHOx5v8y6xA",
-    "-eN_6i6XHnY"
+    "-eN_6i6XHnY",
+    "WAGVf5X6JgU"
   ],
   "skipped": [
     {
@@ -134,6 +135,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-31T16:24:01.255Z",
+      "trigger": "cron",
+      "runId": "52998931869",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "redmi-note-17-pro-max-5g",
+          "productName": "Redmi Note 17 Pro Max 5G",
+          "videoId": "WAGVf5X6JgU",
+          "videoDate": "2026-10-02",
+          "category": "smartphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T15:24:02.766Z",
       "trigger": "cron",
@@ -1640,11 +1663,11 @@
     {
       "videoId": "WAGVf5X6JgU",
       "title": "Baterai 10.000 mAh Mantap, Garansi Panjang, IP Rating Lengkap - Review REDMI Note 17 Pro Max",
-      "publishedAt": "2026-11-01",
-      "publishedText": "2 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-10-02",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1210,
-      "description": ""
+      "description": "This is the first smartphone with a 10,000 mAh battery officially marketed in Indonesia. The battery life is truly impressive. It also uses a new SoC, released in 2026! Interestingly, this REDMI also comes with a 2-year warranty and a liquid damage guarantee! Yes, this is the best REDMI Note for 2026!\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nTesting: Hashfi F\nEditing: Restu A\n\nTimestamp:\n00:00 Opening\n01:04 Redmi Note 17 Pro Max\n01:17 Sales Package\n01:42 Design\n03:36 Sound Quality\n04:14 Display\n06:09 Camera\n06:50 Specifications\n08:25 Operating System\n09:08 Benchmark Results\n10:17 Gaming Testing\n12:29 Camera Testing\n15:08 Battery Life\n16:03 Miscellaneous Testing\n16:27 Price\n17:33 Things to Note\n18:11 Interesting Points\n19:17 Closing"
     },
     {
       "videoId": "F2K5Skxvd5c",

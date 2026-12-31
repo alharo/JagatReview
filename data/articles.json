@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T15:24:05.569Z",
+  "lastSyncedAt": "2026-12-31T16:24:03.461Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 52,
+  "totalArticles": 53,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2615,6 +2615,58 @@
         "charging": "67W HyperCharge",
         "os": "HyperOS based on Android 16",
         "ip_rating": "IP66, IP68, IP69, IP69K"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "redmi-note-17-pro-max-5g",
+      "title": "Review Redmi Note 17 Pro Max: Baterai 10000 mAh Ekstrem",
+      "productName": "Redmi Note 17 Pro Max 5G",
+      "brand": "Redmi",
+      "category": "smartphone",
+      "priceIdr": 7499000,
+      "priceLabel": "~Rp 7,5 jt",
+      "score": 8.4,
+      "verdictBadge": "Raja Baterai Badak",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-02",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WAGVf5X6JgU",
+      "youtubeTitle": "Baterai 10.000 mAh Mantap, Garansi Panjang, IP Rating Lengkap - Review REDMI Note 17 Pro Max",
+      "image": "redmi-note-17-pro-max-5g.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Redmi Note 17 Pro Max 5G",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DRedmi%2520Note%252017%2520Pro%2520Max%25205G&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_redminote17p",
+      "subId": "webapp_jagatreview_smartphone_redminote17p",
+      "tldr": "Redmi Note 17 Pro Max 5G menawarkan baterai masif 10000 mAh dan garansi super panjang, layak dibeli dengan harga mulai 7,4 juta rupiah bagi pencari daya tahan ekstra.",
+      "highlights": [
+        "Kapasitas baterai raksasa 10000 mAh dengan dukungan 100W Hypercharge.",
+        "Sertifikasi ketahanan air dan debu yang sangat lengkap termasuk IP69K.",
+        "Layar AMOLED 6.83 inci 1.5K dengan refresh rate 120Hz dan tingkat kecerahan tinggi.",
+        "Paket penjualan sangat lengkap termasuk charger 100W dan softcase.",
+        "Bonus garansi ekstra hingga 24 bulan termasuk perlindungan cairan dan penggantian baterai."
+      ],
+      "pros": [
+        "Daya tahan baterai sangat luar biasa untuk penggunaan multi-hari.",
+        "Fitur durabilitas dan IP rating sangat lengkap di kelasnya.",
+        "Kualitas layar terang dan nyaman di bawah terik matahari."
+      ],
+      "cons": [
+        "Kualitas kamera mengalami penurunan dibanding generasi sebelumnya.",
+        "Bobot bodi terasa agak berat karena kapasitas baterai yang masif."
+      ],
+      "buyIf": "Anda mencari smartphone dengan baterai paling awet di pasaran dan membutuhkan durabilitas ekstra.",
+      "skipIf": "Anda mengutamakan kualitas fotografi tinggi dan menginginkan bodi smartphone yang ringan.",
+      "specs": {
+        "Layar": "AMOLED 6.83 inci, 1.5K Crystal Res, 120Hz",
+        "Chipset": "Snapdragon 6 Gen 5",
+        "RAM": "8 GB LPDDR5X",
+        "Storage": "256 GB / 512 GB UFS 4.1",
+        "Kamera Utama": "50 MP (OIS) + 8 MP Ultrawide",
+        "Kamera Depan": "32 MP",
+        "Baterai": "10000 mAh Silicon Carbon",
+        "Charging": "100W Hypercharge",
+        "OS": "Xiaomi HyperOS"
       },
       "featured": false,
       "status": "publish"
