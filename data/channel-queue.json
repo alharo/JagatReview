@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-31T07:24:05.202Z",
-  "lastResult": "published:samsung-galaxy-a08",
+  "lastRunAt": "2026-12-31T08:24:10.815Z",
+  "lastResult": "published:asus-vivobook-s14-s5408qa",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -49,7 +49,8 @@
     "cpZLdYq4gRU",
     "Oexgqoxo3ZQ",
     "KqxEcjqp_7c",
-    "VrJUsCgb_TY"
+    "VrJUsCgb_TY",
+    "Gwiw_ATwU9Q"
   ],
   "skipped": [
     {
@@ -117,9 +118,43 @@
       "title": "Intip Teknologi Masa Depan dari NVIDIA: JAJAL RTX Editor's Day 2026 di San Francisco",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-31T07:23:49.937Z"
+    },
+    {
+      "videoId": "B9DYbPHNCjM",
+      "title": "Spek dan Harga Samsung Galaxy Fit 4 Mulai Terungkap",
+      "reason": "short_video:60s",
+      "at": "2026-12-31T08:23:50.483Z"
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-31T08:24:10.815Z",
+      "trigger": "cron",
+      "runId": "52930829053",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "asus-vivobook-s14-s5408qa",
+          "productName": "ASUS Vivobook S14 S5408QA",
+          "videoId": "Gwiw_ATwU9Q",
+          "videoDate": "2026-12-31",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "B9DYbPHNCjM",
+          "title": "Spek dan Harga Samsung Galaxy Fit 4 Mulai Terungkap",
+          "reason": "short_video:60s"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-31T07:24:05.202Z",
       "trigger": "cron",
@@ -865,6 +900,24 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "B9DYbPHNCjM",
+      "title": "Spek dan Harga Samsung Galaxy Fit 4 Mulai Terungkap",
+      "publishedAt": "2026-12-31",
+      "publishedText": "",
+      "publishedExact": true,
+      "durationSec": 60,
+      "description": "#jagatreview #samsung #beritateknologi"
+    },
+    {
+      "videoId": "Gwiw_ATwU9Q",
+      "title": "Laptop \"Snapdragon X X1\" Terkencang Ini Tetap Irit? Review ASUS Vivobook S14 OLED (S5408QA)",
+      "publishedAt": "2026-12-31",
+      "publishedText": "",
+      "publishedExact": true,
+      "durationSec": null,
+      "description": "Despite having the same name as before, the 2026 Vivobook S14 has been significantly upgraded. The processor now uses the fastest variant, the Snapdragon X X1-26-101. The RAM and SSD are of course 16GB LPDDR5X and 512GB. The screen now uses OLED for more vibrant colors. The body is also all-metal, and the connectors are complete without the need for a converter.\n\n#ASUS #Vivobook #Qualcomm #Snapdragon\n\nHost: Dedy Irvan\nScript: Gatot Tri Yuwono\nTesting: Ihsan\nEditor: Dian Syarifudin\n\nTimestamp:\n00:00 Opening\n00:30 ASUS Vivobook S14 (S5480QA)\n00:48 Specifications\n01:49 Body\n02:41 Display\n04:02 Camera & Microphone\n05:29 Audio\n05:50 Connectors\n06:08 Keyboard\n06:30 Touchpad\n06:53 Cooling System\n07:01 Security\n07:13 Performance Aspects\n07:27 Synthetic Performance Test\n08:10 Daily Application Test\n09:13 Gaming Test\n10:57 Surface Temperature\n11:10 Storage Test\n11:26 Battery Test\n12:28 Price, Bonuses, Warranty\n13:12 Things to Consider\n13:20 Points of Interest\n14:02 Conclusion & Closing"
+    },
     {
       "videoId": "ObKzi23WTOo",
       "title": "GoogleBook OS Bakal Hadir di Mini PC?",
