@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2026-12-31T17:24:32.183Z",
-  "lastResult": "published:canon-eos-r6v",
+  "lastRunAt": "2026-12-31T18:24:01.484Z",
+  "lastResult": "published:asus-tuf-gaming-16",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -59,7 +59,8 @@
     "tHOx5v8y6xA",
     "-eN_6i6XHnY",
     "WAGVf5X6JgU",
-    "F2K5Skxvd5c"
+    "F2K5Skxvd5c",
+    "_Dy2z-BMqPM"
   ],
   "skipped": [
     {
@@ -136,6 +137,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-31T18:24:01.484Z",
+      "trigger": "cron",
+      "runId": "53016400138",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "asus-tuf-gaming-16",
+          "productName": "ASUS TUF Gaming 16",
+          "videoId": "_Dy2z-BMqPM",
+          "videoDate": "2026-09-30",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T17:24:32.183Z",
       "trigger": "cron",
@@ -1704,11 +1727,11 @@
     {
       "videoId": "_Dy2z-BMqPM",
       "title": "Laptop Gaming Paling Worth It dari TUF? Review ASUS TUF Gaming 16 (FX610JH)",
-      "publishedAt": "2026-10-02",
-      "publishedText": "3 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-30",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 913,
-      "description": ""
+      "description": "This is one of the most recommended gaming laptops from ASUS TUF, reportedly the most worthwhile. It boasts powerful performance, powered by a processor up to an Intel Core i7-14650HX with 16 cores and 24 threads, and an NVIDIA GeForce RTX 5050 GPU (up to 5070).\n\nThis is a gaming laptop that can be used for college and even work! But it's not just about performance; its durability is also top-notch, as it's claimed to have passed military-grade durability tests.\n\nhttps://www.asus.com/id/laptops/for-g...\n\n#ASUSTUF #TUFGaming16 #ChooseTUF\n\nHost: Dedy Irvan\nEditor: Nyoman\nScript: Rifqi S\nTesting: Robin\n\nTimestamp:\n00:00 - Opening\n01:19 - Main Specifications\n02:22 - Body, Color, and Design\n02:37 - Dimensions and Weight\n02:53 - Display\n03:22 - Camera, Microphone, and Audio\n04:37 - Connectors\n05:02 - Keyboard and Touchpad\n05:40 - Cooling System\n05:47 - Performance Aspects\n06:08 - Performance Consistency - Cinebench R23 Stability Test\n06:52 - Content Creation Test\n08:16 - 3DMark Graphics Score\n08:24 - Gaming Test\n12:08 - Storage Test\n12:24 - Battery Test\n13:05 - Price, Sales Package, and Warranty\n13:37 - Things to Note\n13:53 - Points of Interest\n14:35 - Conclusion"
     },
     {
       "videoId": "3aatgs18Gqs",

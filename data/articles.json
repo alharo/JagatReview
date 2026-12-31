@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T17:24:35.520Z",
+  "lastSyncedAt": "2026-12-31T18:24:04.733Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 54,
+  "totalArticles": 55,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2718,6 +2718,56 @@
         "Baterai": "10000 mAh Silicon Carbon",
         "Charging": "100W Hypercharge",
         "OS": "Xiaomi HyperOS"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "asus-tuf-gaming-16",
+      "title": "Review ASUS TUF Gaming 16: Laptop Gaming Profesional & Tangguh",
+      "productName": "ASUS TUF Gaming 16",
+      "brand": "ASUS",
+      "category": "laptop",
+      "priceIdr": 27999000,
+      "priceLabel": "~Rp 28 jt",
+      "score": 8.8,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-30",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_Dy2z-BMqPM",
+      "youtubeTitle": "Laptop Gaming Paling Worth It dari TUF? Review ASUS TUF Gaming 16 (FX610JH)",
+      "image": "asus-tuf-gaming-16.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: ASUS TUF Gaming 16",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DASUS%2520TUF%2520Gaming%252016&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_asustufgamin",
+      "subId": "webapp_jagatreview_laptop_asustufgamin",
+      "tldr": "ASUS TUF Gaming 16 adalah laptop gaming bertenaga Intel Core i7 dan RTX 5050 dengan desain profesional, sangat layak dibeli untuk gamers dan kreator.",
+      "highlights": [
+        "Ditenagai prosesor Intel Core i7-14650HX dengan 16 core dan 24 thread.",
+        "Dilengkapi kartu grafis NVIDIA GeForce RTX 5050 laptop GPU.",
+        "Layar 16 inci IPS WUXGA dengan refresh rate 144 Hz dan 100% sRGB.",
+        "Sistem pendingin yang sangat adem bahkan pada mode performa tinggi.",
+        "Garansi resmi ASUS Indonesia lengkap dengan VIP Perfect Warranty."
+      ],
+      "pros": [
+        "Performa CPU dan GPU kencang untuk gaming maupun content creation.",
+        "Suhu operasional sangat adem dan stabil di berbagai skenario.",
+        "Desain simpel, minimalis, dan profesional yang cocok untuk kerja atau kuliah."
+      ],
+      "cons": [
+        "Konfigurasi RAM bawaan masih single channel 16 GB.",
+        "Resolusi kamera webcam masih 720p tanpa dukungan NPU."
+      ],
+      "buyIf": "Anda mencari laptop berperforma tinggi dengan desain profesional yang handal untuk gaming berat, kerja kantoran, maupun kuliah.",
+      "skipIf": "Anda membutuhkan laptop super ringan untuk mobilitas harian ekstrem atau mengharapkan webcam beresolusi tinggi.",
+      "specs": {
+        "Processor": "Intel Core i7-14650HX",
+        "GPU": "NVIDIA GeForce RTX 5050 Laptop GPU",
+        "RAM": "16 GB DDR5 SODIMM",
+        "Storage": "512 GB NVMe PCIe Gen 4 SSD",
+        "Display": "16 inci IPS WUXGA (1920 x 1200) 144 Hz",
+        "Operating System": "Windows 11 Home",
+        "Battery": "63 Whr"
       },
       "featured": false,
       "status": "publish"
