@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2026-12-31T10:24:28.693Z",
-  "lastResult": "published:huawei-matebook-x-pro",
+  "lastRunAt": "2026-12-31T11:24:07.693Z",
+  "lastResult": "published:itel-a300-plus",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -52,7 +52,8 @@
     "VrJUsCgb_TY",
     "Gwiw_ATwU9Q",
     "hXO29uCam1E",
-    "vD2dmR8QBX4"
+    "vD2dmR8QBX4",
+    "WAxKd45b8bU"
   ],
   "skipped": [
     {
@@ -129,6 +130,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-31T11:24:07.693Z",
+      "trigger": "cron",
+      "runId": "52955774394",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "itel-a300-plus",
+          "productName": "itel A300 Plus",
+          "videoId": "WAxKd45b8bU",
+          "videoDate": "2026-10-11",
+          "category": "smartphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T10:24:28.693Z",
       "trigger": "cron",
@@ -1480,11 +1503,11 @@
     {
       "videoId": "WAxKd45b8bU",
       "title": "Review itel A300+ | Smartphone Rp 2 Jutaan 2026 Kok Kayak Begini?",
-      "publishedAt": "2026-11-01",
-      "publishedText": "2 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-10-11",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1072,
-      "description": ""
+      "description": "This is the itel A300+, itel's latest smartphone, which boasts a unique feature: a second screen on the back. While it's unique, is that its only advantage? So, what was the overall user experience like? Without further ado, check out our review!\n\nPurchase link:\n\nShopee: https://shopee.co.id/product/15860018...\n\nTikTok Shop: https://shop-id.tokopedia.com/view/pr...\n\nHost: Dedy Irvan\nScript: Robinsyah, Chrissanto Ukardi\nTester: Dzaky Alwan\nEditor: Nyoman Agil P.S.\n\nTimestamp\n00:00 Opening\n00:31 itel A300+\n00:55 Sales Package\n01:09 Design\n03:24 Display\n04:35 Camera\n05:05 Interactive Rear Display\n05:50 Specifications\n07:31 OS and Features\n08:49 Benchmark Test\n09:12 Gaming Test\n10:24 Camera Test\n14:36 ​​Battery & Battery Test Charging\n15:21 Miscellaneous Tests\n15:41 Price\n16:01 Things to Note\n16:27 Interesting Points\n16:58 Conclusion"
     },
     {
       "videoId": "OiNoL5baq90",

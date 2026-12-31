@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T10:24:30.566Z",
+  "lastSyncedAt": "2026-12-31T11:24:10.460Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 47,
+  "totalArticles": 48,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2357,6 +2357,60 @@
         "platform_kesehatan": "Huawei TruSense",
         "layar_tablet": "12 inci OLED PaperMate",
         "kategori_produk": "Laptop, Tablet, Wearable"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "itel-a300-plus",
+      "title": "Review itel A300 Plus: Smartphone 2 Jutaan Unik Dua Layar",
+      "productName": "itel A300 Plus",
+      "brand": "itel",
+      "category": "smartphone",
+      "priceIdr": 2199000,
+      "priceLabel": "~Rp 2,2 jt",
+      "score": 8.2,
+      "verdictBadge": "Pilihan Unik Menarik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-11",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WAxKd45b8bU",
+      "youtubeTitle": "Review itel A300+ | Smartphone Rp 2 Jutaan 2026 Kok Kayak Begini?",
+      "image": "itel-a300-plus.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: itel A300 Plus",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1586001868%2F50818413874%2F&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_itela300plus",
+      "subId": "webapp_jagatreview_smartphone_itela300plus",
+      "tldr": "Itel A300 Plus menawarkan keunikan layar kedua di bodi belakang dengan harga sekitar 2 jutaan rupiah, cocok untuk pengguna yang mencari fungsionalitas ekstra dan baterai besar.",
+      "highlights": [
+        "Dilengkapi layar kedua di bagian bodi belakang untuk notifikasi, media kontrol, dan preview selfie",
+        "Kapasitas baterai besar 7000 mAh yang tahan lama untuk penggunaan seharian",
+        "Mendukung fitur NFC dan infrared blaster di kelas harga terjangkau",
+        "Sudah mengantongi sertifikasi tahan cipratan air IP65 dan uji ketahanan militer",
+        "Memiliki konfigurasi memori luas dengan RAM hingga 6 GB dan storage 128 GB"
+      ],
+      "pros": [
+        "Kehadiran layar sekunder belakang yang fungsional dan jarang ada di kelas harganya",
+        "Daya tahan baterai sangat awet berkapasitas 7000 mAh",
+        "Kelengkapan fitur melimpah termasuk NFC, infrared blaster, dan triple SIM slot"
+      ],
+      "cons": [
+        "Kecepatan pengisian daya baterai tergolong lambat",
+        "Bobot perangkat terasa agak berat di atas 200 gram",
+        "Performa kamera video belum dilengkapi penstabil gambar elektronik (EIS)"
+      ],
+      "buyIf": "Anda mencari smartphone harga 2 jutaan dengan fitur unik layar belakang, baterai jumbo, dan dukungan NFC.",
+      "skipIf": "Anda membutuhkan performa gaming berat, pengisian daya super cepat, atau stabilisasi video yang mulus.",
+      "specs": {
+        "Layar Utama": "IPS 6.78 inci HD+ 120Hz",
+        "Layar Kedua": "2.01 inci 30Hz",
+        "Chipset": "MediaTek Helio G81 Ultimate",
+        "RAM dan Storage": "6 GB / 128 GB",
+        "Kamera Utama": "13 MP",
+        "Kamera Depan": "8 MP",
+        "Baterai": "7000 mAh",
+        "Pengisian Daya": "18 Watt",
+        "Sistem Operasi": "itel OS berbasis Android Go Edition",
+        "Fitur Lain": "NFC, IP65, Infrared Blaster, Side-mounted Fingerprint"
       },
       "featured": false,
       "status": "publish"
