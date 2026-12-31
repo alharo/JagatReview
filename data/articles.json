@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T14:24:52.376Z",
+  "lastSyncedAt": "2026-12-31T15:24:05.569Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 51,
+  "totalArticles": 52,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2561,6 +2561,60 @@
         "Display": "18 inci 4K (3840 x 2400) Mini LED 240 Hz",
         "Battery": "99.9 WHr",
         "OS": "Windows 11"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "redmi-note-17-pro-5g",
+      "title": "Review Redmi Note 17 Pro 5G: Baterai Jumbo & Durabilitas",
+      "productName": "Redmi Note 17 Pro 5G",
+      "brand": "Xiaomi",
+      "category": "smartphone",
+      "priceIdr": 5699000,
+      "priceLabel": "~Rp 5,7 jt",
+      "score": 8.5,
+      "verdictBadge": "Baterai Jumbo Tangguh",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-03",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-eN_6i6XHnY",
+      "youtubeTitle": "Review REDMI Note 17 Pro 5G - Baterai Makin Besar, Durabilitas Ekstra dan Garansi Super Lengkap!",
+      "image": "redmi-note-17-pro-5g.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Redmi Note 17 Pro 5G",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DRedmi%2520Note%252017%2520Pro%25205G&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_redminote17p",
+      "subId": "webapp_jagatreview_smartphone_redminote17p",
+      "tldr": "Redmi Note 17 Pro 5G menawarkan baterai jumbo 8340 mAh dengan durabilitas ekstrem dan garansi lengkap, cocok untuk pengguna yang mengutamakan daya tahan.",
+      "highlights": [
+        "Kapasitas baterai besar 8340 mAh dengan pengisian daya 67 Watt HyperCharge",
+        "Dilengkapi sertifikasi ketahanan ekstrem IP66, IP68, IP69, dan IP69K",
+        "Layar AMOLED 1,5K 120 Hz berproteksi Gorilla Glass Victus 2",
+        "Ditenagai chipset Snapdragon 6s Gen 4 yang memadai untuk aktivitas harian",
+        "Paket garansi ekstra panjang mencakup penggantian komponen dan kerusakan cairan"
+      ],
+      "pros": [
+        "Daya tahan baterai sangat awet dengan efisiensi daya yang baik",
+        "Ketahanan fisik dan perlindungan air yang sangat lengkap di kelasnya",
+        "Ketersediaan varian memori besar hingga 512 GB serta dukungan eSIM"
+      ],
+      "cons": [
+        "Kualitas perekaman video kamera masih terbatas pada 1080p 30 fps",
+        "Masih terdapat iklan pada beberapa aplikasi bawaan sistem",
+        "Bobot perangkat terasa agak berat dan tebal akibat baterai besar"
+      ],
+      "buyIf": "Anda mencari smartphone dengan baterai super awet, durabilitas fisik tinggi, serta layanan garansi komprehensif untuk penggunaan jangka panjang.",
+      "skipIf": "Anda membutuhkan performa gaming kelas atas yang bertenaga atau kualitas perekaman video kamera yang canggih.",
+      "specs": {
+        "display": "6.83-inch CrystalRes AMOLED, 1.5K resolution, 120 Hz refresh rate, Gorilla Glass Victus 2",
+        "processor": "Qualcomm Snapdragon 6s Gen 4",
+        "ram": "6 GB / 8 GB",
+        "storage": "256 GB / 512 GB UFS 3.1",
+        "rear_camera": "50 MP main with OIS, 8 MP ultra-wide",
+        "front_camera": "16 MP",
+        "battery": "8340 mAh",
+        "charging": "67W HyperCharge",
+        "os": "HyperOS based on Android 16",
+        "ip_rating": "IP66, IP68, IP69, IP69K"
       },
       "featured": false,
       "status": "publish"

@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2026-12-31T14:24:50.147Z",
-  "lastResult": "published:msi-titan-18-hx-dragon-edition-draco-epic",
+  "lastRunAt": "2026-12-31T15:24:02.766Z",
+  "lastResult": "published:redmi-note-17-pro-5g",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -56,7 +56,8 @@
     "WAxKd45b8bU",
     "OiNoL5baq90",
     "l6DtXK4OSBQ",
-    "tHOx5v8y6xA"
+    "tHOx5v8y6xA",
+    "-eN_6i6XHnY"
   ],
   "skipped": [
     {
@@ -133,6 +134,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-31T15:24:02.766Z",
+      "trigger": "cron",
+      "runId": "52989988376",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "redmi-note-17-pro-5g",
+          "productName": "Redmi Note 17 Pro 5G",
+          "videoId": "-eN_6i6XHnY",
+          "videoDate": "2026-10-03",
+          "category": "smartphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T14:24:50.147Z",
       "trigger": "cron",
@@ -1608,11 +1631,11 @@
     {
       "videoId": "-eN_6i6XHnY",
       "title": "Review REDMI Note 17 Pro 5G - Baterai Makin Besar, Durabilitas Ekstra dan Garansi Super Lengkap!",
-      "publishedAt": "2026-11-01",
-      "publishedText": "2 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-10-03",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1016,
-      "description": ""
+      "description": "The REDMI Note 17 Pro 5G is said to have REDMI TITAN QUALITY. It has a large 8340 mAh battery with 67W HyperCharge charging. The display is a 1.5K 120 Hz AMOLED and uses Gorilla Glass Victus 2. It has IP66, IP68, IP69, and IP69K ratings, so its durability is no joke. The SoC is Snapdragon 6s Gen 4, its performance is \"just right\" for everyday use. The warranty is extraordinary, starting from free replacement of the back cover, screen, battery, and even free repair service for water damage. Is this the right smartphone for you? Watch this video!\n\nhttps://www.mi.co.id/id/launch/redmi-...\n\nHost: Dedy Irvan\nScript: Naufal Ramadhan\nTesting: Dzaky\nEditor: Deden\n\nTimestamp\n00:00 Opening\n00:45 REDMI Note 17 Pro 5G\n01:23 Sales Package\n01:41 Design\n03:07 Speakers\n03:13 Display\n04:14 Camera\n04:43 Specifications\n06:04 OS\n06:36 Synthetic Performance Test\n07:02 Gaming Performance Test\n08:28 Camera Test\n13:09 Battery Test\n13:57 Miscellaneous Tests\n14:09 Price\n15:04 Things to Note\n15:26 Interesting Points\n16:06 Closing"
     },
     {
       "videoId": "WAGVf5X6JgU",
