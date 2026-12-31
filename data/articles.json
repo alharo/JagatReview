@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T23:24:08.913Z",
+  "lastSyncedAt": "2026-12-31T00:24:03.151Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 36,
+  "totalArticles": 37,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -1798,6 +1798,58 @@
         "Display": "16 inci IPS, 1920 x 1200 piksel, 180 Hz",
         "Battery": "92 Wh",
         "Operating System": "Windows 11"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "redmi-17",
+      "title": "Review Redmi 17: Smartphone 2 Jutaan dengan Baterai Jumbo",
+      "productName": "Redmi 17",
+      "brand": "Redmi",
+      "category": "smartphone",
+      "priceIdr": 2759000,
+      "priceLabel": "~Rp 2,8 jt",
+      "score": 8,
+      "verdictBadge": "Value All Rounder",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-03",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qOGAyXCaSqw",
+      "youtubeTitle": "Review REDMI 17: Smartphone All-Rounder REDMI yang Harganya Mulai Rp 2 Jutaan?",
+      "image": "redmi-17.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Redmi 17",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DRedmi%252017&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_redmi17",
+      "subId": "webapp_jagatreview_smartphone_redmi17",
+      "tldr": "Redmi 17 menawarkan baterai jumbo 7500 mAh dan layar luas 6,9 inci dengan harga mulai 2 jutaan, sangat cocok untuk pelajar dan pengguna harian.",
+      "highlights": [
+        "Dibekali kapasitas baterai sangat besar 7500 mAh",
+        "Layar IPS seluas 6,9 inci dengan refresh rate 120Hz",
+        "Dilengkapi fitur NFC dan dual speaker stereo",
+        "Mendukung slot MicroSD terpisah hingga 2 TB",
+        "Paket penjualan lengkap termasuk charger 45W dan case"
+      ],
+      "pros": [
+        "Daya tahan baterai sangat awet untuk penggunaan seharian",
+        "Konektivitas lengkap termasuk NFC dan jack audio 3.5mm",
+        "Janji update software panjang hingga 4 kali update Android"
+      ],
+      "cons": [
+        "Performa chipset kurang optimal untuk multitasking berat dan gaming",
+        "Absennya sensor gyroscope fisik maupun software",
+        "Perekaman video kamera belum didukung stabilisasi OIS atau EIS"
+      ],
+      "buyIf": "Anda mencari smartphone kelas entry-level dengan layar besar dan baterai awet untuk kebutuhan esensial sehari-hari.",
+      "skipIf": "Anda membutuhkan performa tinggi untuk bermain game berat atau perekaman video yang stabil.",
+      "specs": {
+        "Layar": "IPS 6.9 inci HD+ 120Hz",
+        "Chipset": "MediaTek Helio G91 Ultra",
+        "RAM": "4 GB / 6 GB",
+        "Storage": "128 GB / 256 GB",
+        "Kamera Belakang": "50 MP utama + lensa bonus",
+        "Kamera Depan": "8 MP",
+        "Baterai": "7500 mAh dengan 45W fast charging",
+        "OS": "HyperOS berbasis Android"
       },
       "featured": false,
       "status": "publish"
