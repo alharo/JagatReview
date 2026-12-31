@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T19:23:58.401Z",
+  "lastSyncedAt": "2026-12-31T20:24:01.959Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 56,
+  "totalArticles": 57,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2819,6 +2819,55 @@
         "Display": "16 inci IPS WUXGA (1920 x 1200) 144 Hz",
         "Operating System": "Windows 11 Home",
         "Battery": "63 Whr"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "vivo-x500-pro-max-2026-09",
+      "title": "Review Vivo X500 Pro Max: Kamera Flagship Super, Agak Janggal",
+      "productName": "Vivo X500 Pro Max (2026-09)",
+      "brand": "Vivo",
+      "category": "smartphone",
+      "priceIdr": 18500000,
+      "priceLabel": "~Rp 18,5 jt",
+      "score": 8.8,
+      "verdictBadge": "Kamera Flagship Mantap",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-27",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OEQIEEi1pUQ",
+      "youtubeTitle": "JAJAL vivo X500 Pro Max: Luar Biasa Keren, Tapi Seperti Ada Yang Janggal",
+      "image": "vivo-x500-pro-max-2026-09.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Vivo X500 Pro Max (2026-09)",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DVivo%2520X500%2520Pro%2520Max&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_vivox500prom",
+      "subId": "webapp_jagatreview_smartphone_vivox500prom",
+      "tldr": "Vivo X500 Pro Max menawarkan performa kamera mobile kelas atas dan baterai jumbo, cocok bagi content creator walau posisinya agak membingungkan.",
+      "highlights": [
+        "Ditenagai SoC kelas atas dengan efisiensi daya yang diklaim meningkat signifikan dibanding generasi sebelumnya.",
+        "Menggunakan sensor kamera utama LOFIC LYT-910 dengan kemampuan freeze objek bergerak yang sangat baik.",
+        "Dilengkapi beragam fitur video baru seperti color style terinspirasi musik, auto framing, dan vortex shot.",
+        "Mendukung perekaman video slow motion 4K 240 FPS pada kamera utamanya untuk hasil sinematik.",
+        "Kapasitas baterai besar mencapai 7800 mAh untuk menunjang aktivitas seharian."
+      ],
+      "pros": [
+        "Kualitas stabilisasi dan konsistensi warna antar kamera sangat baik di kelas flagship.",
+        "Kemampuan menangkap foto bergerak tanpa blur di mode auto sangat bisa diandalkan.",
+        "Fitur video kreatif dan opsi color grading bawaan sangat melimpah untuk kebutuhan kreator."
+      ],
+      "cons": [
+        "Perubahan positioning produk dan kenaikan harga dibanding seri sebelumnya terasa agak janggal.",
+        "Opsi color style yang terlalu banyak bisa membuat pengguna pemula merasa kewalahan.",
+        "Transisi antar kamera atau fitur tertentu seperti switch ke kamera selfie belum mendukung 4K 60 FPS secara penuh."
+      ],
+      "buyIf": "Anda adalah content creator atau mobile videographer yang mengutamakan kualitas kamera dan fitur video tingkat lanjut.",
+      "skipIf": "Anda mencari smartphone dengan harga yang lebih rasional dan tidak ingin dipusingkan dengan penyesuaian fitur software yang kompleks.",
+      "specs": {
+        "SoC": "MediaTek Dimensity 9600 Pro",
+        "Main Camera": "LOFIC LYT-910",
+        "Battery": "7800 mAh",
+        "OS": "OriginOS",
+        "Display": "AMOLED Flagship"
       },
       "featured": false,
       "status": "publish"
