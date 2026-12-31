@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2026-12-31T22:24:47.675Z",
-  "lastResult": "published:axioo-hype-5-amd-x6-11",
+  "lastRunAt": "2026-12-31T23:23:56.926Z",
+  "lastResult": "published:acer-aspire-go-15-snapdragon",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -64,7 +64,8 @@
     "3aatgs18Gqs",
     "OEQIEEi1pUQ",
     "WFJ_Ao2yxFU",
-    "SPLeGdqh0nA"
+    "SPLeGdqh0nA",
+    "muqn2ePB6Jg"
   ],
   "skipped": [
     {
@@ -141,6 +142,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-31T23:23:56.926Z",
+      "trigger": "cron",
+      "runId": "53054959688",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "acer-aspire-go-15-snapdragon",
+          "productName": "Acer Aspire Go 15 Snapdragon",
+          "videoId": "muqn2ePB6Jg",
+          "videoDate": "2026-09-24",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T22:24:47.675Z",
       "trigger": "cron",
@@ -1864,11 +1887,11 @@
     {
       "videoId": "muqn2ePB6Jg",
       "title": "Laptop Snapdragon Masih Bikin Bingung? Cek Jawabannya Disini!",
-      "publishedAt": "2026-10-02",
-      "publishedText": "3 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-24",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 668,
-      "description": ""
+      "description": "In this video, we'll answer dozens of questions about Snapdragon laptops submitted in a Community Post on the JagatReview YouTube channel. There are certainly many new questions here that haven't been answered before. What are they? Watch the video until the end.\n\n#Qualcomm #SnapdragonXSeries #SnapdragonX2Series\n\nHost: Dedy Irvan\nScript & Testing: Gatot Tri YUWONO\nEditor: Restu\n\nTimestamps\n00:00 Opening\n00:33 Question #1 (Entry-Level Snapdragon Laptops)\n01:16 Question #2 (Are x86 Apps More Power-Hungry on Snapdragon Laptops?)\n01:56 Question #3 (NPU on Snapdragon Laptops)\n03:05 Question #4 (Gaming on Snapdragon Laptops)\n03:41 Question #5 (Snapdragon Laptop Variants)\n04:03 Question #6 (Can Snapdragon Laptops Be OC'd?)\n04:36 Question #7 (Reinstall Snapdragon Laptops)\n05:55 Question #8 (Snapdragon Laptops Support x86 Drivers?)\n06:19 Question #9 (Do Snapdragon Laptops Support (dot)EXE Applications?)\n06:50 Question #10 (Local AI Performance on Snapdragon Laptops)\n07:19 Question #11 (Android Emulator on Snapdragon Laptops)\n07:46 Question #12 (Non-ARM Printer on Snapdragon Laptops)\n08:29 Question #13 (External Webcam on Snapdragon Laptops)\n08:47 Question #14 (Android OS on Snapdragon Laptops)\n09:17 Question #15 (Linux on Snapdragon Laptops)\n09:52 Question #16 (Snapdragon VS non-Snapdragon Laptops)\n10:36 Closing"
     },
     {
       "videoId": "KMT23QQhr5Q",
