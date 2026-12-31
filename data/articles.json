@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T04:27:05.707Z",
+  "lastSyncedAt": "2026-12-31T05:24:07.039Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 41,
+  "totalArticles": 42,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -2055,6 +2055,57 @@
         "Konektivitas": "2x HDMI 2.1, 1x DisplayPort 2.1, 1x USB-C (98W PD), USB Hub",
         "HDR": "VESA DisplayHDR True Black 500",
         "Fitur Gaming": "AMD FreeSync Premium Pro, G-Sync Compatible, 4K AI Upscaling"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "axioo-hype-ai-5-g3",
+      "title": "Review Axioo Hype AI 5 G3: Laptop Intel Core Series 3 Terjangkau",
+      "productName": "Axioo Hype AI 5 G3",
+      "brand": "Axioo",
+      "category": "laptop",
+      "priceIdr": 10499000,
+      "priceLabel": "~Rp 10,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-23",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Oexgqoxo3ZQ",
+      "youtubeTitle": "Review Axioo Hype Ai 5 (G3): Kencang & Irit dgn Intel Core Series 3 Wildcat Lake, Harga Terjangkau!",
+      "image": "axioo-hype-ai-5-g3.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Axioo Hype AI 5 G3",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DAxioo%2520Hype%2520AI%25205%2520G3&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_axioohypeai5",
+      "subId": "webapp_jagatreview_laptop_axioohypeai5",
+      "tldr": "Axioo Hype AI 5 G3 menawarkan prosesor Intel Core Series 3 yang kencang, baterai sangat awet belasan jam, dan garansi 3 tahun di harga Rp10 jutaan.",
+      "highlights": [
+        "Ditenagai prosesor Intel Core 5 320 (Wildcat Lake) dengan fabrikasi 18A dan NPU 16 TOPS.",
+        "Dibekali RAM 8 GB LPDDR5 6400 MHz yang kencang untuk penggunaan harian.",
+        "Daya tahan baterai sangat impresif mencapai belasan jam untuk pemutaran video lokal.",
+        "Dilengkapi garansi Axioo ADP Extra selama 3 tahun yang mencakup kelalaian pengguna hingga pencurian.",
+        "Bobot ringan sekitar 1,23 kg dengan desain clamshell minimalis yang nyaman untuk mobilitas."
+      ],
+      "pros": [
+        "Harga relatif sangat terjangkau dibanding laptop berprosesor Core Series 3 lainnya.",
+        "Suhu operasional tergolong adem dan stabil saat digunakan bekerja maupun gaming.",
+        "Port konektivitas sangat lengkap termasuk USB Type-C yang mendukung power delivery dan display output."
+      ],
+      "cons": [
+        "Kapasitas RAM 8 GB bersifat onboard dan tidak dapat di-upgrade.",
+        "Layar belum 100% sRGB sehingga kurang akurat untuk pekerja kreatif profesional.",
+        "Keyboard belum dilengkapi lampu latar (backlit)."
+      ],
+      "buyIf": "Anda adalah pekerja kantoran, pelajar, atau mahasiswa yang membutuhkan laptop ringan berkinerja modern dengan daya tahan baterai awet dan perlindungan garansi lengkap.",
+      "skipIf": "Anda membutuhkan laptop untuk color grading profesional, RAM yang bisa di-upgrade, atau aktivitas berat yang memerlukan RAM lebih dari 8 GB.",
+      "specs": {
+        "Processor": "Intel Core 5 320",
+        "Graphics": "Intel Graphics",
+        "RAM": "8 GB LPDDR5 6400 MHz Onboard",
+        "Storage": "256 GB SSD M.2 NVMe PCIe Gen 3",
+        "Display": "14 inci IPS WUXGA (1920 x 1200) 16:10",
+        "Battery": "50 Wh",
+        "OS": "Windows 11 Pro"
       },
       "featured": false,
       "status": "publish"
