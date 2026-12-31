@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T13:24:10.412Z",
+  "lastSyncedAt": "2026-12-31T14:24:52.376Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 50,
+  "totalArticles": 51,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2510,6 +2510,57 @@
         "Output Voltage": "230V",
         "Waveform": "Step sine wave",
         "Garansi": "2 Tahun Onsite Replacement"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "msi-titan-18-hx-dragon-edition-draco-epic",
+      "title": "Review MSI Titan 18 HX Dragon Edition Draco Epic: Monster 4K",
+      "productName": "MSI Titan 18 HX Dragon Edition Draco Epic",
+      "brand": "MSI",
+      "category": "laptop",
+      "priceIdr": 118999000,
+      "priceLabel": "~Rp 119 jt",
+      "score": 9.2,
+      "verdictBadge": "Desktop Killer",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-06",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tHOx5v8y6xA",
+      "youtubeTitle": "Review MSI Titan 18 HX Dragon Edition Draco Epic: Laptop Super Kencang Pengganti PC Desktop",
+      "image": "msi-titan-18-hx-dragon-edition-draco-epic.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: MSI Titan 18 HX Dragon Edition Draco Epic",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMSI%2520Titan%252018%2520HX%2520Dragon%2520Edition%2520Draco%2520Epic&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_msititan18hx",
+      "subId": "webapp_jagatreview_laptop_msititan18hx",
+      "tldr": "MSI Titan 18 HX Dragon Edition Draco Epic menawarkan performa setara PC desktop dengan harga Rp118.999.000, cocok untuk content creator dan gamer hardcore.",
+      "highlights": [
+        "Ditenagai prosesor Intel Core Ultra dengan 24 core dan GPU NVIDIA RTX 5090 Laptop VRAM 24 GB.",
+        "Dibekali RAM super besar 96 GB DDR5 dan storage 4 TB SSD NVMe dalam konfigurasi RAID 0.",
+        "Layar seluas 18 inci beresolusi 4K dengan panel Mini LED dan refresh rate 240 Hz.",
+        "Desain bodi spesial edisi ulang tahun ke-40 MSI dengan tema rasi bintang Draco.",
+        "Dilengkapi konektivitas modern termasuk dua port Thunderbolt 5 dan Wi-Fi 7."
+      ],
+      "pros": [
+        "Performa CPU dan GPU setara PC desktop kelas atas.",
+        "Kualitas layar Mini LED 4K yang sangat cerah dan akurat.",
+        "Kapasitas memori dan penyimpanan sangat lega serta bisa ditambah."
+      ],
+      "cons": [
+        "Ukuran bodi yang besar dan bobot yang sangat berat.",
+        "Daya tahan baterai tergolong boros saat dipakai mobile.",
+        "Harga jual yang sangat tinggi dan eksklusif."
+      ],
+      "buyIf": "Anda membutuhkan performa laptop kelas berat setara PC desktop untuk rendering, AI lokal, atau gaming 4K tanpa kompromi.",
+      "skipIf": "Anda mencari laptop yang tipis, ringan, mudah dibawa bepergian dengan baterai tahan lama, atau memiliki anggaran terbatas.",
+      "specs": {
+        "Processor": "Intel Core Ultra 9 290HX",
+        "GPU": "NVIDIA GeForce RTX 5090 Laptop GPU 24 GB GDDR7",
+        "RAM": "96 GB DDR5 6400 MHz",
+        "Storage": "4 TB M.2 NVMe PCIe SSD RAID 0",
+        "Display": "18 inci 4K (3840 x 2400) Mini LED 240 Hz",
+        "Battery": "99.9 WHr",
+        "OS": "Windows 11"
       },
       "featured": false,
       "status": "publish"
