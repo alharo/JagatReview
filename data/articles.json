@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T03:24:04.940Z",
+  "lastSyncedAt": "2026-12-31T04:27:05.707Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 40,
+  "totalArticles": 41,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -2003,6 +2003,58 @@
         "Graphics": "Intel UHD Graphics",
         "Battery": "55 Wh",
         "Operating System": "Windows 11"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "samsung-odyssey-oled-g8-g80sh",
+      "title": "Review Samsung Odyssey OLED G8: Monitor 4K 240Hz Mewah",
+      "productName": "Samsung Odyssey OLED G8 G80SH",
+      "brand": "Samsung",
+      "category": "pc-layar",
+      "priceIdr": 17199000,
+      "priceLabel": "~Rp 17,2 jt",
+      "score": 9,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-25",
+      "youtubeUrl": "https://www.youtube.com/watch?v=cpZLdYq4gRU",
+      "youtubeTitle": "Spek Premium, Tahan Burn-In, Fitur Lengkap dan Mewah - Samsung Odyssey OLED G8 (G80SH)",
+      "image": "samsung-odyssey-oled-g8-g80sh.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Samsung Odyssey OLED G8 G80SH",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsamsungmonitorofficial&affiliate_id=11366240034&sub_id=webapp_jagatreview_pclayar_samsungodyss",
+      "subId": "webapp_jagatreview_pclayar_samsungodyss",
+      "tldr": "Samsung Odyssey OLED G8 G80SH adalah monitor gaming 32 inci 4K 240Hz dengan panel Penta Tandem QD-OLED yang terang dan tahan burn-in. Dibanderol Rp17 jutaan, sangat worth it untuk gamer dan profesional.",
+      "highlights": [
+        "Menggunakan panel Penta Tandem QD-OLED 32 inci beresolusi 4K dengan refresh rate 240Hz dan response time 0,03 ms.",
+        "Dilengkapi teknologi pelindung OLED dan dynamic cooling untuk mencegah risiko burn-in.",
+        "Mendukung konektivitas lengkap termasuk HDMI 2.1, DisplayPort 2.1, dan USB-C dengan Power Delivery hingga 98 watt.",
+        "Permukaan layar anti-pantul (glare-free) dengan cakupan warna luas dan sertifikasi VESA DisplayHDR True Black 500.",
+        "Stand ergonomis yang fleksibel dengan pengaturan ketinggian, tilt, swivel, dan pivot."
+      ],
+      "pros": [
+        "Kualitas gambar sangat tajam, warna hitam pekat sempurna, dan sudut pandang luas khas OLED.",
+        "Performa gaming sangat mulus di resolusi 4K 240Hz dengan dukungan FreeSync Premium Pro dan G-Sync Compatible.",
+        "Fitur hub USB dan kemampuan pasokan daya lewat USB-C membuat meja kerja lebih rapi."
+      ],
+      "cons": [
+        "Tidak dilengkapi built-in speaker pada bodinya.",
+        "Pengaturan color space dan picture mode terasa agak rumit untuk mendapatkan akurasi warna sRGB standar.",
+        "Saturasi warna bawaan terasa terlalu tinggi pada beberapa preset gaming."
+      ],
+      "buyIf": "Anda mencari monitor kelas atas berukuran 32 inci dengan teknologi OLED terbaru, visual 4K 240Hz super mulus, dan fitur lengkap untuk gaming maupun produktivitas.",
+      "skipIf": "Anda memiliki anggaran terbatas atau membutuhkan monitor yang sudah dilengkapi speaker internal bawaan.",
+      "specs": {
+        "Ukuran Layar": "32 inci",
+        "Panel": "Penta Tandem QD-OLED",
+        "Resolusi": "4K UHD (3840 x 2160 piksel)",
+        "Refresh Rate": "240 Hz",
+        "Response Time": "0,03 ms (GtG)",
+        "Konektivitas": "2x HDMI 2.1, 1x DisplayPort 2.1, 1x USB-C (98W PD), USB Hub",
+        "HDR": "VESA DisplayHDR True Black 500",
+        "Fitur Gaming": "AMD FreeSync Premium Pro, G-Sync Compatible, 4K AI Upscaling"
       },
       "featured": false,
       "status": "publish"

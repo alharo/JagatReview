@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-30T09:49:27.116Z",
-  "lastRunAt": "2026-12-31T03:24:01.687Z",
-  "lastResult": "published:infinix-xbook-14-neo",
+  "lastRunAt": "2026-12-31T04:27:02.421Z",
+  "lastResult": "published:samsung-odyssey-oled-g8-g80sh",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -45,7 +45,8 @@
     "qOGAyXCaSqw",
     "wrmDIMSqw-o",
     "0pOvcMHWqCs",
-    "oXNxiL4ERNU"
+    "oXNxiL4ERNU",
+    "cpZLdYq4gRU"
   ],
   "skipped": [
     {
@@ -110,6 +111,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-31T04:27:02.421Z",
+      "trigger": "cron",
+      "runId": "52900889255",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "samsung-odyssey-oled-g8-g80sh",
+          "productName": "Samsung Odyssey OLED G8 G80SH",
+          "videoId": "cpZLdYq4gRU",
+          "videoDate": "2026-10-25",
+          "category": "pc-layar",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T03:24:01.687Z",
       "trigger": "cron",
@@ -1214,11 +1237,11 @@
     {
       "videoId": "cpZLdYq4gRU",
       "title": "Spek Premium, Tahan Burn-In, Fitur Lengkap dan Mewah - Samsung Odyssey OLED G8 (G80SH)",
-      "publishedAt": "2026-10-31",
-      "publishedText": "2 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-10-25",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 970,
-      "description": ""
+      "description": "This gaming monitor features Penta Tandem QD-OLED, and is a product of the same company that makes the panels! This is the Samsung Odyssey OLED G8 G80SH! This monitor offers four input connectors, all of which support 4K 240Hz with HDR! It has modern features and specifications suitable for gaming and various other activities. But is the price too expensive?\n\nProduct purchase information: https://www.samsung.com/id/air-condit...\"-odyssey-oled-g8-g80sh-4k-240hz-gaming-monitor-_video_none_none\n\nShopee:\nhttps://id.shp.ee/qBsLBGcv\n\nTokopedia: https://tk.tokopedia.com/ZSqpQrwqK/\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nTesting: Dzaky Alwan\nEditing: Restu Ardiansyah\n\nTimestamp:\n00:00 Opening\n00:44 Samsung Odyssey OLED G8\n01:16 Sales Package\n01:30 Design\n04:09 Specifications\n05:41 Usage\n07:31 Testing\n10:49 Gaming\n12:49 Power Consumption\n13:22 Price\n13:52 Things to Note\n14:24 Interesting Points\n15:14 Conclusion"
     },
     {
       "videoId": "Oexgqoxo3ZQ",
