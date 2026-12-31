@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2026-12-31T16:24:01.255Z",
-  "lastResult": "published:redmi-note-17-pro-max-5g",
+  "lastRunAt": "2026-12-31T17:24:32.183Z",
+  "lastResult": "published:canon-eos-r6v",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -58,7 +58,8 @@
     "l6DtXK4OSBQ",
     "tHOx5v8y6xA",
     "-eN_6i6XHnY",
-    "WAGVf5X6JgU"
+    "WAGVf5X6JgU",
+    "F2K5Skxvd5c"
   ],
   "skipped": [
     {
@@ -135,6 +136,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-31T17:24:32.183Z",
+      "trigger": "cron",
+      "runId": "53007778385",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "canon-eos-r6v",
+          "productName": "Canon EOS R6V",
+          "videoId": "F2K5Skxvd5c",
+          "videoDate": "2026-10-02",
+          "category": "aksesoris-wearable",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T16:24:01.255Z",
       "trigger": "cron",

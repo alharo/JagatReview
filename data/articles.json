@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T16:24:03.461Z",
+  "lastSyncedAt": "2026-12-31T17:24:35.520Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 53,
+  "totalArticles": 54,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2615,6 +2615,57 @@
         "charging": "67W HyperCharge",
         "os": "HyperOS based on Android 16",
         "ip_rating": "IP66, IP68, IP69, IP69K"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "canon-eos-r6v",
+      "title": "Review Canon EOS R6V: Kamera Video Full Frame 7K",
+      "productName": "Canon EOS R6V",
+      "brand": "Canon",
+      "category": "aksesoris-wearable",
+      "priceIdr": 40000000,
+      "priceLabel": "~Rp 40 jt",
+      "score": 9,
+      "verdictBadge": "Kamera Video Profesional",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-02",
+      "youtubeUrl": "https://www.youtube.com/watch?v=F2K5Skxvd5c",
+      "youtubeTitle": "Kamera Termurah utk Kelas Kemampuannya! Review Canon EOS R6 V",
+      "image": "canon-eos-r6v.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Canon EOS R6V",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DCanon%2520EOS%2520R6V&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_canoneos",
+      "subId": "webapp_jagatreview_aksesoriswearable_canoneosr6v",
+      "tldr": "Canon EOS R6V adalah kamera video full frame bersensor kelas cinema yang dibanderol sekitar 40 jutaan rupiah, ideal untuk videografer profesional dan content creator serius.",
+      "highlights": [
+        "Mengusung sensor full frame yang sama dengan kamera cinema Canon untuk kualitas video profesional.",
+        "Mendukung perekaman video hingga resolusi 7K open gate raw 3:2 dan 4K 120 fps tanpa crop.",
+        "Dilengkapi sistem pendingin kipas internal untuk mencegah overheat saat perekaman durasi panjang.",
+        "Fitur inbody image stabilizer (IBIS) yang sangat stabil serta tripod mount vertikal terintegrasi.",
+        "Dual slot memori yang mendukung CF Express Type B dan SD card untuk keamanan data."
+      ],
+      "pros": [
+        "Kualitas gambar setara kamera cinema dengan harga yang lebih terjangkau.",
+        "Sistem pendingin aktif efektif menjaga suhu tubuh kamera saat merekam di resolusi tinggi.",
+        "Dual native ISO (800 dan 6400) menghasilkan performa minim noise di kondisi minim cahaya."
+      ],
+      "cons": [
+        "Bodi terasa cukup besar dan berat untuk penggunaan harian tanpa rig.",
+        "Tidak memiliki electronic viewfinder (EVF) karena dirancang murni untuk videografi berbasis layar.",
+        "Tidak lagi menyediakan mechanical shutter untuk kebutuhan fotografi."
+      ],
+      "buyIf": "Anda adalah videografer profesional, solo filmmaker, atau content creator serius yang membutuhkan kualitas perekaman video cinema full frame dengan fitur stabilizer kelas atas.",
+      "skipIf": "Anda lebih mengutamakan fotografi harian, menginginkan kamera yang ringkas dan ringan, atau memiliki anggaran terbatas di bawah kelas profesional.",
+      "specs": {
+        "Sensor": "Full Frame CMOS 32.5 Megapixel",
+        "Video Resolution": "7K Open Gate RAW, 4K 120fps No Crop",
+        "Stabilization": "In-Body Image Stabilizer (IBIS) & Lens IS",
+        "Storage": "Dual Slot (1x CFexpress Type B, 1x SD Card)",
+        "Cooling System": "Internal Fan",
+        "Battery": "LP-E6P",
+        "Connectivity": "USB-C, HDMI, 3.5mm Mic & Headphone Jack"
       },
       "featured": false,
       "status": "publish"
