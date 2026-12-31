@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T09:23:58.924Z",
+  "lastSyncedAt": "2026-12-31T10:24:30.566Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 46,
+  "totalArticles": 47,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2309,6 +2309,54 @@
         "Battery": "6000 mAh, 25W charging",
         "OS": "One UI 9 berbasis Android 17",
         "IP Rating": "IP64"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "huawei-matebook-x-pro",
+      "title": "Jajal Inovasi Terbaru di Markas Huawei Shenzhen",
+      "productName": "Huawei MateBook X Pro",
+      "brand": "Huawei",
+      "category": "laptop",
+      "priceIdr": 20000000,
+      "priceLabel": "~Rp 20 jt",
+      "score": 8.8,
+      "verdictBadge": "Sangat Inovatif",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-14",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vD2dmR8QBX4",
+      "youtubeTitle": "JAJAL: Apa Saja yang Baru di Markas Huawei?",
+      "image": "huawei-matebook-x-pro.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Huawei MateBook X Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHuawei%2520MateBook%2520X%2520Pro&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_huaweimatebo",
+      "subId": "webapp_jagatreview_laptop_huaweimatebo",
+      "tldr": "Huawei MateBook X Pro menawarkan bobot sangat ringan berkat material magnesium lithium alloy, cocok untuk profesional yang mengutamakan mobilitas tinggi.",
+      "highlights": [
+        "Kunjungan eksklusif ke Huawei Audio Lab dan Health Lab di Dongguan",
+        "Pengembangan platform kesehatan TruSense dengan lebih dari 70 indikator tubuh",
+        "Laptop Huawei MateBook X Pro dengan bobot ringan hanya sekitar 798 gram",
+        "Tablet Huawei MatePad R dengan layar OLED PaperMate 12 inci dan M Pencil Pro",
+        "Ekosistem luas Huawei mencakup perangkat mobile, laptop, tablet, hingga otomotif"
+      ],
+      "pros": [
+        "Konstruksi bodi laptop sangat ringan dan mudah dibawa berpergian",
+        "Teknologi pemantauan kesehatan TruSense yang semakin komprehensif",
+        "Integrasi ekosistem perangkat Huawei yang sangat luas dan saling terhubung"
+      ],
+      "cons": [
+        "Beberapa produk dan layanan teknologi terbaru saat ini masih terbatas untuk pasar Tiongkok",
+        "Akses dokumentasi dan pengujian di fasilitas lab Huawei tertutup untuk umum"
+      ],
+      "buyIf": "Anda mencari perangkat laptop super ringan dengan mobilitas tinggi serta tertarik dengan ekosistem pintar Huawei.",
+      "skipIf": "Anda membutuhkan ketersediaan produk global yang luas dan layanan penuh di luar pasar Tiongkok.",
+      "specs": {
+        "material": "Magnesium lithium alloy",
+        "bobot_laptop": "798 gram",
+        "platform_kesehatan": "Huawei TruSense",
+        "layar_tablet": "12 inci OLED PaperMate",
+        "kategori_produk": "Laptop, Tablet, Wearable"
       },
       "featured": false,
       "status": "publish"
