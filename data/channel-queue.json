@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2026-12-31T20:23:58.717Z",
-  "lastResult": "published:vivo-x500-pro-max-2026-09",
+  "lastRunAt": "2026-12-31T21:23:58.679Z",
+  "lastResult": "published:lenovo-tab-plus-gen-2",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -62,7 +62,8 @@
     "F2K5Skxvd5c",
     "_Dy2z-BMqPM",
     "3aatgs18Gqs",
-    "OEQIEEi1pUQ"
+    "OEQIEEi1pUQ",
+    "WFJ_Ao2yxFU"
   ],
   "skipped": [
     {
@@ -139,6 +140,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-31T21:23:58.679Z",
+      "trigger": "cron",
+      "runId": "53040566743",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "lenovo-tab-plus-gen-2",
+          "productName": "Lenovo Tab Plus Gen 2",
+          "videoId": "WFJ_Ao2yxFU",
+          "videoDate": "2026-09-26",
+          "category": "tablet-handheld",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T20:23:58.717Z",
       "trigger": "cron",
@@ -1800,11 +1823,11 @@
     {
       "videoId": "WFJ_Ao2yxFU",
       "title": "Spesial Banget utk Nonton, dgn Speaker Spesial dan Lantang - Review Lenovo Tab Plus Gen 2",
-      "publishedAt": "2026-10-02",
-      "publishedText": "3 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-26",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1226,
-      "description": ""
+      "description": "A special tablet for watching movies! Yes, this is the Lenovo Tab Plus Gen 2, which comes with JBL speakers. No joke, this tablet is said to have nine speakers that can deliver loud, booming sound. The screen is also perfect for watching movies. There's even a special stand on the back that helps position the tablet while watching movies!\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nTesting: Dzaky Alwan\nEditing: Dian Syarifudin\n\nTimestamp:\n00:00 Opening\n00:46 Lenovo Tab Plus Gen 2\n01:08 Sales Package\n01:24 Design\n03:12 Audio System\n05:57 Power and Volume Buttons\n06:15 Camera\n06:37 Display\n08:17 Specifications\n09:53 AI Transcribe\n10:46 Supporting Accessories\n11:19 Benchmark Results\n12:00 Video Editing Test\n12:19 Gaming Test\n14:23 Camera Test\n16:31 Battery Life\n17:11 Miscellaneous Tests\n17:39 Price\n17:52 Things to Note\n18:38 Interesting Points\n19:22 Closing"
     },
     {
       "videoId": "SPLeGdqh0nA",
