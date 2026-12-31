@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2026-12-31T12:24:00.893Z",
-  "lastResult": "published:oppo-a7-pro-5g",
+  "lastRunAt": "2026-12-31T13:24:09.422Z",
+  "lastResult": "published:eaton-5a-ups",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -54,7 +54,8 @@
     "hXO29uCam1E",
     "vD2dmR8QBX4",
     "WAxKd45b8bU",
-    "OiNoL5baq90"
+    "OiNoL5baq90",
+    "l6DtXK4OSBQ"
   ],
   "skipped": [
     {
@@ -131,6 +132,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-31T13:24:09.422Z",
+      "trigger": "cron",
+      "runId": "52972448365",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "eaton-5a-ups",
+          "productName": "Eaton 5A UPS",
+          "videoId": "l6DtXK4OSBQ",
+          "videoDate": "2026-10-07",
+          "category": "pc-layar",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T12:24:00.893Z",
       "trigger": "cron",
@@ -1544,11 +1567,11 @@
     {
       "videoId": "l6DtXK4OSBQ",
       "title": "UPS Murah dari Merek Ternama Dunia! - Review Eaton 5A",
-      "publishedAt": "2026-11-01",
-      "publishedText": "2 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-10-07",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 560,
-      "description": ""
+      "description": "This Eaton 5A UPS is designed for a basic need: protecting our electronic devices during power outages. Yes, it's a simple UPS that comes at an affordable price. What's more, Eaton still offers a solid 2-year replacement warranty on this UPS!\n\nGet the Eaton UPS 5A through the following link:\nShopee: https://s.shopee.co.id/1BMkBA38gT\n\nTokopedia: https://tk.tokopedia.com/ZSbSKtLau/\n\nShopee – Eaton Official Store\nhttps://s.shopee.co.id/4VdC9Izo7b\n\n*Tokopedia – Eaton Official Store https://tk.tokopedia.com/ZSbSKw3AS/\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nTesting: Robinsyah AZ\nEditing: Deden AA\n\nTimestamp:\n00:00 Opening\n00:39 Eaton 5A\n01:28 Sales Package\n01:38 Design\n03:00 Specifications\n04:21 Testing\n07:43 Price\n08:10 Things to Note\n08:24 Interesting Points\n08:54 Closing"
     },
     {
       "videoId": "tHOx5v8y6xA",

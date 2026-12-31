@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T12:24:03.019Z",
+  "lastSyncedAt": "2026-12-31T13:24:10.412Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 49,
+  "totalArticles": 50,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2461,6 +2461,55 @@
         "Kamera Selfie": "50 MP Autofocus",
         "Sistem Operasi": "ColorOS berbasis Android",
         "Ketahanan": "Military Grade & IP66/IP68/IP69/IP69K"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "eaton-5a-ups",
+      "title": "Review Eaton 5A: UPS Murah Berkualitas Standar Global",
+      "productName": "Eaton 5A UPS",
+      "brand": "Eaton",
+      "category": "pc-layar",
+      "priceIdr": 615000,
+      "priceLabel": "~Rp 615 rb",
+      "score": 8.2,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-07",
+      "youtubeUrl": "https://www.youtube.com/watch?v=l6DtXK4OSBQ",
+      "youtubeTitle": "UPS Murah dari Merek Ternama Dunia! - Review Eaton 5A",
+      "image": "eaton-5a-ups.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Eaton 5A UPS",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DEaton%25205A%2520UPS&affiliate_id=11366240034&sub_id=webapp_jagatreview_pclayar_eaton5aups",
+      "subId": "webapp_jagatreview_pclayar_eaton5aups",
+      "tldr": "Eaton 5A adalah UPS terjangkau dari merek global dengan garansi 2 tahun onsite replacement, cocok untuk perangkat daya rendah dan router.",
+      "highlights": [
+        "Kapasitas daya tersedia dari 700 VA hingga 2200 VA",
+        "Dilengkapi fitur Automatic Voltage Regulator (AVR) dan surge protection",
+        "Garansi 2 tahun onsite replacement yang berlaku di seluruh Indonesia",
+        "Desain ringkas dengan opsi konektor shuko yang umum digunakan",
+        "Varian 700 VA mampu bertahan hingga lebih dari 1 jam untuk beban rendah"
+      ],
+      "pros": [
+        "Harga terjangkau untuk ukuran UPS dari merek ternama dunia",
+        "Garansi tukar baru onsite yang sangat mempermudah klaim di Indonesia",
+        "Dilengkapi tombol silent mode untuk mematikan suara alarm"
+      ],
+      "cons": [
+        "Varian 700 VA kurang stabil jika diberi beban mendekati 50 perseny dalam waktu agak lama",
+        "Varian berkapasitas besar memiliki batas beban minimum sehingga bisa mati otomatis jika daya terlalu kecil",
+        "Belum mendukung fitur shutdown otomatis untuk perangkat NAS"
+      ],
+      "buyIf": "Anda mencari UPS terjangkau dari merek tepercaya untuk melindungi laptop tipis, router internet, atau mesin kasir saat mati listrik.",
+      "skipIf": "Anda membutuhkan UPS untuk NAS, PC high-end dengan daya besar, atau perangkat yang memerlukan output pure sine wave secara terus-menerus.",
+      "specs": {
+        "Kapasitas": "700 VA - 2200 VA",
+        "Input Voltage": "140V - 300V",
+        "Output Voltage": "230V",
+        "Waveform": "Step sine wave",
+        "Garansi": "2 Tahun Onsite Replacement"
       },
       "featured": false,
       "status": "publish"
