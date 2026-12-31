@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T01:29:25.079Z",
+  "lastSyncedAt": "2026-12-31T02:24:13.051Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 38,
+  "totalArticles": 39,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -1902,6 +1902,57 @@
         "Battery": "80 Wh",
         "OS": "Windows 11 Home",
         "Connectivity": "Wi-Fi 7, Bluetooth 5.4"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "hp-omnibook-ultra-14",
+      "title": "Review HP OmniBook Ultra 14: Tipis, Mewah, Performa Tinggi",
+      "productName": "HP OmniBook Ultra 14",
+      "brand": "HP",
+      "category": "laptop",
+      "priceIdr": 37999000,
+      "priceLabel": "~Rp 38 jt",
+      "score": 9,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-28",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0pOvcMHWqCs",
+      "youtubeTitle": "Super Tipis, Desain Mewah, Performa Maksimal - Review HP Omnibook Ultra 14 (2026)",
+      "image": "hp-omnibook-ultra-14.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: HP OmniBook Ultra 14",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHP%2520OmniBook%2520Ultra%252014&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_hpomnibookul",
+      "subId": "webapp_jagatreview_laptop_hpomnibookul",
+      "tldr": "HP OmniBook Ultra 14 adalah laptop premium super tipis dengan prosesor Intel Core Ultra 7 356H, layar OLED 3K 120Hz, dan baterai sangat awet hingga 22 jam. Dibanderol sekitar Rp37,9 juta, cocok untuk profesional dan kreator konten.",
+      "highlights": [
+        "Ditenagai prosesor Intel Core Ultra 7 356H berstandar Copilot Plus PC dengan NPU 50 Tops.",
+        "Dilengkapi RAM 32 GB LPDDR5X dan SSD NVMe PCIe Gen 5 1 TB yang sangat kencang.",
+        "Layar 14 inci OLED 3K berkecepatan 120 Hz dengan dukungan touchscreen dan Corning Gorilla Glass 3.",
+        "Baterai sangat efisien, mampu bertahan hingga hampir 22 jam untuk video playback.",
+        "Sistem pendingin Vapor Chamber aktif pada bodi setebal 1,07 cm yang sangat kokoh dan mewah."
+      ],
+      "pros": [
+        "Desain bodi aluminium yang super tipis, ringan, namun sangat kokoh.",
+        "Performa konsisten dan stabil baik saat dicolok charger maupun menggunakan baterai.",
+        "Garansi resmi HP Indonesia 3 tahun lengkap dengan Accidental Damage Protection selama 2 tahun."
+      ],
+      "cons": [
+        "Pilihan port terbatas hanya menyediakan konektor USB Type-C saja.",
+        "Kecepatan pengisian daya baterai tergolong standar untuk kelas harganya."
+      ],
+      "buyIf": "Anda adalah eksekutif bisnis, programmer, atau konten kreator yang membutuhkan laptop mewah, super tipis, ringan, dan memiliki performa kencang untuk mobilitas tinggi.",
+      "skipIf": "Anda membutuhkan banyak port konektivitas fisik berukuran besar tanpa harus menggunakan dongle atau hub tambahan.",
+      "specs": {
+        "Prosesor": "Intel Core Ultra 7 356H",
+        "RAM": "32 GB LPDDR5X",
+        "Storage": "1 TB SSD NVMe PCIe Gen 5",
+        "Layar": "14 inci OLED 3K (2880 x 1800) 120 Hz Touchscreen",
+        "Grafis": "Intel Graphics",
+        "Konektivitas": "Intel Wi-Fi 7 BE211, Bluetooth",
+        "Sistem Operasi": "Windows 11 Home",
+        "Beterai": "70 Wh"
       },
       "featured": false,
       "status": "publish"
