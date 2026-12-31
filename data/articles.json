@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T02:24:13.051Z",
+  "lastSyncedAt": "2026-12-31T03:24:04.940Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 39,
+  "totalArticles": 40,
   "articles": [
     {
       "slug": "synology-activeprotect-dp340",
@@ -1953,6 +1953,56 @@
         "Konektivitas": "Intel Wi-Fi 7 BE211, Bluetooth",
         "Sistem Operasi": "Windows 11 Home",
         "Beterai": "70 Wh"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "infinix-xbook-14-neo",
+      "title": "Review Infinix XBOOK 14 Neo: Laptop Ringan dan Terjangkau",
+      "productName": "Infinix XBOOK 14 Neo",
+      "brand": "Infinix",
+      "category": "laptop",
+      "priceIdr": 10490000,
+      "priceLabel": "~Rp 10,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Layak Beli",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-26",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oXNxiL4ERNU",
+      "youtubeTitle": "Laptop 2026 yg Terjangkau, Ringan, dng Warna Bodi Ceria: Review Infinix XBOOK 14 Neo",
+      "image": "infinix-xbook-14-neo.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Infinix XBOOK 14 Neo",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DInfinix%2520XBOOK%252014%2520Neo&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_infinixxbook",
+      "subId": "webapp_jagatreview_laptop_infinixxbook",
+      "tldr": "Infinix XBOOK 14 Neo menawarkan bobot ringan, layar 100% sRGB, dan performa Intel Gen 13 yang handal. Worth it untuk pelajar, pekerja, dan kreator.",
+      "highlights": [
+        "Ditenagai prosesor Intel Core Gen 13 dengan konfigurasi hingga 10 core.",
+        "Bobot sangat ringan di angka 1,18 kg dengan sertifikasi ketahanan militer MIL-STD-810H.",
+        "Layar 14 inci IPS dengan akurasi warna mencapai 93,4% sRGB.",
+        "RAM 8 GB DDR4 yang masih bisa di-upgrade hingga 64 GB.",
+        "Daya tahan baterai awet hingga lebih dari 9 jam untuk produktivitas."
+      ],
+      "pros": [
+        "Desain tipis, ringan, dan memiliki pilihan warna bodi yang ceria.",
+        "Layar berkualitas tinggi yang nyaman untuk kebutuhan editing.",
+        "Konektivitas port yang lengkap tanpa memerlukan dongle tambahan."
+      ],
+      "cons": [
+        "Konfigurasi RAM bawaan masih single channel.",
+        "Kecepatan pengisian daya baterai tergolong agak lambat."
+      ],
+      "buyIf": "Anda mencari laptop kerja atau kuliah yang ringan, punya layar akurat untuk editing, dan harga bersaing.",
+      "skipIf": "Anda membutuhkan performa grafis maksimal untuk gaming berat tanpa melakukan upgrade RAM.",
+      "specs": {
+        "Processor": "Intel Core i5-1335U",
+        "RAM": "8 GB DDR4 (Upgradeable)",
+        "Storage": "512 GB SSD M.2 NVMe PCIe Gen3",
+        "Display": "14 inci IPS, 1920 x 1200 piksel, 100% sRGB",
+        "Graphics": "Intel UHD Graphics",
+        "Battery": "55 Wh",
+        "Operating System": "Windows 11"
       },
       "featured": false,
       "status": "publish"
