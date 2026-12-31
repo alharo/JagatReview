@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T11:24:10.460Z",
+  "lastSyncedAt": "2026-12-31T12:24:03.019Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 48,
+  "totalArticles": 49,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -2411,6 +2411,56 @@
         "Pengisian Daya": "18 Watt",
         "Sistem Operasi": "itel OS berbasis Android Go Edition",
         "Fitur Lain": "NFC, IP65, Infrared Blaster, Side-mounted Fingerprint"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "oppo-a7-pro-5g",
+      "title": "Review Oppo A7 Pro 5G: Baterai Jumbo 8000 mAh Tetap Ringan",
+      "productName": "Oppo A7 Pro 5G",
+      "brand": "Oppo",
+      "category": "smartphone",
+      "priceIdr": 4500000,
+      "priceLabel": "~Rp 4,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Tangguh",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-08",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OiNoL5baq90",
+      "youtubeTitle": "Review OPPO A7 Pro 5G - Makin Tangguh dan Badak, Tapi Tetap Ringan!",
+      "image": "oppo-a7-pro-5g.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Oppo A7 Pro 5G",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DOppo%2520A7%2520Pro%25205G&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_oppoa7pro5g",
+      "subId": "webapp_jagatreview_smartphone_oppoa7pro5g",
+      "tldr": "Oppo A7 Pro 5G menawarkan baterai raksasa 8000 mAh dengan bobot ringan dan durabilitas ekstrem, cocok untuk pengguna yang mengutamakan daya tahan.",
+      "highlights": [
+        "Kapasitas baterai besar 8000 mAh dengan bodi relatif ringan sekitar 205 gram",
+        "Ketahanan fisik tangguh dengan Military Grade Shock Resistance dan IP66, IP68, IP69, IP69K",
+        "Kamera selfie 50 MP beresolusi tinggi dengan sudut pandang lebar 100 derajat dan autofocus",
+        "Layar AMOLED 120Hz yang mulus dan nyaman untuk konsumsi multimedia",
+        "Jaminan performa tetap lancar hingga 5 tahun serta garansi kesehatan baterai"
+      ],
+      "pros": [
+        "Baterai sangat awet untuk penggunaan seharian penuh bahkan lebih",
+        "Durabilitas bodi sangat lengkap terhadap air, debu, dan benturan",
+        "Kamera selfie lebar dengan fitur autofocus yang jarang ada di kelasnya"
+      ],
+      "cons": [
+        "Pengisian daya 45 watt terasa agak lama untuk baterai sebesar 8000 mAh",
+        "Performa gaming kelas berat seperti Genshin Impact masih fluktuatif"
+      ],
+      "buyIf": "Anda mencari smartphone dengan baterai tahan lama, durabilitas fisik luar biasa, dan bobot yang tidak terlalu berat.",
+      "skipIf": "Anda membutuhkan performa gaming maksimal untuk game berat atau pengisian daya super cepat.",
+      "specs": {
+        "Layar": "AMOLED 120Hz",
+        "Baterai": "8000 mAh",
+        "Charging": "45 Watt Supervooc",
+        "Kamera Utama": "50 MP",
+        "Kamera Selfie": "50 MP Autofocus",
+        "Sistem Operasi": "ColorOS berbasis Android",
+        "Ketahanan": "Military Grade & IP66/IP68/IP69/IP69K"
       },
       "featured": false,
       "status": "publish"

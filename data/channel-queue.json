@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2026-12-31T11:24:07.693Z",
-  "lastResult": "published:itel-a300-plus",
+  "lastRunAt": "2026-12-31T12:24:00.893Z",
+  "lastResult": "published:oppo-a7-pro-5g",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -53,7 +53,8 @@
     "Gwiw_ATwU9Q",
     "hXO29uCam1E",
     "vD2dmR8QBX4",
-    "WAxKd45b8bU"
+    "WAxKd45b8bU",
+    "OiNoL5baq90"
   ],
   "skipped": [
     {
@@ -130,6 +131,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2026-12-31T12:24:00.893Z",
+      "trigger": "cron",
+      "runId": "52963978257",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "oppo-a7-pro-5g",
+          "productName": "Oppo A7 Pro 5G",
+          "videoId": "OiNoL5baq90",
+          "videoDate": "2026-10-08",
+          "category": "smartphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T11:24:07.693Z",
       "trigger": "cron",
@@ -1512,11 +1535,11 @@
     {
       "videoId": "OiNoL5baq90",
       "title": "Review OPPO A7 Pro 5G - Makin Tangguh dan Badak, Tapi Tetap Ringan!",
-      "publishedAt": "2026-11-01",
-      "publishedText": "2 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-10-08",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1027,
-      "description": ""
+      "description": "The OPPO A7 Pro 5G boasts a massive 8000 mAh battery, yet weighs only about 205 grams.\n\nIt's extra durable with Military-Grade Shock Resistance and a full IP rating: IP66, IP68, IP69, and IP69K. The selfie camera is 50 MP, has a 100° wide field of view, and supports autofocus. The 120 Hz AMOLED display is quite modern. It also promises smooth operation for up to 5 years. What are its full capabilities? Check out the video below!\n\nHost: Dedy Irvan\nScript: Naufal Ramadhan\nTesting: Robinsyah\nEditing: Restu\n\nTimestamp:\n00:00 Opening\n00:35 OPPO A7 Pro 5G\n01:07 Sales Package\n01:24 Design\n03:07 Audio\n03:13 Display\n04:18 Camera\n04:59 Specifications\n07:06 Benchmark\n07:31 Gaming\n09:05 Camera Test\n13:06 Battery Test\n13:54 Miscellaneous Tests\n14:08 Price\n14:20 OPPO A7 Pro Max 5G\n15:01 Things to Note\n15:20 Interesting Points\n16:08 Conclusion"
     },
     {
       "videoId": "l6DtXK4OSBQ",
