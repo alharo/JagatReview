@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T13:24:28.717Z",
+  "lastSyncedAt": "2027-01-01T14:23:59.615Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 74,
+  "totalArticles": 75,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -3724,6 +3724,53 @@
         "Konektivitas": "Wi-Fi 6, Bluetooth 5.4, Thunderbolt 4",
         "Baterai": "70 Wh (tahan hingga 19 jam)",
         "Sistem Operasi": "Windows 11 Home"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "gojodok-gfs009",
+      "title": "Tes 10 Kipas Portable Murah: Mana Paling Bagus?",
+      "productName": "Gojodok GFS009",
+      "brand": "Gojodok",
+      "category": "aksesoris-wearable",
+      "priceIdr": 129000,
+      "priceLabel": "~Rp 129 rb",
+      "score": 8.7,
+      "verdictBadge": "Value Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-08-30",
+      "youtubeUrl": "https://www.youtube.com/watch?v=eR2WCJ2tmT4",
+      "youtubeTitle": "Tes 10 Kipas Pendingin Portable MURAH, Mana Yang Terbaik?",
+      "image": "gojodok-gfs009.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Gojodok GFS009",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DGojodok%2520GFS009&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_gojodokg",
+      "subId": "webapp_jagatreview_aksesoriswearable_gojodokgfs00",
+      "tldr": "Pengujian mendalam 10 kipas portable di bawah 300 ribu rupiah menunjukkan Gojodok GFS009 juara value dengan bodi metal kokoh dan angin kencang.",
+      "highlights": [
+        "Menguji 10 kipas angin portable murah di bawah Rp300.000 dari berbagai merek.",
+        "Melakukan pengujian kecepatan angin, tingkat kebisingan, daya tahan baterai, dan suhu.",
+        "Gojodok GFS009 dinobatkan sebagai pemenang kategori value for money terbaik.",
+        "King Lucky Portable Mini mencetak rekor baterai paling awet hingga puluhan jam.",
+        "Zivoca ZFS36 menjadi favorit tim berkat desain mungil dan keseimbangan performa."
+      ],
+      "pros": [
+        "Bodi metal Gojodok GFS009 kokoh dengan penyebaran panas yang sangat baik.",
+        "Dilengkapi nozel multifungsi untuk membersihkan debu dan berbagai kebutuhan.",
+        "Harga seluruh unit pengujian sangat terjangkau di bawah Rp300.000."
+      ],
+      "cons": [
+        "Dimensi Gojodok GFS009 agak besar sehingga kurang pas di tas kecil.",
+        "Beberapa klaim kapasitas baterai di marketplace tidak konsisten."
+      ],
+      "buyIf": "Anda mencari kipas angin portable murah dengan bodi kokoh, angin kencang di level awal, serta fitur nozel multifungsi.",
+      "skipIf": "Anda membutuhkan kipas angin ultra-ringkas yang mudah dimasukkan ke dalam tas kecil atau clutch.",
+      "specs": {
+        "baterai": "6000 mAh",
+        "material": "Metal solid",
+        "fitur_tambahan": "Nozel pembersih debu dan pelampung",
+        "rentang_harga": "Di bawah Rp300.000"
       },
       "featured": false,
       "status": "publish"

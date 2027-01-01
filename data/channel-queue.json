@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-01T13:24:25.443Z",
-  "lastResult": "published:lenovo-ideapad-slim-3i",
+  "lastRunAt": "2027-01-01T14:23:56.371Z",
+  "lastResult": "published:gojodok-gfs009",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -79,7 +79,8 @@
     "C_1VixuyS-4",
     "jsjyRMNYR1E",
     "NfKc0jm3-jg",
-    "mgkf03jZQDo"
+    "mgkf03jZQDo",
+    "eR2WCJ2tmT4"
   ],
   "skipped": [
     {
@@ -174,6 +175,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T14:23:56.371Z",
+      "trigger": "cron",
+      "runId": "53151310670",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "gojodok-gfs009",
+          "productName": "Gojodok GFS009",
+          "videoId": "eR2WCJ2tmT4",
+          "videoDate": "2026-08-30",
+          "category": "aksesoris-wearable",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T13:24:25.443Z",
       "trigger": "cron",
@@ -1329,115 +1352,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T13:50:12.310Z",
-      "trigger": "workflow_dispatch",
-      "runId": "52760554668",
-      "batchTarget": 10,
-      "status": "published",
-      "publishedCount": 10,
-      "skippedCount": 1,
-      "articles": [
-        {
-          "slug": "samsung-m70h",
-          "productName": "Samsung M70H",
-          "videoId": "xVaj-LmB9Sc",
-          "videoDate": "2026-12-15",
-          "category": "midrange",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "asus-expert-series-2026-12",
-          "productName": "ASUS Expert Series (2026-12)",
-          "videoId": "3fkHVAOOHZ8",
-          "videoDate": "2026-12-14",
-          "category": "midrange",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "infinix-xpad-30",
-          "productName": "Infinix XPad 30",
-          "videoId": "tbO3_9xmQ7A",
-          "videoDate": "2026-12-13",
-          "category": "budget",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        },
-        {
-          "slug": "advan-mini-pc-ryzen-5",
-          "productName": "Advan Mini PC Ryzen 5",
-          "videoId": "UqtKuoFvZX8",
-          "videoDate": "2026-12-12",
-          "category": "budget",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "iqoo-16",
-          "productName": "iQOO 16",
-          "videoId": "WHzgebA-R14",
-          "videoDate": "2026-12-11",
-          "category": "flagship",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        },
-        {
-          "slug": "huawei-watch-6",
-          "productName": "Huawei Watch 6",
-          "videoId": "OpQl_gLSxAY",
-          "videoDate": "2026-12-11",
-          "category": "flagship",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "acer-nitro-v-15",
-          "productName": "Acer Nitro V 15",
-          "videoId": "GZDogj70IDg",
-          "videoDate": "2026-12-07",
-          "category": "midrange",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "asus-rog-xbox-ally-x20-bundle",
-          "productName": "ASUS ROG XBOX Ally X20 Bundle",
-          "videoId": "JOdVSdZ-3Fo",
-          "videoDate": "2026-12-05",
-          "category": "flagship",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "vivo-x500-pro-max",
-          "productName": "Vivo X500 Pro Max",
-          "videoId": "rFPdG-F7bsA",
-          "videoDate": "2026-12-03",
-          "category": "flagship",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "hp-omnibook-3-16",
-          "productName": "HP OmniBook 3 16",
-          "videoId": "qNqVECxLZEs",
-          "videoDate": "2026-12-01",
-          "category": "budget",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "T1TXAepcTVA",
-          "title": "Performa MediaTek 9600 Pro! Sekencang Apa? Beneran Monster Flagship 2027?",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "10 artikel diposting, 1 dilewati"
     }
   ],
   "videos": [
@@ -2245,11 +2159,11 @@
     {
       "videoId": "eR2WCJ2tmT4",
       "title": "Tes 10 Kipas Pendingin Portable MURAH, Mana Yang Terbaik?",
-      "publishedAt": "2026-09-03",
-      "publishedText": "4 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-30",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1285,
-      "description": ""
+      "description": "Facial cooling fans, body cooling fans, portable fans, or portable fans—whatever you call them—are very popular for cooling your face or body.\nThese fans are especially helpful when you're doing outdoor activities, waiting for a concert, cooling down after a workout, or in a room without air conditioning.\n\nThere are many different types of fans on the market. We've tested 10 of them in detail to find the right one for you.\n\nHost: Dedy Irvan\nTester: Ihsan, Dzaky, Hashfi\nScript: Chrissanto Ukardi\nEditor: Deden\n\nTimestamp\n00:00 10 Portable Fans Under 300,000 Rupiah\n01:12 Unboxing 10 Fans\n06:57 A bit random, huh?\n07:23 Wind Speed ​​Test\n07:53 Ideal Speed ​​Setting\n08:31 Wind Speed ​​Results - 10 cm\n09:41 Wind Speed ​​Results - 30 cm\n09:44 Noise Level Test\n11:04 Noise Level Test Results - Maximum Speed\n11:15 Noise Level Test Results - Ideal Speed\n12:04 Battery Test\n12:46 Battery Test Results - Lowest Speed\n13:03 Battery Test Results - Ideal Speed\n13:12 Battery Test Results - Maximum Speed\n14:17 Charging Test\n14:32 Test Results - Maximum Charging Power\n14:41 Test Results - Charging Duration\n15:17 Operating Temperature Test\n15:35 Operating Temperature Test Results\n17:02 Extra Features\n18:14 Conclusion"
     },
     {
       "videoId": "Xdui5GWUfzc",
