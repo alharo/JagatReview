@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T19:24:35.447Z",
+  "lastSyncedAt": "2027-01-01T20:24:00.193Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 80,
+  "totalArticles": 81,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -4020,6 +4020,58 @@
         "Varian": "Ace Nova Dark Brown & Ace Nexus XO",
         "Kategori": "Sneakers / Lifestyle",
         "Fitur Utama": "Zen Rolling Insole, Premium Suede, TPU Support"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "huawei-pura-90s-pro-max",
+      "title": "Review Huawei Pura 90s Pro Max: Raja Kamera Konser",
+      "productName": "Huawei Pura 90s Pro Max",
+      "brand": "Huawei",
+      "category": "smartphone",
+      "priceIdr": 18000000,
+      "priceLabel": "~Rp 18 jt",
+      "score": 9.1,
+      "verdictBadge": "Flagship Kamera Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-08-19",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yTxXmAxi6gA",
+      "youtubeTitle": "Review HUAWEI Pura 90s Pro Max | Smartphone Paling Mantap Buat Diajak Foto Konser?!",
+      "image": "huawei-pura-90s-pro-max.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Huawei Pura 90s Pro Max",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHuawei%2520Pura%252090s%2520Pro%2520Max&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_huaweipura90",
+      "subId": "webapp_jagatreview_smartphone_huaweipura90",
+      "tldr": "Huawei Pura 90s Pro Max menawarkan kemampuan kamera flagship luar biasa dengan telefoto 200MP, dukungan 5G pertama, dan baterai awet. Worth it bagi pencinta fotografi konser.",
+      "highlights": [
+        "Kamera telefoto 200 megapiksel dengan optical zoom 4x yang sangat andal untuk foto konser jarak jauh.",
+        "Kamera utama 50 megapiksel yang dilengkapi fitur variable aperture fisik.",
+        "Dukungan konektivitas 5G pertama untuk lini smartphone Huawei di Indonesia.",
+        "Baterai 6000 mAh yang sangat awet dipadu pengisian daya cepat 100 watt.",
+        "Sertifikasi ketahanan air dan debu IP68 serta IP69."
+      ],
+      "pros": [
+        "Kualitas foto dan video sangat superior di berbagai kondisi pencahayaan termasuk low light.",
+        "Desain bodi premium dan kokoh dengan pilihan warna unik khas seri Pura.",
+        "Performa stabil dan adem saat menjalankan game berat."
+      ],
+      "cons": [
+        "Layanan Google (GMS) belum tersedia secara natif.",
+        "Aplikasi kamera belum menyediakan opsi aspek rasio 16:9 secara instan.",
+        "Absennya dukungan perekaman video resolusi 8K."
+      ],
+      "buyIf": "Anda mencari smartphone dengan kualitas kamera kelas atas terbaik untuk mengabadikan momen konser atau fotografi harian.",
+      "skipIf": "Anda sangat bergantung pada layanan Google secara natif untuk produktivitas sehari-hari.",
+      "specs": {
+        "Layar": "LTPO OLED 6.9 inci, 2880 x 1308 piksel, 120Hz",
+        "Chipset": "Kirin 9030s",
+        "RAM": "12 GB",
+        "Storage": "256 GB / 512 GB",
+        "Kamera Belakang": "50 MP Utama (Variable Aperture) + 200 MP Telefoto + 40 MP Ultrawide",
+        "Kamera Depan": "13 MP",
+        "Baterai": "6000 mAh, 100W SuperCharge",
+        "Sistem Operasi": "EMUI 16"
       },
       "featured": false,
       "status": "publish"
