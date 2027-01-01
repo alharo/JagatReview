@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T22:23:57.782Z",
+  "lastSyncedAt": "2027-01-01T23:23:54.018Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 83,
+  "totalArticles": 84,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -4169,6 +4169,57 @@
         "Midsole": "Active Midsole Krakatau Tech",
         "Type": "Slip-on Hybrid Loafers",
         "Category": "Casual & Commuting Footwear"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "hp-omnibook-3-14-inci",
+      "title": "Review HP Omnibook 3 14 inci: Laptop Tipis untuk Pelajar",
+      "productName": "HP Omnibook 3 14 inci",
+      "brand": "HP",
+      "category": "laptop",
+      "priceIdr": 12499000,
+      "priceLabel": "~Rp 12,5 jt",
+      "score": 8.2,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-08-15",
+      "youtubeUrl": "https://www.youtube.com/watch?v=X4zJZXlBl-c",
+      "youtubeTitle": "Review HP Omnibook 3 14-hu0115TU - Laptop yang Cocok Buat Pelajar, Mahasiswa dan Pekerja Kantoran",
+      "image": "hp-omnibook-3-14-inci.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: HP Omnibook 3 14 inci",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHP%2520Omnibook%25203%252014%2520inci&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_hpomnibook31",
+      "subId": "webapp_jagatreview_laptop_hpomnibook31",
+      "tldr": "HP Omnibook 3 14 inci dibanderol sekitar Rp12,4 juta, sangat cocok untuk pelajar, mahasiswa, dan pekerja kantoran yang mencari laptop tipis dan ringan.",
+      "highlights": [
+        "Ditenagai prosesor Intel Core 3 100U dengan 6 core untuk multitasking ringan.",
+        "Dilengkapi RAM 8 GB DDR5 yang masih bisa di-upgrade ke dual channel.",
+        "Penyimpanan SSD NVMe PCIe Gen 4 berkapasitas 512 GB yang sangat kencang.",
+        "Konektivitas lengkap termasuk port USB-C dengan dukungan power delivery.",
+        "Bonus berlimpah termasuk Microsoft Office permanen dan langganan edukasi."
+      ],
+      "pros": [
+        "Desain bodi tipis, ringan, dan kokoh dengan gaya profesional.",
+        "Konektor sangat lengkap tanpa perlu tambahan USB hub.",
+        "Daya tahan baterai andal mencapai lebih dari 9 jam untuk pemutaran video lokal."
+      ],
+      "cons": [
+        "Konfigurasi RAM bawaan masih single channel 8 GB.",
+        "Gamut warna layar belum mencapai 100% sRGB.",
+        "Varian warna tertentu tidak dilengkapi lampu latar keyboard."
+      ],
+      "buyIf": "Anda membutuhkan laptop tipis dan ringan untuk sekolah, kuliah, atau kerja kantoran dengan multitasking ringan.",
+      "skipIf": "Anda membutuhkan akurasi warna layar tinggi untuk content creator profesional atau performa gaming kelas berat.",
+      "specs": {
+        "Processor": "Intel Core 3 100U",
+        "RAM": "8 GB DDR5 5200 (Upgradeable)",
+        "Storage": "512 GB SSD NVMe PCIe Gen 4",
+        "Display": "14 inci IPS 1920 x 1200 piksel",
+        "Graphics": "Intel Graphics",
+        "Battery": "41 Wh",
+        "Operating System": "Windows 11 Home"
       },
       "featured": false,
       "status": "publish"

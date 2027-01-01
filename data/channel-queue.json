@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-01T22:23:54.749Z",
-  "lastResult": "published:brodo-comforto-active",
+  "lastRunAt": "2027-01-01T23:23:50.715Z",
+  "lastResult": "published:hp-omnibook-3-14-inci",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -88,7 +88,8 @@
     "zP4If3pS0Zc",
     "yTxXmAxi6gA",
     "m3wASwjj8t8",
-    "ZQYX6WLWYjE"
+    "ZQYX6WLWYjE",
+    "X4zJZXlBl-c"
   ],
   "skipped": [
     {
@@ -189,6 +190,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T23:23:50.715Z",
+      "trigger": "cron",
+      "runId": "53215801495",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "hp-omnibook-3-14-inci",
+          "productName": "HP Omnibook 3 14 inci",
+          "videoId": "X4zJZXlBl-c",
+          "videoDate": "2026-08-15",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T22:23:54.749Z",
       "trigger": "cron",
@@ -1302,28 +1325,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T21:24:32.406Z",
-      "trigger": "cron",
-      "runId": "52842815322",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "anker-maggo-2-pro",
-          "productName": "Anker MagGo 2 Pro",
-          "videoId": "pQwztEN7kv0",
-          "videoDate": "2026-11-11",
-          "category": "aksesoris-wearable",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2221,11 +2222,11 @@
     {
       "videoId": "X4zJZXlBl-c",
       "title": "Review HP Omnibook 3 14-hu0115TU - Laptop yang Cocok Buat Pelajar, Mahasiswa dan Pekerja Kantoran",
-      "publishedAt": "2026-09-03",
-      "publishedText": "4 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-15",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1073,
-      "description": ""
+      "description": "Looking for a laptop for school? College? Or maybe just for light typing while attending online meetings? This laptop might be the one for you. It uses an Intel Core 3 100U processor with 6 cores, which is sufficient for light multitasking. It has 8GB of RAM, but is still upgradeable. 512GB of storage is perfect for storing school, college, or work data. It comes with a 2-year warranty, complete with an international warranty for the first year. During the promo period until October 31, 2026, there's also a bonus Accidental Damage Protection. And what's even more exciting is the laptop purchase bonuses, perfect for studying and improving your skills and abilities!\n\nHost: Dedy Irvan\nScript: Rifqi S\nTesting: Hasfi\nEditor: Dian Syarifudin\n\nTimestamp:\n00:00 - Opening\n00:50 - Main Specifications\n01:59 - Body, Color, Material, and Design\n02:31 - Dimensions and Weight\n02:54 - Display\n03:41 - Camera, Microphone, and Audio\n05:06 - Connectors\n05:27 - Keyboard and Touchpad\n06:21 - Cooling System\n06:30 - Performance Consistency - Cinebench R23 Stability Test\n07:07 - Content Creation Test\n08:46 - Gaming Test\n12:03 - Storage Test\n12:17 - Battery Test\n13:02 - Price, Sales Package, and Warranty\n15:17 - Things to Note\n15:51 - Interesting Points\n16:51 - Conclusion"
     },
     {
       "videoId": "8bqymUWpJIw",
