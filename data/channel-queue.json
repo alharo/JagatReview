@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2027-01-01T00:23:55.183Z",
-  "lastResult": "published:polytron-neuva-pro-with-voice-sense-vzai-series",
+  "lastRunAt": "2027-01-01T01:24:01.457Z",
+  "lastResult": "published:advan-air-neo",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -66,7 +66,8 @@
     "WFJ_Ao2yxFU",
     "SPLeGdqh0nA",
     "muqn2ePB6Jg",
-    "KMT23QQhr5Q"
+    "KMT23QQhr5Q",
+    "TY33B16CWbs"
   ],
   "skipped": [
     {
@@ -143,6 +144,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T01:24:01.457Z",
+      "trigger": "cron",
+      "runId": "53068717501",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "advan-air-neo",
+          "productName": "ADVAN Air Neo",
+          "videoId": "TY33B16CWbs",
+          "videoDate": "2026-09-22",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T00:23:55.183Z",
       "trigger": "cron",
@@ -1928,11 +1951,11 @@
     {
       "videoId": "TY33B16CWbs",
       "title": "ADVAN Punya Laptop Super Ringan? Review ADVAN Air Neo",
-      "publishedAt": "2026-10-02",
-      "publishedText": "3 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-22",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1005,
-      "description": ""
+      "description": "This is the latest laptop from ADVAN, and interestingly, it also uses the latest processor from Intel. It's an Intel Core 5 320 with 8GB of LPDDR5X RAM. It's super light, weighing in at 970 grams. The screen is luxurious, with 100% sRGB coverage. The price? Just 11 million rupiah!\n\nHost: Dedy Irvan\nEditor: Dian Syarifudin\nScript: Rifqi S\nTesting: Robin\n\n00:00 - Opening\n00:58 - Main Specifications\n02:38 - Body, Materials, and Design\n03:00 - Dimensions and Weight\n03:44 - Display\n04:39 - Camera and Microphone\n05:13 - Speakers\n05:34 - Connectors\n05:50 - Keyboard & Touchpad\n06:30 - Cooling System\n06:53 - Performance Consistency - Cinebench R23\n07:34 - Content Creation Testing\n09:06 - Gaming Testing\n11:51 - Storage Testing\n12:03 - Battery Testing\n12:55 - Sales Package Price & Warranty\n13:29 - Things to Note\n14:40 - Interesting Points\n15:51 - Conclusion"
     },
     {
       "videoId": "Xyz0tNvLTB0",

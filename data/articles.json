@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T00:23:58.351Z",
+  "lastSyncedAt": "2027-01-01T01:24:03.305Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 61,
+  "totalArticles": 62,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -3067,6 +3067,58 @@
         "Fitur Utama": "Voice Sense Bahasa Indonesia, Auto Cleaning, Low Voltage Start",
         "Refrigeran": "R32",
         "Garansi": "10 Tahun Kompresor, 3 Tahun Spare Part"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "advan-air-neo",
+      "title": "Review ADVAN Air Neo: Laptop Tipis Ringan Harga Sebelas Jutaan",
+      "productName": "ADVAN Air Neo",
+      "brand": "ADVAN",
+      "category": "laptop",
+      "priceIdr": 11249000,
+      "priceLabel": "~Rp 11,2 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Layak Beli",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-22",
+      "youtubeUrl": "https://www.youtube.com/watch?v=TY33B16CWbs",
+      "youtubeTitle": "ADVAN Punya Laptop Super Ringan? Review ADVAN Air Neo",
+      "image": "advan-air-neo.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: ADVAN Air Neo",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DADVAN%2520Air%2520Neo&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_advanairneo",
+      "subId": "webapp_jagatreview_laptop_advanairneo",
+      "tldr": "ADVAN Air Neo adalah laptop ultrathin seharga 11 jutaan yang sangat ringan dengan bobot di bawah 1 kg, cocok untuk pelajar dan pekerja mobile.",
+      "highlights": [
+        "Bobot sangat ringan di bawah 1 kg dengan bodi full aluminium yang premium.",
+        "Ditenagai prosesor Intel Core 5 320 dengan RAM 8 GB LPDDR5.",
+        "Layar 14 inci IPS beresolusi Full HD+ dengan 100% sRGB.",
+        "Daya tahan baterai handal yang mampu bertahan hingga sekitar 11 jam untuk pemutaran video lokal.",
+        "Dilengkapi garansi resmi 2 tahun plus Accidental Damage Protection (ADP) 1 tahun."
+      ],
+      "pros": [
+        "Desain tipis, ringan, dan kokoh dengan material aluminium.",
+        "Performa stabil untuk produktivitas harian dan content creation ringan.",
+        "Layar akurat warna dengan cakupan sRGB yang tinggi."
+      ],
+      "cons": [
+        "RAM 8 GB bersifat onboard dan tidak dapat diupgrade.",
+        "Hanya menyediakan port USB Type-C tanpa port USB Type-A.",
+        "Kapasitas SSD bawaan masih tergolong kecil yaitu 256 GB."
+      ],
+      "buyIf": "Anda mencari laptop ultrathin yang sangat ringan, mudah dibawa ke mana-mana, dan memadai untuk kebutuhan kerja harian maupun kuliah.",
+      "skipIf": "Anda membutuhkan laptop dengan kapasitas RAM dan SSD besar yang bisa diupgrade sendiri secara leluasa.",
+      "specs": {
+        "Processor": "Intel Core 5 320",
+        "RAM": "8 GB LPDDR5 5600 Onboard",
+        "Storage": "256 GB SSD M.2 NVMe PCIe Gen 4",
+        "Display": "14 inci IPS 1920 x 1200 piksel, 100% sRGB",
+        "Graphics": "Intel Graphics",
+        "Battery": "50 Wh",
+        "OS": "Windows 11 Home",
+        "Weight": "976 gram"
       },
       "featured": false,
       "status": "publish"
