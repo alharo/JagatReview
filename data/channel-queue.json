@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2026-12-31T23:23:56.926Z",
-  "lastResult": "published:acer-aspire-go-15-snapdragon",
+  "lastRunAt": "2027-01-01T00:23:55.183Z",
+  "lastResult": "published:polytron-neuva-pro-with-voice-sense-vzai-series",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -65,7 +65,8 @@
     "OEQIEEi1pUQ",
     "WFJ_Ao2yxFU",
     "SPLeGdqh0nA",
-    "muqn2ePB6Jg"
+    "muqn2ePB6Jg",
+    "KMT23QQhr5Q"
   ],
   "skipped": [
     {
@@ -142,6 +143,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T00:23:55.183Z",
+      "trigger": "cron",
+      "runId": "53061721941",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "polytron-neuva-pro-with-voice-sense-vzai-series",
+          "productName": "Polytron Neuva Pro with Voice Sense VZAI Series",
+          "videoId": "KMT23QQhr5Q",
+          "videoDate": "2026-09-23",
+          "category": "pc-layar",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T23:23:56.926Z",
       "trigger": "cron",
@@ -1896,11 +1919,11 @@
     {
       "videoId": "KMT23QQhr5Q",
       "title": "Remote Hilang? Ga Masalah! AC-nya Bisa Diajak Ngobrol - Review Polytron NEUVA Pro with Voice Sense",
-      "publishedAt": "2026-10-02",
-      "publishedText": "3 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-23",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 798,
-      "description": ""
+      "description": "AC Polytron ini sangat unik! Kita bisa kendalikan AC ini dengan perintah suara Bahasa Indonesia. Ya, ini langka sekali, bahkan bisa jadi yang pertama di Indonesia. Apalagi, AC dengan sebutan Neuva Pro with Voice Sense ini juga masuk lini Low Watt, yang membuat biaya pakainya terbilang lebih terjaga untuk kelas AC non-inverter.\n\nInformasi pembelian produk:\nhttps://s.shopee.co.id/3B7dAilaD4\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nPengujian: Robinsyah AZ\nEditing: Dian Syarifudin\n\nTimestamp:\n00:00 Pembukaan\n00:52 Polytron AC VZAI Series\n01:20 Paket Penjualan\n01:45 Desain dan Spesifikasi\n05:15 Penggunaan\n07:04 Hasil Pengujian\n10:40 Harga\n11:14 Hal yg Perlu Diperhatikan\n11:45 Poin Menarik\n12:20 Penutup"
     },
     {
       "videoId": "TY33B16CWbs",

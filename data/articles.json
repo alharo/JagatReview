@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T23:24:00.045Z",
+  "lastSyncedAt": "2027-01-01T00:23:58.351Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 60,
+  "totalArticles": 61,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -3019,6 +3019,54 @@
         "RAM": "8 GB / 16 GB",
         "Storage": "512 GB SSD",
         "OS": "Windows 11 ARM"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "polytron-neuva-pro-with-voice-sense-vzai-series",
+      "title": "Review Polytron Neuva Pro with Voice Sense: AC Canggih",
+      "productName": "Polytron Neuva Pro with Voice Sense VZAI Series",
+      "brand": "Polytron",
+      "category": "pc-layar",
+      "priceIdr": 3300000,
+      "priceLabel": "~Rp 3,3 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Layak Beli",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-23",
+      "youtubeUrl": "https://www.youtube.com/watch?v=KMT23QQhr5Q",
+      "youtubeTitle": "Remote Hilang? Ga Masalah! AC-nya Bisa Diajak Ngobrol - Review Polytron NEUVA Pro with Voice Sense",
+      "image": "polytron-neuva-pro-with-voice-sense-vzai-series.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Polytron Neuva Pro with Voice Sense VZAI Series",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F35357809%2F57366803071&affiliate_id=11366240034&sub_id=webapp_jagatreview_pclayar_polytronneuv",
+      "subId": "webapp_jagatreview_pclayar_polytronneuv",
+      "tldr": "Polytron Neuva Pro with Voice Sense VZAI Series sangat worth it berkat fitur voice command Bahasa Indonesia dan efisiensi daya, dihargai mulai Rp3,3 jutaan.",
+      "highlights": [
+        "Dilengkapi fitur Voice Sense untuk pengendalian via perintah suara Bahasa Indonesia.",
+        "Konsumsi daya rendah dengan daya maksimal sekitar 390 watt untuk varian 1/2 PK.",
+        "Lapisan Gold Fin pada pipa tembaga unit indoor dan outdoor anti korosi.",
+        "Garansi panjang mencakup 10 tahun untuk kompresor dan 3 tahun untuk spare part.",
+        "Dilengkapi sistem pemurnian udara tambahan dengan carbon, HEPA, dan high density dust filter."
+      ],
+      "pros": [
+        "Praktis dikendalikan menggunakan suara Bahasa Indonesia tanpa perlu mencari remote.",
+        "Biaya penggunaan harian yang ekonomis dan ramah di kantong.",
+        "Build quality kokoh dengan material metal tebal dan garansi resmi yang sangat panjang."
+      ],
+      "cons": [
+        "Belum mengusung teknologi inverter sehingga konsumsi daya tidak sekecil AC inverter murni.",
+        "Belum dibekali fitur smart AC berbasis aplikasi jarak jauh via internet."
+      ],
+      "buyIf": "Anda mencari AC low watt yang praktis dikontrol menggunakan suara dalam Bahasa Indonesia.",
+      "skipIf": "Anda membutuhkan AC pintar yang terhubung dengan aplikasi internet atau teknologi inverter.",
+      "specs": {
+        "Kapasitas Pendinginan": "5000 BTU/h (1/2 PK)",
+        "Daya Listrik": "390 Watt",
+        "Fitur Utama": "Voice Sense Bahasa Indonesia, Auto Cleaning, Low Voltage Start",
+        "Refrigeran": "R32",
+        "Garansi": "10 Tahun Kompresor, 3 Tahun Spare Part"
       },
       "featured": false,
       "status": "publish"
