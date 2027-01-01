@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T02:24:10.405Z",
+  "lastSyncedAt": "2027-01-01T03:24:05.809Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 63,
+  "totalArticles": 64,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -3168,6 +3168,57 @@
         "Display": "Touchscreen 1200P IPS 100% sRGB",
         "Weight": "Sekitar 1 kg",
         "OS": "Windows 11"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "intel-core-series-3-laptop",
+      "title": "Review Intel Core Series 3: Laptop Tipis Performa Tinggi",
+      "productName": "Intel Core Series 3 Laptop",
+      "brand": "Intel",
+      "category": "laptop",
+      "priceIdr": 7500000,
+      "priceLabel": "~Rp 7,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-18",
+      "youtubeUrl": "https://www.youtube.com/watch?v=c19GRGewFwU",
+      "youtubeTitle": "CPU Laptop Terjangkau 2026 yang Luar Biasa: Review Intel Core Series 3",
+      "image": "intel-core-series-3-laptop.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Intel Core Series 3 Laptop",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DIntel%2520Core%2520Series%25203%2520Laptop&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_intelcoreser",
+      "subId": "webapp_jagatreview_laptop_intelcoreser",
+      "tldr": "Intel Core Series 3 menawarkan performa efisien dan daya tahan baterai hingga belasan jam dengan harga mulai Rp7 jutaan, sangat cocok untuk pelajar dan pekerja.",
+      "highlights": [
+        "Menggunakan arsitektur CPU Wildcat Lake dengan fabrikasi Intel 18A.",
+        "Daya tahan baterai sangat impresif mencapai 16 hingga 19 jam.",
+        "Mendukung teknologi AI lokal melalui NPU terintegrasi.",
+        "Mendukung fitur XeSS Multi Frame Generation untuk performa gaming.",
+        "Harga laptop di pasaran Indonesia sangat terjangkau mulai Rp7 jutaan."
+      ],
+      "pros": [
+        "Efisiensi daya dan performa per core sangat baik di kelasnya.",
+        "Daya tahan baterai luar biasa tahan lama untuk penggunaan harian.",
+        "Harga perangkat sangat kompetitif untuk kelas laptop tipis dan ringan."
+      ],
+      "cons": [
+        "Hanya mendukung konfigurasi memori single channel.",
+        "Tidak mendukung decode video H.266 pada integrated graphics.",
+        "Kinerja ekspor video berat kurang optimal dibandingkan seri Ultra."
+      ],
+      "buyIf": "Anda mencari laptop tipis, ringan, dan hemat daya dengan harga terjangkau untuk kebutuhan produktivitas harian, kuliah, atau kerja kantoran.",
+      "skipIf": "Anda membutuhkan performa kelas berat untuk gaming AAA rata kanan atau video editing profesional 4K secara intensif.",
+      "specs": {
+        "Codename": "Wildcat Lake",
+        "Fabrication": "Intel 18A",
+        "Base Power": "15 Watt",
+        "RAM Support": "DDR5 Sodimm / LPDDR5X (Single Channel)",
+        "Graphics": "Intel Graphics (2 Xe Cores)",
+        "NPU": "15-17 Tops",
+        "Price Range": "Mulai Rp7 Jutaan"
       },
       "featured": false,
       "status": "publish"

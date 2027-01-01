@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2027-01-01T02:24:08.666Z",
-  "lastResult": "published:axioo-hype-r-touch",
+  "lastRunAt": "2027-01-01T03:24:02.543Z",
+  "lastResult": "published:intel-core-series-3-laptop",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -68,7 +68,8 @@
     "muqn2ePB6Jg",
     "KMT23QQhr5Q",
     "TY33B16CWbs",
-    "Xyz0tNvLTB0"
+    "Xyz0tNvLTB0",
+    "c19GRGewFwU"
   ],
   "skipped": [
     {
@@ -145,6 +146,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T03:24:02.543Z",
+      "trigger": "cron",
+      "runId": "53081781428",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "intel-core-series-3-laptop",
+          "productName": "Intel Core Series 3 Laptop",
+          "videoId": "c19GRGewFwU",
+          "videoDate": "2026-09-18",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T02:24:08.666Z",
       "trigger": "cron",
@@ -1992,11 +2015,11 @@
     {
       "videoId": "c19GRGewFwU",
       "title": "CPU Laptop Terjangkau 2026 yang Luar Biasa: Review Intel Core Series 3",
-      "publishedAt": "2026-10-02",
-      "publishedText": "3 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-18",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1214,
-      "description": ""
+      "description": "We were initially skeptical when we saw the specifications of the Intel Core Series 3 processor. How could we not be?! The specifications are far inferior to the Core Ultra Series 3.\n\nIt has single-channel RAM, only two performance cores, and only two Xe-core IGPs.\n\nBut after testing, the results were satisfactory. The performance per core is better than its predecessor.\nThe battery life is almost 20 hours.\n\nIt can even play certain games at frame rates of hundreds of FPS.\nNot only that, the laptop's price starts at around 7 million rupiah.\n\nTo join JR Community Day, check out how to register here:    • Pendaftaran ditutup! Siap-Siap UAS Offline...  \n\nHost: Dedy Irvan\nScript: Gatot Tri Yuwono\nTesting: Ihsan, Dzaky, Hashfi, Robin\nEditor: Deden\n\nTimestamps\n00:00 Opening\n00:30 Intel Core Series 3 Overview\n00:56 Core Series 3 VS Core Ultra Series 3 Differences\n01:01 CPU Core\n02:01 IGP\n03:05 Memory/RAM\n03:46 NPU\n04:38 Connectors & Connectivity\n05:35 Core Series 3 Variants\n06:25 Core Series 3 Laptops in Indonesia\n08:27 Performance Aspects\n09:39 Core 7 VS Core 5 VS Core 3\n10:10 NPU Test\n11:07 Cinebench Test R23\n11:37 Premiere Pro Test\n12:19 DaVinci Resolve Test\n12:53 CapCut Test\n13:32 Gaming\n15:31 Gaming with MFG\n16:28 Battery Life\n17:44 Conclusion\n19:33 Join JR Community Day!!!\n\n#Intel #CoreSeries3 #WildcatLake"
     },
     {
       "videoId": "0peTZNDdJgw",
