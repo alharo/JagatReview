@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T14:23:59.615Z",
+  "lastSyncedAt": "2027-01-01T15:24:05.449Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 75,
+  "totalArticles": 76,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -3771,6 +3771,59 @@
         "material": "Metal solid",
         "fitur_tambahan": "Nozel pembersih debu dan pelampung",
         "rentang_harga": "Di bawah Rp300.000"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "advan-v11",
+      "title": "Review Advan V11: Tablet 2 Jutaan Sudah Dapat Keyboard",
+      "productName": "Advan V11",
+      "brand": "Advan",
+      "category": "tablet-handheld",
+      "priceIdr": 2800000,
+      "priceLabel": "~Rp 2,8 jt",
+      "score": 8,
+      "verdictBadge": "Value Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-08-28",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tZ8T8KicvV4",
+      "youtubeTitle": "Tablet 2 JUTAAN, Tidak Ada Iklan, RAM 6GB, Storage UFS, Dapet Keyboard, Kok Bisa? Review Advan V11",
+      "image": "advan-v11.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Advan V11",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DAdvan%2520V11&affiliate_id=11366240034&sub_id=webapp_jagatreview_tablethandheld_advanv11",
+      "subId": "webapp_jagatreview_tablethandheld_advanv11",
+      "tldr": "Advan V11 adalah tablet 4G harga 2 jutaan yang sudah dibekali RAM 6GB, storage UFS, dan bonus keyboard dengan touchpad. Cocok untuk pelajar dan anak-anak.",
+      "highlights": [
+        "Dilengkapi paket bundling keyboard case dengan touchpad yang nyaman untuk mengetik.",
+        "Menggunakan RAM 6GB dan storage 128GB berbasis UFS yang gesit di kelasnya.",
+        "Mendukung konektivitas seluler 4G LTE dengan slot dual SIM hybrid.",
+        "Menjalankan stock Android 16 berbasis Google Mobile Services resmi.",
+        "Memiliki layar 11 inci Full HD Plus dengan dukungan multi-touch 10 jari."
+      ],
+      "pros": [
+        "Harga terjangkau dengan paket penjualan yang sudah termasuk keyboard case.",
+        "Sudah mendukung jaringan 4G LTE dan penyimpanan UFS yang kencang.",
+        "Ekosistem Google resmi dan antarmuka bersih tanpa bloatware."
+      ],
+      "cons": [
+        "Performa SoC entry-level dan tidak cocok untuk gaming berat.",
+        "Kualitas warna layar memiliki color gamut sekitar 70% sRGB.",
+        "Pengisian daya tergolong lambat dan sensor perangkat terbatas."
+      ],
+      "buyIf": "Anda mencari tablet terjangkau untuk kebutuhan sekolah, belajar online, atau hiburan ringan yang sudah lengkap dengan keyboard.",
+      "skipIf": "Anda membutuhkan performa tinggi untuk gaming berat, layar dengan akurasi warna tinggi, atau pengisian daya yang sangat cepat.",
+      "specs": {
+        "Layar": "11 inci IPS, Full HD Plus (1920 x 1200 piksel), 60Hz",
+        "Chipset": "Unisoc T615",
+        "RAM": "6 GB LPDDR4X",
+        "Storage": "128 GB UFS 2.1",
+        "Kamera Belakang": "8 MP",
+        "Kamera Depan": "5 MP",
+        "Baterai": "7200 mAh",
+        "Sistem Operasi": "Android 16",
+        "Konektivitas": "4G LTE, Wi-Fi 5, Bluetooth 5, USB Type-C, Audio Jack 3.5mm"
       },
       "featured": false,
       "status": "publish"

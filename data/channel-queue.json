@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-01T14:23:56.371Z",
-  "lastResult": "published:gojodok-gfs009",
+  "lastRunAt": "2027-01-01T15:24:02.195Z",
+  "lastResult": "published:advan-v11",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -80,7 +80,8 @@
     "jsjyRMNYR1E",
     "NfKc0jm3-jg",
     "mgkf03jZQDo",
-    "eR2WCJ2tmT4"
+    "eR2WCJ2tmT4",
+    "tZ8T8KicvV4"
   ],
   "skipped": [
     {
@@ -172,9 +173,43 @@
       "title": "Axioo Pakai \"ODM Sampah\"? ini Penjelasannya!",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T11:24:08.090Z"
+    },
+    {
+      "videoId": "Xdui5GWUfzc",
+      "title": "Wi-Fi & 5G Ternyata Bukan Internet?! Ini Penjelasan Sebenarnya!",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T15:23:54.265Z"
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T15:24:02.195Z",
+      "trigger": "cron",
+      "runId": "53158253155",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "advan-v11",
+          "productName": "Advan V11",
+          "videoId": "tZ8T8KicvV4",
+          "videoDate": "2026-08-28",
+          "category": "tablet-handheld",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "Xdui5GWUfzc",
+          "title": "Wi-Fi & 5G Ternyata Bukan Internet?! Ini Penjelasan Sebenarnya!",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T14:23:56.371Z",
       "trigger": "cron",
@@ -1330,28 +1365,6 @@
         }
       ],
       "message": "5 artikel diposting, 1 dilewati"
-    },
-    {
-      "at": "2026-12-30T14:25:20.158Z",
-      "trigger": "cron",
-      "runId": "52769264324",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "hp-omnibook-3-14-hv0037au",
-          "productName": "HP OmniBook 3 14-hv0037AU",
-          "videoId": "1e_PbxpM0uI",
-          "videoDate": "2026-11-30",
-          "category": "midrange",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2177,11 +2190,11 @@
     {
       "videoId": "tZ8T8KicvV4",
       "title": "Tablet 2 JUTAAN, Tidak Ada Iklan, RAM 6GB, Storage UFS, Dapet Keyboard, Kok Bisa? Review Advan V11",
-      "publishedAt": "2026-09-03",
-      "publishedText": "4 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-28",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 861,
-      "description": ""
+      "description": "In 2026, all phone and tablet prices are going up, but Advan still manages to offer a tablet with attractive specifications for the 2 million rupiah price range.\n\n6GB RAM, 128GB UFS storage, includes a keyboard with a touchpad, and much more.\nHow is that possible? Let's dissect this interesting tablet, the Advan V11.\n\nHost: Dedy Irvan\nScript: Chrissanto Ukardi\nTester: Dzaky\nEditor: Dian Syarifudin\n\nTimestamp\n00:00 What Does a 2 Million Rupiah Tablet Look Like?\n00:35 About the Advan V11\n00:49 Sales Package\n01:09 Design\n02:18 Speakers\n02:46 Screen\n03:19 Camera\n03:34 Internal Specifications\n04:55 OS and Features\n05:38 Typing Experience\n06:00 Does it Support a Stylus?\n06:16 Can it be used for video editing?\n06:47 Office needs?\n07:08 Synthetic benchmark test\n07:35 Gaming test\n08:30 Camera test\n10:20 Battery test\n11:05 Charging test\n11:22 Miscellaneous tests\n11:55 Price\n12:08 Things to consider\n12:38 Interesting points\n13:24 Conclusion"
     },
     {
       "videoId": "pmIKYcRdQ0E",
