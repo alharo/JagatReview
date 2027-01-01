@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T17:24:01.617Z",
+  "lastSyncedAt": "2027-01-01T18:24:04.393Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 78,
+  "totalArticles": 79,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -3921,6 +3921,54 @@
         "Pump Platform": "Asetek",
         "Fans": "Noctua NF-A12x25 G2 PWM",
         "Warranty": "6 Tahun"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "brodo-ace-series-special-edition",
+      "title": "Review Brodo Ace Series SE: Sneaker Lokal Nyaman dan Stylish",
+      "productName": "Brodo Ace Series Special Edition",
+      "brand": "Brodo",
+      "category": "aksesoris-wearable",
+      "priceIdr": 600000,
+      "priceLabel": "~Rp 600 rb",
+      "score": 8.5,
+      "verdictBadge": "Sangat Layak Beli",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-08-23",
+      "youtubeUrl": "https://www.youtube.com/watch?v=VZjxVfjjg_I",
+      "youtubeTitle": "Brodo Rilis 3 Sepatu Eksklusif! Apa yang Bikin Spesial? Review Sepatu BRODO Ace Series SE 2026",
+      "image": "brodo-ace-series-special-edition.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Brodo Ace Series Special Edition",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DBrodo%2520Ace%2520Series%2520Special%2520Edition&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_brodoace",
+      "subId": "webapp_jagatreview_aksesoriswearable_brodoaceseri",
+      "tldr": "Brodo Ace Series Special Edition menawarkan peningkatan material premium dan kenyamanan optimal untuk traveling dengan harga sekitar Rp600 ribuan.",
+      "highlights": [
+        "Perayaan ulang tahun ketiga lini sepatu Ace dari brand lokal Brodo.",
+        "Hadir dalam edisi khusus Brodo Ace Nova Dark Brown dan Ace Nexus XO.",
+        "Menggunakan material suede berbulu premium pada varian Ace Nova Dark Brown.",
+        "Kolaborasi eksklusif dengan Kevinswork dan Majalah Bobo memberikan tampilan retro unik.",
+        "Dilengkapi teknologi sol Zen Rolling untuk kenyamanan berdiri dan berjalan seharian."
+      ],
+      "pros": [
+        "Desain stylish dan material premium yang cocok untuk traveling.",
+        "Nyaman dipakai berjalan jauh hingga ribuan langkah tanpa cepat lelah.",
+        "Harga terjangkau untuk kualitas rakitan dan edisi spesial yang ditawarkan."
+      ],
+      "cons": [
+        "Varian tertentu terasa sedikit licin di permukaan lantai kering yang sangat mulus.",
+        "Bahan suede membutuhkan perawatan ekstra jika terkena kotoran ekstrem."
+      ],
+      "buyIf": "Anda mencari sepatu harian atau traveling yang fungsional, nyaman untuk berjalan lama, dan memiliki tampilan gaya retro yang keren.",
+      "skipIf": "Anda membutuhkan sepatu khusus performa tinggi untuk olahraga berat atau lari profesional jarak jauh.",
+      "specs": {
+        "Brand": "Brodo",
+        "Model": "Ace Series Special Edition",
+        "Varian": "Ace Nova Dark Brown & Ace Nexus XO",
+        "Kategori": "Sneakers / Lifestyle",
+        "Fitur Utama": "Zen Rolling Insole, Premium Suede, TPU Support"
       },
       "featured": false,
       "status": "publish"

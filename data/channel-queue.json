@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-01T17:23:58.237Z",
-  "lastResult": "published:noctua-nl-lc1-36",
+  "lastRunAt": "2027-01-01T18:24:02.266Z",
+  "lastResult": "published:brodo-ace-series-special-edition",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -83,7 +83,8 @@
     "eR2WCJ2tmT4",
     "tZ8T8KicvV4",
     "pmIKYcRdQ0E",
-    "Z4ZiVUt5lLc"
+    "Z4ZiVUt5lLc",
+    "VZjxVfjjg_I"
   ],
   "skipped": [
     {
@@ -184,6 +185,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T18:24:02.266Z",
+      "trigger": "cron",
+      "runId": "53180045139",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "brodo-ace-series-special-edition",
+          "productName": "Brodo Ace Series Special Edition",
+          "videoId": "VZjxVfjjg_I",
+          "videoDate": "2026-08-23",
+          "category": "aksesoris-wearable",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T17:23:58.237Z",
       "trigger": "cron",
@@ -1303,28 +1326,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T16:24:30.990Z",
-      "trigger": "cron",
-      "runId": "52790945089",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "acer-google-book-14",
-          "productName": "Acer Google Book 14",
-          "videoId": "Im1PPefauRk",
-          "videoDate": "2026-11-30",
-          "category": "laptop",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2177,11 +2178,11 @@
     {
       "videoId": "VZjxVfjjg_I",
       "title": "Brodo Rilis 3 Sepatu Eksklusif! Apa yang Bikin Spesial? Review Sepatu BRODO Ace Series SE 2026",
-      "publishedAt": "2026-09-03",
-      "publishedText": "4 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-23",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1325,
-      "description": ""
+      "description": "Celebrating the BRODO Ace Series' third anniversary, the local brand, which has rapidly expanded its reach from lifestyle to sports, is releasing special colorways in the BRODO Ace Nova Dark Brown 3rd Anniversary and BRODO Ace Nexus XO. Not only that, BRODO is also celebrating its milestone with a collaboration with Kevinswork and Bobo Magazine, giving the Ace Nova an elegant retro look! Of course, this stylish design also comes with several additions and adjustments. What's the new experience of wearing this signature BRODO Ace Series silhouette? Check out the full review in Shoe Review by Jagat Review!\n\nHost: Dedy & Angga\nEditor: Deden\n\n[Link]\nBRODO Ace Nova Dark Brown\nhttps://s.shopee.co.id/1gHiwRWzYO\nhttps://s.shopee.co.id/6VMyhL05vx\nhttps://s.shopee.co.id/8V83559yaq\nhttps://s.shopee.co.id/4fvKW3Qz4v\nhttps://s.shopee.co.id/9V0aGwrXlZ\nhttps://s.shopee.co.id/8KocsoUDj8\nhttps://s.shopee.co.id/AAGH4CJ7oZ\nhttps://s.shopee.co.id/AUt7SoqR1Q\nhttps://s.shopee.co.id/9ANjsNdmc9\nhttps://s.shopee.co.id/60Qi6a6gnl\n\nBRODO Ace Nexus XO\nhttps://s.shopee.co.id/3VjN84RSGH\nhttps://s.shopee.co.id/6L3YVI7Odi\nhttps://s.shopee.co.id/3qMDWhuiXc\nhttps://s.shopee.co.id/2gAG8ZcYAM\nhttps://s.shopee.co.id/3LPwvoAn6Z\nhttps://s.shopee.co.id/2BDzXfvzZk\nhttps://s.shopee.co.id/AUt7T03aew\nhttps://s.shopee.co.id/7Kw5hBukth\nhttps://s.shopee.co.id/60Qi6kbz8e\nhttps://s.shopee.co.id/3qMDWmba1U\n\nBRODO Ace Nova x Kevinswork x Bobo Magazine\nhttps://bro.do/products/902758/ace-no..."
     },
     {
       "videoId": "zP4If3pS0Zc",
