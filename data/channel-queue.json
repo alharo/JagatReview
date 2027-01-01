@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-01T16:24:04.058Z",
-  "lastResult": "published:swift-air-14-ai",
+  "lastRunAt": "2027-01-01T17:23:58.237Z",
+  "lastResult": "published:noctua-nl-lc1-36",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -82,7 +82,8 @@
     "mgkf03jZQDo",
     "eR2WCJ2tmT4",
     "tZ8T8KicvV4",
-    "pmIKYcRdQ0E"
+    "pmIKYcRdQ0E",
+    "Z4ZiVUt5lLc"
   ],
   "skipped": [
     {
@@ -183,6 +184,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T17:23:58.237Z",
+      "trigger": "cron",
+      "runId": "53172732855",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "noctua-nl-lc1-36",
+          "productName": "Noctua NL-LC1-36",
+          "videoId": "Z4ZiVUt5lLc",
+          "videoDate": "2026-08-25",
+          "category": "pc-layar",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T16:24:04.058Z",
       "trigger": "cron",
@@ -1302,28 +1325,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T15:24:02.880Z",
-      "trigger": "cron",
-      "runId": "52780028115",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "huawei-watch-d3",
-          "productName": "Huawei Watch D3",
-          "videoId": "A5oumqhScdQ",
-          "videoDate": "2026-11-19",
-          "category": "aksesoris-wearable",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2167,11 +2168,11 @@
     {
       "videoId": "Z4ZiVUt5lLc",
       "title": "Review Noctua AIO NL-LC1-36: No-RGB, No-Berisik, No-Panas",
-      "publishedAt": "2026-09-03",
-      "publishedText": "4 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-25",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1221,
-      "description": ""
+      "description": "Noctua has finally released its first All-in-One Liquid Cooler. They're not holding back, using Asetek's \"AIO Liquid Cooler\" platform. Of course, Noctua's noise-cancelling technology remains intact without compromising on cooling performance.\nBut how impressive is its cooling performance?\nHow low is its noise level?\nHow easy is its installation?\nWe'll discuss all of this here.\n\n#Noctua #AllinOneLiquidCooler #Asetek #LiquidCooler\n\nHost: Dedy Irvan\nScript: Gatot Tri Yuwono\nTesting: Dzaky & Ihsan\nEditor: Dian Syarifudin\n\nTimestamp:\n00:00 Opening\n01:03 Noctua NL-LC1-36\n01:31 Sales Package\n02:24 Radiator\n02:44 Pump\n04:40 VRM Fan\n05:33 Radiator Fan\n06:03 Installation Process\n07:52 Testing Platform\n08:06 Testing Notes\n08:50 Synthetic Performance Test\n10:58 Application Test\n13:02 Gaming Test\n15:37 Price, Bonuses, and Warranty\n16:10 Things to Note\n17:24 Points of Interest\n18:31 Conclusion & Closing"
     },
     {
       "videoId": "VZjxVfjjg_I",

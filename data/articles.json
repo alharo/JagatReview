@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T16:24:06.322Z",
+  "lastSyncedAt": "2027-01-01T17:24:01.617Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 77,
+  "totalArticles": 78,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -3873,6 +3873,54 @@
         "Display": "14 inci IPS 100% sRGB",
         "Battery": "70 Watt-hour",
         "Weight": "1.29 kg"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "noctua-nl-lc1-36",
+      "title": "Review Noctua NL-LC1-36: AIO Liquid Cooler Premium",
+      "productName": "Noctua NL-LC1-36",
+      "brand": "Noctua",
+      "category": "pc-layar",
+      "priceIdr": 4800000,
+      "priceLabel": "~Rp 4,8 jt",
+      "score": 9.2,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-08-25",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Z4ZiVUt5lLc",
+      "youtubeTitle": "Review Noctua AIO NL-LC1-36: No-RGB, No-Berisik, No-Panas",
+      "image": "noctua-nl-lc1-36.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Noctua NL-LC1-36",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DNoctua%2520NL-LC1-36&affiliate_id=11366240034&sub_id=webapp_jagatreview_pclayar_noctuanllc13",
+      "subId": "webapp_jagatreview_pclayar_noctuanllc13",
+      "tldr": "Noctua NL-LC1-36 adalah AIO liquid cooler pertama yang menawarkan performa pendinginan luar biasa dengan tingkat kebisingan sangat rendah.",
+      "highlights": [
+        "Menggunakan basis platform Asetek berkualitas tinggi yang dioptimalkan Noctua.",
+        "Dilengkapi kipas tambahan untuk mendinginkan area VRM di sekitar soket.",
+        "Fitur peredam bising pompa berlapis untuk operasi yang sangat senyap.",
+        "Paket penjualan lengkap termasuk pasta termal NT-H2 dan obeng Torx.",
+        "Dukungan garansi resmi panjang hingga 6 tahun."
+      ],
+      "pros": [
+        "Performa pendinginan sangat tinggi dan konsisten untuk prosesor kelas atas.",
+        "Tingkat kebisingan kipas dan pompa sangat rendah bahkan pada beban penuh.",
+        "Kualitas build premium khas produk Noctua dengan paket aksesori melimpah."
+      ],
+      "cons": [
+        "Desain warna cokelat khas Noctua mungkin tidak disukai semua pengguna.",
+        "Membutuhkan obeng Torx khusus T20 untuk pemasangan baut.",
+        "Tidak memiliki pencahayaan RGB."
+      ],
+      "buyIf": "Anda merakit PC performa tinggi dengan prosesor multi-core haus daya dan mengutamakan kesunyian tanpa lampu RGB.",
+      "skipIf": "Anda menyukai estetika casing dengan lampu RGB meriah atau mencari pendingin AIO dengan harga lebih terjangkau.",
+      "specs": {
+        "Radiator Size": "360 mm",
+        "Pump Platform": "Asetek",
+        "Fans": "Noctua NF-A12x25 G2 PWM",
+        "Warranty": "6 Tahun"
       },
       "featured": false,
       "status": "publish"
