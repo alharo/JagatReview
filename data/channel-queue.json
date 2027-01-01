@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2027-01-01T01:24:01.457Z",
-  "lastResult": "published:advan-air-neo",
+  "lastRunAt": "2027-01-01T02:24:08.666Z",
+  "lastResult": "published:axioo-hype-r-touch",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -67,7 +67,8 @@
     "SPLeGdqh0nA",
     "muqn2ePB6Jg",
     "KMT23QQhr5Q",
-    "TY33B16CWbs"
+    "TY33B16CWbs",
+    "Xyz0tNvLTB0"
   ],
   "skipped": [
     {
@@ -144,6 +145,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T02:24:08.666Z",
+      "trigger": "cron",
+      "runId": "53075420153",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "axioo-hype-r-touch",
+          "productName": "Axioo Hype R Touch",
+          "videoId": "Xyz0tNvLTB0",
+          "videoDate": "2026-09-20",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T01:24:01.457Z",
       "trigger": "cron",
@@ -1960,11 +1983,11 @@
     {
       "videoId": "Xyz0tNvLTB0",
       "title": "Rekomendasi Laptop Touchscreen Di Bawah 15 Juta – September 2026",
-      "publishedAt": "2026-10-02",
-      "publishedText": "3 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-20",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 707,
-      "description": ""
+      "description": "Di Video ini kami pilihkan sejumlah Laptop Touchscreen paling menarik dengan harga di bawah 15 juta rupiah. Apa saja Laptop-nya? Simak sampai habis.\n\n#LaptopTouchscreen #LaptopTouchscreenDiBawah15Juta\n\nHost: Chris & Gatot Tri Yuwono\nScript: Gatot Tri Yuwono\nEditor: Deden\n\nTimestamp:\n00:00 Pembukaan\n00:18 Laptop Touchscreen di Bawah 15 Juta\n01:20 Disclaimer\n01:41 Persyaratan\n02:55 Axioo Hype-R Touch\n04:10 ASUS Vivobook 15 Touch\n05:44 ADVAN EVO-X 16\n08:02 Acer Aspire Go Spin 14\n09:13 ADVAN 360 GO"
     },
     {
       "videoId": "c19GRGewFwU",

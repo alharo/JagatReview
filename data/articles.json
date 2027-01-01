@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T01:24:03.305Z",
+  "lastSyncedAt": "2027-01-01T02:24:10.405Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 62,
+  "totalArticles": 63,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -3119,6 +3119,55 @@
         "Battery": "50 Wh",
         "OS": "Windows 11 Home",
         "Weight": "976 gram"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "axioo-hype-r-touch",
+      "title": "Rekomendasi Laptop Touchscreen Terbaik di Bawah 15 Juta",
+      "productName": "Axioo Hype R Touch",
+      "brand": "Axioo",
+      "category": "laptop",
+      "priceIdr": 11000000,
+      "priceLabel": "~Rp 11 jt",
+      "score": 8.5,
+      "verdictBadge": "Touchscreen Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-20",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Xyz0tNvLTB0",
+      "youtubeTitle": "Rekomendasi Laptop Touchscreen Di Bawah 15 Juta – September 2026",
+      "image": "axioo-hype-r-touch.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Axioo Hype R Touch",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DAxioo%2520Hype%2520R%2520Touch&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_axioohyperto",
+      "subId": "webapp_jagatreview_laptop_axioohyperto",
+      "tldr": "Axioo Hype R Touch adalah pilihan laptop berlayar sentuh terbaik di bawah 15 juta dengan RAM besar 24GB dan layar IPS 100% sRGB yang tajam.",
+      "highlights": [
+        "Layar sentuh IPS 1200P dengan 100% sRGB",
+        "Pilihan prosesor Intel Core i5 atau i3 generasi terbaru",
+        "Kapasitas RAM besar hingga 24GB LPDDR5",
+        "Material bodi aluminium yang kokoh dan ringan",
+        "Garansi ekstra ADP hingga 3 tahun"
+      ],
+      "pros": [
+        "Kualitas layar sangat baik untuk kelas harganya",
+        "Kapasitas RAM besar dan kencang langsung dual channel",
+        "Bodi tipis dan ringan sekitar 1 kg"
+      ],
+      "cons": [
+        "RAM onboard tidak bisa di-upgrade",
+        "Belum termasuk Microsoft Office bawaan"
+      ],
+      "buyIf": "Anda mencari laptop ringan berlayar sentuh berkualitas tinggi dengan RAM besar untuk produktivitas harian.",
+      "skipIf": "Anda membutuhkan laptop dengan kapasitas RAM yang bisa di-upgrade secara mandiri.",
+      "specs": {
+        "Processor": "Intel Core i5-1235U / Core i3-1215U",
+        "RAM": "Hingga 24GB LPDDR5",
+        "Storage": "Hingga 512GB SSD NVMe",
+        "Display": "Touchscreen 1200P IPS 100% sRGB",
+        "Weight": "Sekitar 1 kg",
+        "OS": "Windows 11"
       },
       "featured": false,
       "status": "publish"
