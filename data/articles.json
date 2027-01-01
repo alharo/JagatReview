@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T20:24:00.193Z",
+  "lastSyncedAt": "2027-01-01T21:23:55.702Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 81,
+  "totalArticles": 82,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -4072,6 +4072,55 @@
         "Kamera Depan": "13 MP",
         "Baterai": "6000 mAh, 100W SuperCharge",
         "Sistem Operasi": "EMUI 16"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "rekomendasi-tablet-di-bawah-5-juta",
+      "title": "Rekomendasi 11 Tablet Terbaik di Bawah Rp 5 Juta",
+      "productName": "Rekomendasi Tablet di Bawah 5 Juta",
+      "brand": "Jagat Review",
+      "category": "tablet-handheld",
+      "priceIdr": 3500000,
+      "priceLabel": "~Rp 3,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-08-17",
+      "youtubeUrl": "https://www.youtube.com/watch?v=m3wASwjj8t8",
+      "youtubeTitle": "11 Tablet Mantap Di Bawah Rp 5 Juta! - Rekomendasi di Pertengahan 2026",
+      "image": "rekomendasi-tablet-di-bawah-5-juta.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Rekomendasi Tablet di Bawah 5 Juta",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DTablet%2520di%2520Bawah%25205%2520Juta&affiliate_id=11366240034&sub_id=webapp_jagatreview_tablethandheld_rekomendasi",
+      "subId": "webapp_jagatreview_tablethandheld_rekomendasit",
+      "tldr": "Mencari tablet terbaik di bawah 5 juta? Simak 11 rekomendasi pilihan mulai dari Motorola, Advan, itel, hingga Samsung yang pas untuk produktivitas.",
+      "highlights": [
+        "Pembahasan mendalam 11 pilihan tablet Android di bawah rentang harga 5 juta Rupiah.",
+        "Tips memilih spesifikasi tablet berdasarkan kebutuhan OS, layar, dan konektivitas.",
+        "Perbandingan performa chipset seperti Unisoc, MediaTek, hingga Snapdragon.",
+        "Ulasan fitur tambahan seperti dukungan stylus, keyboard case, dan mode desktop.",
+        "Penjelasan pentingnya GMS (Google Mobile Services) untuk kontrol orang tua."
+      ],
+      "pros": [
+        "Pilihan variasi harga sangat luas mulai dari 2 jutaan hingga mendekati 5 juta.",
+        "Beberapa model sudah menyertakan stylus dan keyboard case dalam paket penjualan.",
+        "Dukungan software dan update keamanan yang semakin matang di kelas terjangkau."
+      ],
+      "cons": [
+        "Beberapa model masih menggunakan standar pengisian daya yang cukup lambat.",
+        "Aksesori tambahan seperti stylus atau keyboard kadang dijual terpisah pada brand tertentu."
+      ],
+      "buyIf": "Anda membutuhkan perangkat layar besar untuk hiburan, belajar anak, atau kerja ringan tanpa harus membeli laptop mahal.",
+      "skipIf": "Anda membutuhkan aplikasi Microsoft Office versi PC lengkap dan performa komputasi berat setara laptop kelas atas.",
+      "specs": {
+        "rentang_harga": "Rp 2.200.000 - Rp 4.900.000",
+        "kategori_produk": "Tablet Android",
+        "pilihan_merek": "Motorola, Advan, itel, Samsung, Lenovo, POCO, Redmi",
+        "konektivitas": "Wi-Fi Only & 4G LTE",
+        "kapasitas_ram": "4GB hingga 8GB",
+        "penyimpanan": "128GB hingga 256GB UFS"
       },
       "featured": false,
       "status": "publish"
