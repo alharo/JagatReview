@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T10:24:11.291Z",
+  "lastSyncedAt": "2027-01-01T11:24:19.309Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 71,
+  "totalArticles": 72,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -3569,6 +3569,58 @@
         "OS": "Android dengan HyperOS",
         "Konektivitas": "WiFi 7",
         "Baterai": "9200 mAh dengan 67W charging"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "acer-swift-air-14-ai",
+      "title": "Review Acer Swift Air 14 AI: Laptop Tipis Mewah Tahan 19 Jam",
+      "productName": "Acer Swift Air 14 AI",
+      "brand": "Acer",
+      "category": "laptop",
+      "priceIdr": 15999000,
+      "priceLabel": "~Rp 16 jt",
+      "score": 8.8,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-04",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jsjyRMNYR1E",
+      "youtubeTitle": "Review Acer Swift Air 14 AI - Laptop Kekinian Harusnya Begini!",
+      "image": "acer-swift-air-14-ai.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Acer Swift Air 14 AI",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DAcer%2520Swift%2520Air%252014%2520AI&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_acerswiftair",
+      "subId": "webapp_jagatreview_laptop_acerswiftair",
+      "tldr": "Acer Swift Air 14 AI adalah laptop tipis premium berbobot ringan 1,1 kg dengan baterai tembus 19 jam. Harganya sekitar Rp15,9 juta, cocok untuk profesional dan pelajar.",
+      "highlights": [
+        "Ditenagai prosesor Intel Core 5 Series 3 dengan arsitektur terbaru dan NPU 16 TOPS.",
+        "Desain bodi aluminium sangat tipis 1,29 cm dan ringan hanya 1,1 kg dengan kesan mewah.",
+        "Layar IPS 14 inci WUXGA 120Hz dengan cakupan warna 100% sRGB yang tajam.",
+        "Baterai sangat awet mencapai hingga 19 jam untuk pemutaran video lokal.",
+        "Dilengkapi garansi resmi Acer 3 tahun serta perlindungan AADP di tahun pertama."
+      ],
+      "pros": [
+        "Desain premium dan kokoh berasa seperti laptop kelas di atasnya.",
+        "Daya tahan baterai luar biasa lama untuk mobilitas seharian penuh.",
+        "Performa grafis dan NPU mumpuni untuk multitasking dan aplikasi AI."
+      ],
+      "cons": [
+        "RAM 12 GB LPDDR5X bersifat onboard dan tidak dapat di-upgrade.",
+        "Port konektivitas tergolong minim tanpa slot HDMI fisik.",
+        "Waktu pengisian daya baterai membutuhkan waktu lebih dari dua jam."
+      ],
+      "buyIf": "Anda mencari laptop tipis, ringan, dan elegan dengan daya tahan baterai seharian penuh untuk mobilitas tinggi, bekerja, maupun kuliah.",
+      "skipIf": "Anda membutuhkan laptop dengan kapasitas RAM yang bisa di-upgrade di kemudian hari atau port I/O lengkap tanpa dongle.",
+      "specs": {
+        "Prosesor": "Intel Core 5 320",
+        "RAM": "12 GB LPDDR5X 7467 MHz Onboard",
+        "Storage": "512 GB SSD M.2 NVMe PCIe Gen 4",
+        "Layar": "14 inci IPS WUXGA 1920 x 1200 piksel, 120Hz, 100% sRGB",
+        "Grafis": "Intel Graphics",
+        "Konektivitas": "Wi-Fi 6, Bluetooth 5.4, Thunderbolt 4",
+        "Baterai": "70 Wh (tahan hingga 19 jam)",
+        "Sistem Operasi": "Windows 11 Home"
       },
       "featured": false,
       "status": "publish"
