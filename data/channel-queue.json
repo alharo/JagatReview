@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-01T12:24:34.849Z",
-  "lastResult": "published:acer-aspire-7-pro",
+  "lastRunAt": "2027-01-01T13:24:25.443Z",
+  "lastResult": "published:lenovo-ideapad-slim-3i",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -78,7 +78,8 @@
     "EttdSU4eYLA",
     "C_1VixuyS-4",
     "jsjyRMNYR1E",
-    "NfKc0jm3-jg"
+    "NfKc0jm3-jg",
+    "mgkf03jZQDo"
   ],
   "skipped": [
     {
@@ -173,6 +174,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T13:24:25.443Z",
+      "trigger": "cron",
+      "runId": "53144576513",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "lenovo-ideapad-slim-3i",
+          "productName": "Lenovo IdeaPad Slim 3i",
+          "videoId": "mgkf03jZQDo",
+          "videoDate": "2026-10-03",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T12:24:34.849Z",
       "trigger": "cron",
@@ -1415,34 +1438,6 @@
         }
       ],
       "message": "10 artikel diposting, 1 dilewati"
-    },
-    {
-      "at": "2026-12-30T13:30:08.300Z",
-      "trigger": "workflow_dispatch",
-      "runId": "52760058672",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 1,
-      "articles": [
-        {
-          "slug": "elecom-de-a07",
-          "productName": "Elecom DE-A07",
-          "videoId": "pCqtdb0FZAE",
-          "videoDate": "2026-12-16",
-          "category": "aksesoris",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "hdQg8vBskw4",
-          "title": "JAJAL XPENG LO3 di Bali, Sambil Lihat Terbang Perdana Aridge X3!",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "1 artikel diposting, 1 dilewati"
     }
   ],
   "videos": [

@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T12:24:37.543Z",
+  "lastSyncedAt": "2027-01-01T13:24:28.717Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 73,
+  "totalArticles": 74,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -2609,6 +2609,58 @@
         "Display": "18 inci 4K (3840 x 2400) Mini LED 240 Hz",
         "Battery": "99.9 WHr",
         "OS": "Windows 11"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "lenovo-ideapad-slim-3i",
+      "title": "Review Lenovo IdeaPad Slim 3i: Laptop Intel Terjangkau",
+      "productName": "Lenovo IdeaPad Slim 3i",
+      "brand": "Lenovo",
+      "category": "laptop",
+      "priceIdr": 14299000,
+      "priceLabel": "~Rp 14,3 jt",
+      "score": 8.5,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-10-03",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mgkf03jZQDo",
+      "youtubeTitle": "Kencang? Irit? Uji Perdana Laptop Intel “Wildcat Lake”: Review Lenovo IdeaPad Slim 3i (2026)",
+      "image": "lenovo-ideapad-slim-3i.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Lenovo IdeaPad Slim 3i",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DLenovo%2520IdeaPad%2520Slim%25203i&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_lenovoideapa",
+      "subId": "webapp_jagatreview_laptop_lenovoideapa",
+      "tldr": "Lenovo IdeaPad Slim 3i menawarkan performa mirip Core Ultra dengan harga belasan juta rupiah. Sangat irit baterai dan cocok untuk pekerja maupun pelajar.",
+      "highlights": [
+        "Ditenagai prosesor Intel Core 5 series 3 dengan arsitektur efisien",
+        "Daya tahan baterai sangat irit mencapai belasan jam",
+        "Dilengkapi garansi Accidental Damage Protection (ADP) 2 tahun",
+        "RAM SODIMM DDR5 yang masih bisa di-upgrade",
+        "Mendukung fitur AI NPU dan grafis terintegrasi mumpuni"
+      ],
+      "pros": [
+        "Baterai tahan lama hingga belasan jam untuk produktivitas",
+        "Garansi resmi Lenovo ADP yang melindungi kelalaian pengguna",
+        "Performa kencang dan efisien untuk kelas harga belasan juta"
+      ],
+      "cons": [
+        "Layar belum 100% sRGB sehingga kurang akurat untuk desain profesional",
+        "RAM bawaan varian dasar masih 8 GB single channel",
+        "Kamera masih beresolusi 720p tanpa fitur Windows Studio Effect"
+      ],
+      "buyIf": "Anda mencari laptop kerja atau kuliah berharga belasan juta dengan baterai sangat irit dan garansi perlindungan lengkap.",
+      "skipIf": "Anda membutuhkan layar dengan akurasi warna tinggi untuk kebutuhan color grading atau editing foto profesional.",
+      "specs": {
+        "Prosesor": "Intel Core 5 320",
+        "RAM": "8 GB / 16 GB DDR5 5600 MHz SODIMM",
+        "Storage": "512 GB SSD M.2 NVMe PCIe Gen 4",
+        "Layar": "14 inci IPS (1920 x 1200 piksel)",
+        "Grafis": "Intel Graphics",
+        "Konektivitas": "Wi-Fi 6, Bluetooth 5.3",
+        "Baterai": "50 Wh",
+        "Sistem Operasi": "Windows 11"
       },
       "featured": false,
       "status": "publish"
