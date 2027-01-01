@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T07:23:55.362Z",
+  "lastSyncedAt": "2027-01-01T08:23:57.749Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,8 +26,56 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 68,
+  "totalArticles": 69,
   "articles": [
+    {
+      "slug": "tcl-ai-inverter-freshin-3-0",
+      "title": "Review TCL FreshIn 3.0: AC Inverter Canggih dan Sehat",
+      "productName": "TCL AI Inverter FreshIn 3.0",
+      "brand": "TCL",
+      "category": "aksesoris-wearable",
+      "priceIdr": 8000000,
+      "priceLabel": "~Rp 8 jt",
+      "score": 8.8,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2027-01-01",
+      "youtubeUrl": "https://www.youtube.com/watch?v=LwytUGuNeHw",
+      "youtubeTitle": "Canggih, Irit, dan Bisa Bikin Udara Lebih Sehat - Review AC TCL FreshIN 3.0",
+      "image": "tcl-ai-inverter-freshin-3-0.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: TCL AI Inverter FreshIn 3.0",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DTCL%2520AI%2520Inverter%2520FreshIn%25203.0&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_tclaiinv",
+      "subId": "webapp_jagatreview_aksesoriswearable_tclaiinverte",
+      "tldr": "TCL AI Inverter FreshIn 3.0 adalah AC pintar kelas atas yang menawarkan fitur penjernih udara, kontrol suara Bahasa Indonesia, dan efisiensi daya tinggi.",
+      "highlights": [
+        "Dilengkapi fitur Fresh Air technology dengan sistem filter empat lapisan untuk menyaring partikel PM 2.5 dan polutan.",
+        "Mendukung smart voice control dalam berbagai bahasa termasuk Bahasa Indonesia tanpa koneksi internet.",
+        "Menggunakan teknologi AI Inverter yang terbukti sangat hemat daya untuk penggunaan jangka panjang.",
+        "Memiliki indikator kualitas udara secara real-time pada display unit indoor.",
+        "Fitur self-cleaning ganda untuk unit indoor dan outdoor guna mengurangi frekuensi servis."
+      ],
+      "pros": [
+        "Konsumsi daya sangat efisien terutama dengan mengaktifkan mode AI Eco.",
+        "Fitur lengkap termasuk Gentle Breeze, Turbo mode, dan pengendali jarak jauh via aplikasi.",
+        "Operasional mesin sangat sunyi dan dilengkapi garansi kompresor hingga 10 tahun."
+      ],
+      "cons": [
+        "Lonjakan konsumsi daya sesaat bisa cukup tinggi saat pertama kali dinyalakan.",
+        "Harga jual relatif tinggi untuk kelas kapasitas 1 PK."
+      ],
+      "buyIf": "Anda mencari AC premium kaya fitur modern yang mampu membersihkan udara dan sangat hemat listrik dalam jangka panjang.",
+      "skipIf": "Kapasitas daya listrik rumah Anda terbatas atau memiliki budget ketat untuk sebuah AC standar.",
+      "specs": {
+        "Kapasitas Pendinginan": "9.700 BTU/hour",
+        "Konsumsi Daya": "660 Watt standar (bisa turun hingga 200 Watt)",
+        "Refrigerant": "R32",
+        "Fitur Unggulan": "Fresh Air, Smart Voice Control Bahasa Indonesia, AI Inverter, Self Cleaning",
+        "Garansi": "10 tahun kompresor, 5 tahun spare part"
+      },
+      "featured": false,
+      "status": "publish"
+    },
     {
       "slug": "mediatek-dimensity-9600m",
       "title": "Performa Gahar MediaTek Dimensity 9600M di Smartphone Flagship",

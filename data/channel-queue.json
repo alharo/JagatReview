@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2027-01-01T07:23:52.076Z",
-  "lastResult": "published:lenovo-yoga-tab-plus-gen-2-2026-09",
+  "lastRunAt": "2027-01-01T08:23:55.566Z",
+  "lastResult": "published:tcl-ai-inverter-freshin-3-0",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -73,7 +73,8 @@
     "ITNBLir32Kw",
     "2cPqEnyg2lA",
     "s90XyCbqhF0",
-    "bCb676MMAqE"
+    "bCb676MMAqE",
+    "LwytUGuNeHw"
   ],
   "skipped": [
     {
@@ -153,9 +154,43 @@
       "title": "Indosat Punya Bodyguard Digital? Buat Apa Ya?",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T04:23:50.144Z"
+    },
+    {
+      "videoId": "fZmpSATUiYw",
+      "title": "TECNO Camon 60 Pro Siap Masuk Indonesia!",
+      "reason": "short_video:60s",
+      "at": "2027-01-01T08:23:47.484Z"
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T08:23:55.566Z",
+      "trigger": "cron",
+      "runId": "53112650814",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "tcl-ai-inverter-freshin-3-0",
+          "productName": "TCL AI Inverter FreshIn 3.0",
+          "videoId": "LwytUGuNeHw",
+          "videoDate": "2027-01-01",
+          "category": "aksesoris-wearable",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "fZmpSATUiYw",
+          "title": "TECNO Camon 60 Pro Siap Masuk Indonesia!",
+          "reason": "short_video:60s"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T07:23:52.076Z",
       "trigger": "cron",
@@ -1441,6 +1476,24 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "fZmpSATUiYw",
+      "title": "TECNO Camon 60 Pro Siap Masuk Indonesia!",
+      "publishedAt": "2027-01-01",
+      "publishedText": "",
+      "publishedExact": true,
+      "durationSec": 60,
+      "description": "#jagatreview #tecno #beritateknologi"
+    },
+    {
+      "videoId": "LwytUGuNeHw",
+      "title": "Canggih, Irit, dan Bisa Bikin Udara Lebih Sehat - Review AC TCL FreshIN 3.0",
+      "publishedAt": "2027-01-01",
+      "publishedText": "",
+      "publishedExact": true,
+      "durationSec": null,
+      "description": "Bukan AC biasa! Ini AC TCL yang punya banyak sekali fitur menarik. Ada Fresh Air yang bisa bikin udara lebih bersih. Ada Voice Control dengan Bhs. Indonesia. Pakai Inverter juga supaya bisa hemat daya. Ada apa lagi? Kita akan bahas dalam video review ini!\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nPengujian: Dzaky Alwan\nEditing: Deden Abdul A\n\nTimestamp:\n00:00 Pembukaan\n00:50 TCL AI FreshIN 3.0\n01:18 Paket Penjualan\n01:33 Desain\n03:37 Spesifikasi\n06:28 Penggunaan\n08:30 Pengujian\n13:02 Harga\n13:40 Hal yg Perlu Diperhatikan\n14:24 Poin Menarik\n15:09 Penutup"
+    },
     {
       "videoId": "hXO29uCam1E",
       "title": "Sekencang dan Secanggih Apa MediaTek Dimensity 9600M?",
