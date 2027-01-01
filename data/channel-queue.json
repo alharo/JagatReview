@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2027-01-01T04:23:58.957Z",
-  "lastResult": "published:anker-soundcore-p42i",
+  "lastRunAt": "2027-01-01T05:23:52.918Z",
+  "lastResult": "published:infinix-xpad-30-pro",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -70,7 +70,8 @@
     "TY33B16CWbs",
     "Xyz0tNvLTB0",
     "c19GRGewFwU",
-    "ITNBLir32Kw"
+    "ITNBLir32Kw",
+    "2cPqEnyg2lA"
   ],
   "skipped": [
     {
@@ -153,6 +154,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T05:23:52.918Z",
+      "trigger": "cron",
+      "runId": "53094074578",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "infinix-xpad-30-pro",
+          "productName": "Infinix XPad 30 Pro",
+          "videoId": "2cPqEnyg2lA",
+          "videoDate": "2026-09-15",
+          "category": "tablet-handheld",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T04:23:58.957Z",
       "trigger": "cron",
@@ -2077,11 +2100,11 @@
     {
       "videoId": "2cPqEnyg2lA",
       "title": "Akhirnya Tablet Infinix Pakai XOS Full! Fitur Berlimpah, Layar 11 Inci: Review Infinix XPad 30 Pro",
-      "publishedAt": "2026-10-02",
-      "publishedText": "3 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-15",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1349,
-      "description": ""
+      "description": "The Infinix XPad 30 Pro, priced starting at around 4 million Rupiah, boasts mid-range specifications and the full XOS 16 UI.\nThis is the biggest upgrade over its predecessor, with a wealth of AI features and many other interesting features.\n\nAdditional notes:\nThe 8/128-inch model comes with a keyboard.\nThe 4/128-inch model doesn't.\n\nTimestamp\n00:00 An Interesting Tablet?\n01:07 About the Infinix XPAD 30 Pro\n01:30 Sales Package\n02:07 Design\n03:23 Speakers\n03:34 Display\n04:39 Camera\n04:48 Internal Specifications\n06:20 XOS 16 Features\n12:19 Does it Have Google?\n12:40 Keyboard Case Experience\n13:35 Can You Edit Videos?\n13:59 Does It Have PC-Level WPS Office?\n14:18 Benchmark\n14:46 Gaming and Temperature\n15:53 ​​Camera Test\n17:48 Battery and Charging Test\n18:45 Miscellaneous Tests\n19:20 Price\n19:28 Things to Consider\n20:01 Advantages\n20:36 Conclusion\n\nHost: Dedy Irvan\nScript: Chrissanto Ukardi\nTester: Hashfi\nEditor: Dian Syarifudin"
     },
     {
       "videoId": "s90XyCbqhF0",

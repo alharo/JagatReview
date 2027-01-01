@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T04:24:01.088Z",
+  "lastSyncedAt": "2027-01-01T05:23:56.495Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 65,
+  "totalArticles": 66,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -3270,6 +3270,60 @@
         "Battery Life": "Hingga 12,5 jam (tanpa ANC), total 56 jam dengan case",
         "IP Rating": "IP55 (Earbud saja)",
         "Charging": "USB Type-C dengan fast charging"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "infinix-xpad-30-pro",
+      "title": "Review Infinix XPad 30 Pro: Tablet AI dengan XOS Full",
+      "productName": "Infinix XPad 30 Pro",
+      "brand": "Infinix",
+      "category": "tablet-handheld",
+      "priceIdr": 4599000,
+      "priceLabel": "~Rp 4,6 jt",
+      "score": 8.4,
+      "verdictBadge": "Sangat Layak",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-15",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2cPqEnyg2lA",
+      "youtubeTitle": "Akhirnya Tablet Infinix Pakai XOS Full! Fitur Berlimpah, Layar 11 Inci: Review Infinix XPad 30 Pro",
+      "image": "infinix-xpad-30-pro.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Infinix XPad 30 Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DInfinix%2520XPad%252030%2520Pro&affiliate_id=11366240034&sub_id=webapp_jagatreview_tablethandheld_infinixxpad",
+      "subId": "webapp_jagatreview_tablethandheld_infinixxpad3",
+      "tldr": "Infinix XPad 30 Pro hadir dengan XOS 16 penuh fitur AI, layar 11 inci cemerlang, dan paket penjualan lengkap untuk produktivitas serta hiburan.",
+      "highlights": [
+        "Ditenagai sistem operasi XOS 16 lengkap dengan berbagai fitur asisten berbasis AI.",
+        "Layar 11 inci beresolusi 2.5K dengan dukungan akurasi warna 100 persen sRGB.",
+        "Varian RAM 8 GB sudah termasuk keyboard case dalam paket penjualan.",
+        "Dilengkapi slot MicroSD dan dukungan konektivitas seluler 4G LTE.",
+        "Memiliki fitur Bypass Charging untuk menjaga suhu saat bermain game atau live streaming."
+      ],
+      "pros": [
+        "Desain bodi tipis dan ringan, nyaman untuk mobilitas tinggi.",
+        "Fitur software dan AI melimpah untuk membantu pekerjaan sehari-hari.",
+        "Dukungan resmi Google Mobile Services secara penuh tanpa kendala."
+      ],
+      "cons": [
+        "Koneksi keyboard bluetooth terkadang terputus sendiri saat idle.",
+        "Kecepatan pengisian daya baterai masih tergolong lambat di kelasnya.",
+        "Belum dilengkapi pemindai sidik jari."
+      ],
+      "buyIf": "Anda mencari tablet harian yang ringan, sudah mendukung jaringan seluler 4G, serta membutuhkan fitur AI dan bonus keyboard case untuk produktivitas dasar.",
+      "skipIf": "Anda membutuhkan performa gaming kelas berat yang stabil atau pengisian daya baterai yang sangat cepat.",
+      "specs": {
+        "Display": "11 inci, TFT IPS-quality, 1920 x 1200 piksel, 90 Hz",
+        "SoC": "MediaTek Helio G200",
+        "RAM": "4 GB / 8 GB LPDDR4X",
+        "Storage": "128 GB UFS 2.2",
+        "Kamera Belakang": "8 MP",
+        "Kamera Depan": "5 MP",
+        "Baterai": "8200 mAh, pengisian 18W",
+        "OS": "XOS 16 berbasis Android",
+        "Konektivitas": "4G LTE, Wi-Fi 5, Bluetooth 5",
+        "Fitur Unggulan": "Bypass charging, AI assistant suite, slot MicroSD"
       },
       "featured": false,
       "status": "publish"
