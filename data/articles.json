@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T06:24:00.853Z",
+  "lastSyncedAt": "2027-01-01T07:23:55.362Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 67,
+  "totalArticles": 68,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -3373,6 +3373,54 @@
         "Storage": "256GB SSD",
         "Display": "1200P OLED 100% DCI-P3",
         "Graphics": "Intel UHD Graphics"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "lenovo-yoga-tab-plus-gen-2-2026-09",
+      "title": "Lenovo Yoga Tab Plus Gen 2: Tablet Inovatif AI",
+      "productName": "Lenovo Yoga Tab Plus Gen 2 (2026-09)",
+      "brand": "Lenovo",
+      "category": "tablet-handheld",
+      "priceIdr": 12500000,
+      "priceLabel": "~Rp 12,5 jt",
+      "score": 8.7,
+      "verdictBadge": "Sangat Inovatif",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-11",
+      "youtubeUrl": "https://www.youtube.com/watch?v=bCb676MMAqE",
+      "youtubeTitle": "Nyoba RTX Spark, Laptop Warna-Warni, Tablet Canggih - Lenovo di IFA 2026",
+      "image": "lenovo-yoga-tab-plus-gen-2-2026-09.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Lenovo Yoga Tab Plus Gen 2 (2026-09)",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DLenovo%2520Yoga%2520Tab%2520Plus%2520Gen%25202&affiliate_id=11366240034&sub_id=webapp_jagatreview_tablethandheld_lenovoyogat",
+      "subId": "webapp_jagatreview_tablethandheld_lenovoyogata",
+      "tldr": "Lenovo Yoga Tab Plus Gen 2 hadir dengan fitur AI canggih dan layar fleksibel. Worth it untuk profesional dan kreator konten dengan harga sekitar Rp12,5 juta.",
+      "highlights": [
+        "Ditenagai prosesor MediaTek yang bertenaga untuk multitasking dan produktivitas harian",
+        "Dilengkapi fitur AI canggih seperti gestur pandang mata dan integrasi asisten Qira",
+        "Mendukung stylus interaktif dengan feedback getaran menyerupai kertas asli",
+        "Desain tipis dan ringan yang dapat dilepas pasang dengan mudah dari keyboard dock",
+        "Fitur unik desktop mode dan pencarian berbasis AI langsung dari perangkat"
+      ],
+      "pros": [
+        "Fitur AI yang sangat kaya dan fungsional untuk produktivitas",
+        "Stylus responsif dengan pengalaman menulis yang natural",
+        "Desain portabel yang fleksibel sebagai tablet maupun laptop"
+      ],
+      "cons": [
+        "Pilihan warna yang tersedia terbatas pada varian tertentu",
+        "Ketergantungan ekosistem pada layanan Lenovo Qira"
+      ],
+      "buyIf": "Anda membutuhkan tablet fleksibel dengan fitur AI mutakhir untuk menunjang pekerjaan profesional dan produktivitas harian.",
+      "skipIf": "Anda mencari tablet konvensional dengan harga terjangkau yang hanya digunakan untuk konsumsi media ringan.",
+      "specs": {
+        "Layar": "Resolusi tinggi dengan refresh rate mulus",
+        "Chipset": "MediaTek",
+        "Stylus": "Included dengan haptic feedback",
+        "Fitur AI": "Qira Assistant & Eye Tracking",
+        "Konektivitas": "Wi-Fi dan Bluetooth terbaru"
       },
       "featured": false,
       "status": "publish"
