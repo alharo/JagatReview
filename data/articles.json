@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T03:24:05.809Z",
+  "lastSyncedAt": "2027-01-01T04:24:01.088Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 64,
+  "totalArticles": 65,
   "articles": [
     {
       "slug": "mediatek-dimensity-9600m",
@@ -3219,6 +3219,57 @@
         "Graphics": "Intel Graphics (2 Xe Cores)",
         "NPU": "15-17 Tops",
         "Price Range": "Mulai Rp7 Jutaan"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "anker-soundcore-p42i",
+      "title": "Review Anker Soundcore P42i: TWS ANC dengan Fitur Kesehatan Telinga",
+      "productName": "Anker Soundcore P42i",
+      "brand": "Anker",
+      "category": "aksesoris-wearable",
+      "priceIdr": 1299000,
+      "priceLabel": "~Rp 1,3 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Layak",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-17",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ITNBLir32Kw",
+      "youtubeTitle": "TWS Bisa Jaga Kesehatan Telinga?! - Review Anker Soundcore P42i",
+      "image": "anker-soundcore-p42i.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Anker Soundcore P42i",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F52715997493&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_ankersou",
+      "subId": "webapp_jagatreview_aksesoriswearable_ankersoundco",
+      "tldr": "Anker Soundcore P42i adalah TWS seharga Rp1,2 jutaan yang menawarkan fitur unik penjaga kesehatan telinga, ANC adaptif, dan baterai super awet hingga 56 jam.",
+      "highlights": [
+        "Dilengkapi fitur Hearing Health dan Natural ANC yang diklaim dapat melindungi kesehatan pendengaran.",
+        "Daya tahan baterai diklaim mencapai 12,5 jam non-stop dan total hingga 56 jam dengan charging case.",
+        "Mendukung Bluetooth 6.1 serta codec audio resolusi tinggi LDAC untuk kualitas suara optimal.",
+        "Memiliki sertifikasi ketahanan air IP55, aman terhadap keringat dan cipratan air hujan ringan.",
+        "Dilengkapi dukungan aplikasi Soundcore dengan AI chatbot Anca dan fitur translasi real-time."
+      ],
+      "pros": [
+        "Daya tahan baterai luar biasa awet melampaui klaim awal.",
+        "Fitur kesehatan telinga dan tes pendengaran yang inovatif.",
+        "Respons suara sangat baik terhadap pengaturan equalizer."
+      ],
+      "cons": [
+        "Peredaman mikrofon saat panggilan masih terasa kurang maksimal.",
+        "Preset equalizer bawaan di aplikasi terbilang minim.",
+        "Fitur Natural ANC tingkat tinggi dapat sedikit mengubah karakter suara."
+      ],
+      "buyIf": "Anda mencari TWS kelas 1 jutaan dengan baterai tahan lama dan fitur pelindung kesehatan pendengaran.",
+      "skipIf": "Anda membutuhkan mikrofon kelas atas untuk panggilan di lingkungan sangat bising.",
+      "specs": {
+        "Driver": "11 mm",
+        "Active Noise Cancellation": "Adaptive ANC -55dB & Natural ANC",
+        "Bluetooth": "Versi 6.1",
+        "Audio Codec": "AAC, LDAC",
+        "Battery Life": "Hingga 12,5 jam (tanpa ANC), total 56 jam dengan case",
+        "IP Rating": "IP55 (Earbud saja)",
+        "Charging": "USB Type-C dengan fast charging"
       },
       "featured": false,
       "status": "publish"

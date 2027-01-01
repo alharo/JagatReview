@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2027-01-01T03:24:02.543Z",
-  "lastResult": "published:intel-core-series-3-laptop",
+  "lastRunAt": "2027-01-01T04:23:58.957Z",
+  "lastResult": "published:anker-soundcore-p42i",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -69,7 +69,8 @@
     "KMT23QQhr5Q",
     "TY33B16CWbs",
     "Xyz0tNvLTB0",
-    "c19GRGewFwU"
+    "c19GRGewFwU",
+    "ITNBLir32Kw"
   ],
   "skipped": [
     {
@@ -143,9 +144,43 @@
       "title": "Spek dan Harga Samsung Galaxy Fit 4 Mulai Terungkap",
       "reason": "short_video:60s",
       "at": "2026-12-31T08:23:50.483Z"
+    },
+    {
+      "videoId": "0peTZNDdJgw",
+      "title": "Indosat Punya Bodyguard Digital? Buat Apa Ya?",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T04:23:50.144Z"
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T04:23:58.957Z",
+      "trigger": "cron",
+      "runId": "53087999178",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "anker-soundcore-p42i",
+          "productName": "Anker Soundcore P42i",
+          "videoId": "ITNBLir32Kw",
+          "videoDate": "2026-09-17",
+          "category": "aksesoris-wearable",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "0peTZNDdJgw",
+          "title": "Indosat Punya Bodyguard Digital? Buat Apa Ya?",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T03:24:02.543Z",
       "trigger": "cron",
@@ -2033,11 +2068,11 @@
     {
       "videoId": "ITNBLir32Kw",
       "title": "TWS Bisa Jaga Kesehatan Telinga?! - Review Anker Soundcore P42i",
-      "publishedAt": "2026-10-02",
-      "publishedText": "3 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-17",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1050,
-      "description": ""
+      "description": "The Anker Soundcore P42i features Natural ANC, which is said to help protect your ears while attending concerts. The battery life is also impressive, lasting up to 56 hours. Furthermore, there's a unique feature, Hearing Health, that can help maintain ear health. Connectivity is also modern, with Bluetooth 6.1 and the LDAC codec. Could these be a compelling TWS in its class?\n\nProduct purchase information:\nTiktok shop Anker Soundcore P42i https://vt.tokopedia.com/t/ZS9B6RhTo3...\n\nShopee Anker Soundcore P42i https://id.shp.ee/R8a1RKcH\n\nBliBli Anker Soundcore P42i https://s.blibli.com/GNtk/4mhxncnw\n\nTokopedia Anker Soundcore P42i https://tk.tokopedia.com/ZSV4HdHXq/\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nTesting: Hashfi F\nEditing: Dian Syarifudin\n\nTimestamp:\n00:00 Opening\n00:41 Anker Soundcore P42i\n01:16 Sales Package\n01:31 Design\n03:05 Usage & App Support\n07:43 Quality Sound\n09:37 ANC and Transparency Mode Testing\n12:16 Mic Testing\n14:08 Battery Life\n15:00 Price\n15:29 Things to Note\n16:09 Points of Interest\n16:49 Conclusion"
     },
     {
       "videoId": "2cPqEnyg2lA",
