@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-01T18:24:02.266Z",
-  "lastResult": "published:brodo-ace-series-special-edition",
+  "lastRunAt": "2027-01-01T19:24:32.959Z",
+  "lastResult": "published:haylou-watch-hyper",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -84,7 +84,8 @@
     "tZ8T8KicvV4",
     "pmIKYcRdQ0E",
     "Z4ZiVUt5lLc",
-    "VZjxVfjjg_I"
+    "VZjxVfjjg_I",
+    "zP4If3pS0Zc"
   ],
   "skipped": [
     {
@@ -185,6 +186,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T19:24:32.959Z",
+      "trigger": "cron",
+      "runId": "53187356232",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "haylou-watch-hyper",
+          "productName": "Haylou Watch Hyper",
+          "videoId": "zP4If3pS0Zc",
+          "videoDate": "2026-09-03",
+          "category": "aksesoris-wearable",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T18:24:02.266Z",
       "trigger": "cron",
@@ -1298,28 +1321,6 @@
           "videoId": "IgxBxXfs0fw",
           "videoDate": "2026-11-17",
           "category": "pc-layar",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T17:44:27.170Z",
-      "trigger": "cron",
-      "runId": "52801761433",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "vivo-v80",
-          "productName": "vivo V80",
-          "videoId": "NWID92DnPhY",
-          "videoDate": "2026-11-17",
-          "category": "smartphone",
           "aiModel": "gemini-3.5-flash-lite",
           "affiliateSource": "shopee_search"
         }

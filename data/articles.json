@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T18:24:04.393Z",
+  "lastSyncedAt": "2027-01-01T19:24:35.447Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 79,
+  "totalArticles": 80,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -3724,6 +3724,57 @@
         "Konektivitas": "Wi-Fi 6, Bluetooth 5.4, Thunderbolt 4",
         "Baterai": "70 Wh (tahan hingga 19 jam)",
         "Sistem Operasi": "Windows 11 Home"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "haylou-watch-hyper",
+      "title": "Review Haylou Watch Hyper: Smartwatch Fitur Outdoor Melimpah",
+      "productName": "Haylou Watch Hyper",
+      "brand": "Haylou",
+      "category": "aksesoris-wearable",
+      "priceIdr": 1500000,
+      "priceLabel": "~Rp 1,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-03",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zP4If3pS0Zc",
+      "youtubeTitle": "Review Haylou Watch Hyper - Smartwatch Terjangkau Makin Naik Kelas?!",
+      "image": "haylou-watch-hyper.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Haylou Watch Hyper",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHaylou%2520Watch%2520Hyper&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_haylouwa",
+      "subId": "webapp_jagatreview_aksesoriswearable_haylouwatchh",
+      "tldr": "Haylou Watch Hyper adalah smartwatch 1,5 jutaan yang menawarkan layar AMOLED mulus, dual-band GPS, offline maps, dan baterai tahan lama.",
+      "highlights": [
+        "Layar AMOLED 1,97 inci dengan refresh rate 60 Hz dan brightness hingga 1500 nits.",
+        "Dilengkapi dual-band GPS, offline maps, dan fitur backtracking root untuk aktivitas outdoor.",
+        "Mendukung balas pesan WhatsApp menggunakan quick reply dan voice to text.",
+        "Fitur kesehatan lengkap termasuk Heart Rate Variability (HRV) dan integrasi Google Health Connect.",
+        "Daya tahan baterai impresif hingga 2 minggu tanpa Always-On Display."
+      ],
+      "pros": [
+        "Desain minimalis dan bodi ringan yang nyaman digunakan seharian.",
+        "Fitur olahraga dan outdoor sangat kaya di kelas harga 1,5 jutaan.",
+        "Dapat digunakan untuk telepon via Bluetooth dan terhubung ke Strava."
+      ],
+      "cons": [
+        "Fitur voice-to-text terkadang belum bekerja secara maksimal.",
+        "Panggilan WhatsApp terbatas pada smartphone brand tertentu saja.",
+        "Belum mendukung Wi-Fi, NFC, dan instalasi aplikasi pihak ketiga."
+      ],
+      "buyIf": "Anda mencari smartwatch outdoor terjangkau dengan GPS akurat, offline maps, dan fitur balasan pesan lengkap.",
+      "skipIf": "Anda membutuhkan ekosistem aplikasi pihak ketiga, NFC, atau dukungan telepon WhatsApp di semua jenis HP.",
+      "specs": {
+        "Layar": "AMOLED 1,97 inci, 390 x 450 piksel, 60 Hz, 1500 nits",
+        "Dimensi": "46,7 x 40,6 x 11,5 mm",
+        "Bobot": "28,6 gram (tanpa strap)",
+        "Konektivitas": "Bluetooth 5.3, Dual-band GPS",
+        "Ketahanan Air": "5 ATM",
+        "Baterai": "370 mAh",
+        "Kompatibilitas": "Android & iOS"
       },
       "featured": false,
       "status": "publish"
