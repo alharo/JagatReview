@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-01T11:24:17.200Z",
-  "lastResult": "published:acer-swift-air-14-ai",
+  "lastRunAt": "2027-01-01T12:24:34.849Z",
+  "lastResult": "published:acer-aspire-7-pro",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -77,7 +77,8 @@
     "LwytUGuNeHw",
     "EttdSU4eYLA",
     "C_1VixuyS-4",
-    "jsjyRMNYR1E"
+    "jsjyRMNYR1E",
+    "NfKc0jm3-jg"
   ],
   "skipped": [
     {
@@ -172,6 +173,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T12:24:34.849Z",
+      "trigger": "cron",
+      "runId": "53137939366",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "acer-aspire-7-pro",
+          "productName": "Acer Aspire 7 Pro",
+          "videoId": "NfKc0jm3-jg",
+          "videoDate": "2026-10-03",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T11:24:17.200Z",
       "trigger": "cron",
@@ -1420,140 +1443,6 @@
         }
       ],
       "message": "1 artikel diposting, 1 dilewati"
-    },
-    {
-      "at": "2026-12-30T09:49:35.840Z",
-      "trigger": "local",
-      "runId": "",
-      "batchTarget": 10,
-      "status": "published",
-      "publishedCount": 10,
-      "skippedCount": 6,
-      "articles": [
-        {
-          "slug": "alat-untuk-backup-data-tanpa-takut-ransomware-review-synology-ac",
-          "productName": "Alat Untuk Backup Data Tanpa Takut Ransomware: Review Synology Ac",
-          "videoId": "Aw8t71arevI",
-          "videoDate": "2026-12-30",
-          "category": "midrange",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "review-huawei-matepad-air-z",
-          "productName": "Review HUAWEI MatePad Air Z",
-          "videoId": "VUyt1Dgmbbc",
-          "videoDate": "2026-12-29",
-          "category": "aksesoris",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "apa-itu-nbd-doa-rma-tco-sla-belajar-istilah-dunia-it-korpora",
-          "productName": "Apa itu NBD, DOA, RMA, TCO, SLA? Belajar Istilah Dunia IT Korpora",
-          "videoId": "-Q57q8r-Gqg",
-          "videoDate": "2026-12-26",
-          "category": "midrange",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "desain-mewah-berkelas-dengan-prosesor-baru-review-hp-omnibook",
-          "productName": "Desain Mewah, Berkelas, dengan Prosesor Baru! Review HP Omnibook",
-          "videoId": "QB2DeJjs3pM",
-          "videoDate": "2026-12-25",
-          "category": "midrange",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "asus-zenbook-14-oled",
-          "productName": "ASUS Zenbook 14 OLED",
-          "videoId": "w2z8fAHPWLM",
-          "videoDate": "2026-12-24",
-          "category": "aksesoris",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "oppo-reno17-5g-comes-with-a-new-and-unique",
-          "productName": "OPPO Reno17 5G comes with a new and unique",
-          "videoId": "azNsTZlZdD4",
-          "videoDate": "2026-12-23",
-          "category": "lipat-unik",
-          "aiModel": "deterministic",
-          "affiliateSource": "video_shopee"
-        },
-        {
-          "slug": "awas-kerja-pake-laptop-murah-bisa-bikin-rugi-jutaan-rupiah-feat",
-          "productName": "Awas, Kerja Pake Laptop Murah Bisa Bikin Rugi Jutaan Rupiah! Feat",
-          "videoId": "H4pYDyAHX1A",
-          "videoDate": "2026-12-23",
-          "category": "aksesoris",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "review-asus-gaming-v16",
-          "productName": "Review ASUS Gaming V16",
-          "videoId": "QQJnsdffCpY",
-          "videoDate": "2026-12-21",
-          "category": "aksesoris",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "lenovo-thinkpad-t14-gen-7-amd",
-          "productName": "Lenovo ThinkPad T14 Gen 7 AMD",
-          "videoId": "fgk5-DNZMs4",
-          "videoDate": "2026-12-19",
-          "category": "aksesoris",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "tecno-spark-50s",
-          "productName": "TECNO Spark 50S",
-          "videoId": "xBLTCmonFJs",
-          "videoDate": "2026-12-18",
-          "category": "lipat-unik",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "ObKzi23WTOo",
-          "title": "GoogleBook OS Bakal Hadir di Mini PC?",
-          "reason": "short_video:60s"
-        },
-        {
-          "videoId": "UEmRMpvJl9M",
-          "title": "Hape OPPO Ini Punya Baterai 12.000 mAh!",
-          "reason": "short_video:60s"
-        },
-        {
-          "videoId": "G3EqIpi82vg",
-          "title": "Bluetooth 7 Bisa Buat Streaming Video HD!",
-          "reason": "short_video:60s"
-        },
-        {
-          "videoId": "ScwfZi6Bd_Q",
-          "title": "Hape Ini Punya Airbag, Nggak Perlu Casing!",
-          "reason": "short_video:60s"
-        },
-        {
-          "videoId": "58RadLx0TNw",
-          "title": "Microfilm Kodak Bisa Simpan Data Sampai 500 Tahun!",
-          "reason": "short_video:60s"
-        },
-        {
-          "videoId": "uwgxaFS8yig",
-          "title": "SSD 1 TB Ini Setipis Kartu Kredit, Tapi Harganya 7 Jutaan!",
-          "reason": "short_video:60s"
-        }
-      ],
-      "message": "10 artikel diposting, 6 dilewati"
     }
   ],
   "videos": [
