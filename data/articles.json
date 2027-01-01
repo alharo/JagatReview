@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T15:24:05.449Z",
+  "lastSyncedAt": "2027-01-01T16:24:06.322Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 76,
+  "totalArticles": 77,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -3824,6 +3824,55 @@
         "Baterai": "7200 mAh",
         "Sistem Operasi": "Android 16",
         "Konektivitas": "4G LTE, Wi-Fi 5, Bluetooth 5, USB Type-C, Audio Jack 3.5mm"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "swift-air-14-ai",
+      "title": "Review Swift Air 14 AI: Laptop Tipis Ringan Baterai Awet",
+      "productName": "Swift Air 14 AI",
+      "brand": "Acer",
+      "category": "laptop",
+      "priceIdr": 14999000,
+      "priceLabel": "~Rp 15 jt",
+      "score": 8.8,
+      "verdictBadge": "Sangat Layak Beli",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-08-26",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pmIKYcRdQ0E",
+      "youtubeTitle": "Apa yang Dicari Konsumen Laptop Saat Harga Komponen Naik?",
+      "image": "swift-air-14-ai.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Swift Air 14 AI",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSwift%2520Air%252014%2520AI&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_swiftair14ai",
+      "subId": "webapp_jagatreview_laptop_swiftair14ai",
+      "tldr": "Swift Air 14 AI tawarkan desain bodi tipis berbobot ringan, performa handal berbasis prosesor terbaru, dan baterai tahan lama untuk pelajar serta mahasiswa.",
+      "highlights": [
+        "Ditenagai prosesor Intel Core generasi terbaru yang dilengkapi NPU untuk fitur AI modern",
+        "Bodi sangat tipis dan ringan, terbuat dari material CNC yang solid serta elegan",
+        "Kapasitas baterai besar 70 watt-hour dengan klaim tahan seharian untuk produktivitas",
+        "Layar IPS berkualitas tinggi dengan cakupan warna 100 persen sRGB yang nyaman dipandang",
+        "Dilengkapi garansi resmi panjang selama tiga tahun untuk spare part dan servis"
+      ],
+      "pros": [
+        "Bobot sangat ringan dan mudah dibawa mobilitas tinggi",
+        "Daya tahan baterai sangat impresif untuk kelas laptop tipis",
+        "Tersedia pilihan warna menarik yang cocok untuk anak muda"
+      ],
+      "cons": [
+        "Harga mengalami penyesuaian mengikuti kenaikan komponen global",
+        "Opsi upgrade memori terbatas karena desain bodi yang sangat tipis"
+      ],
+      "buyIf": "Anda membutuhkan laptop tipis dan ringan dengan daya tahan baterai superior untuk kuliah, sekolah, atau bekerja secara mobile.",
+      "skipIf": "Anda membutuhkan performa kelas berat untuk gaming AAA ekstrem atau rendering 3D intensif.",
+      "specs": {
+        "Processor": "Intel Core 5",
+        "RAM": "Hingga 16GB LPDDR5X",
+        "Storage": "SSD NVMe M.2",
+        "Display": "14 inci IPS 100% sRGB",
+        "Battery": "70 Watt-hour",
+        "Weight": "1.29 kg"
       },
       "featured": false,
       "status": "publish"

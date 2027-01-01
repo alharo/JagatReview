@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-01T15:24:02.195Z",
-  "lastResult": "published:advan-v11",
+  "lastRunAt": "2027-01-01T16:24:04.058Z",
+  "lastResult": "published:swift-air-14-ai",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -81,7 +81,8 @@
     "NfKc0jm3-jg",
     "mgkf03jZQDo",
     "eR2WCJ2tmT4",
-    "tZ8T8KicvV4"
+    "tZ8T8KicvV4",
+    "pmIKYcRdQ0E"
   ],
   "skipped": [
     {
@@ -182,6 +183,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T16:24:04.058Z",
+      "trigger": "cron",
+      "runId": "53165436223",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "swift-air-14-ai",
+          "productName": "Swift Air 14 AI",
+          "videoId": "pmIKYcRdQ0E",
+          "videoDate": "2026-08-26",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T15:24:02.195Z",
       "trigger": "cron",
@@ -1301,70 +1324,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T14:32:39.740Z",
-      "trigger": "workflow_dispatch",
-      "runId": "52769604225",
-      "batchTarget": 5,
-      "status": "published",
-      "publishedCount": 5,
-      "skippedCount": 1,
-      "articles": [
-        {
-          "slug": "lenovo-loq-15-ahp11",
-          "productName": "Lenovo LOQ 15 AHP11",
-          "videoId": "SA5jRjtpwl4",
-          "videoDate": "2026-11-27",
-          "category": "midrange",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "lenovo-yoga-tab-plus-gen-2",
-          "productName": "Lenovo Yoga Tab Plus Gen 2",
-          "videoId": "LMMFRmhKYlU",
-          "videoDate": "2026-11-26",
-          "category": "flagship",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        },
-        {
-          "slug": "lenovo-thinkstation-pgx",
-          "productName": "Lenovo ThinkStation PGX",
-          "videoId": "6nqV4zV2jWY",
-          "videoDate": "2026-11-25",
-          "category": "flagship",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "acer-predator-atlas-8",
-          "productName": "Acer Predator Atlas 8",
-          "videoId": "8d_ivYIk8nU",
-          "videoDate": "2026-11-21",
-          "category": "flagship",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        },
-        {
-          "slug": "oppo-find-x10",
-          "productName": "OPPO Find X10",
-          "videoId": "86p-lZtR_VE",
-          "videoDate": "2026-11-20",
-          "category": "flagship",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "DzQ45KL3rFI",
-          "title": "10 Jawaban Polytron - Pembuktian Durabilitas dan Kualitas Kulkas & Mesin Cuci!",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "5 artikel diposting, 1 dilewati"
     }
   ],
   "videos": [
@@ -2199,11 +2158,11 @@
     {
       "videoId": "pmIKYcRdQ0E",
       "title": "Apa yang Dicari Konsumen Laptop Saat Harga Komponen Naik?",
-      "publishedAt": "2026-09-03",
-      "publishedText": "4 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-26",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 3245,
-      "description": ""
+      "description": "Together with Acer, we discuss various laptop demand trends in 2026, the development of gaming laptops and thin & light laptops, the impact of rising component prices, and laptop options for school, college, gaming, and editing. We also briefly discuss the development of AI in the workplace.\n\n#AcerDay2026 #AcerlD #PredatorGamingIndonesia #INTEL\n\nProduct Purchase Information:\nSwift Air 14 AI (OS)\nhttps://s.shopee.co.id/19siE46KF\n\nNew Aspire 7 Pro (OS)\nhttps://s.shopee.co.id/3B6uU7gx3B\n\nTriton 14 AI (AAS)\nhttps://s.shopee.co.id/8AVaRu029r\n\nHelios Neo 16S AI (AAS)\nhttps://s.shopee.co.id/5LBP4oYOIm\n\nHost: Dedy Irvan & Matius John Tirtawirya\nEditor: Nyoman Agil P.S.\n\nTimestamp:\n00:00 Opening\n01:03 What does the industry see consumers looking like in 2026?\n\n02:38 Current laptop trends\n03:32 Developments in laptop performance and design\n05:03 Thin and light laptop trends\n08:08 Changing gaming laptop trends\n10:32 The impact of rising component prices\n12:02 How much have laptop prices increased?\n15:14 Laptop options for school\n19:19 Thin and light laptops for college students\n28:31 Laptop options for college\n33:42 Laptop options for gaming and editing\n39:35 Acer Day 2026 Promo\n48:56 A little talk about AI\n51:28 Continuation of Acer Day 2026 Promo\n53:11 Conclusion"
     },
     {
       "videoId": "Z4ZiVUt5lLc",
