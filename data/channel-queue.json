@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2027-01-01T09:23:56.215Z",
-  "lastResult": "published:huawei-matepad-air-2026",
+  "lastRunAt": "2027-01-01T10:24:08.102Z",
+  "lastResult": "published:xiaomi-pad-8-pro",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -75,7 +75,8 @@
     "s90XyCbqhF0",
     "bCb676MMAqE",
     "LwytUGuNeHw",
-    "EttdSU4eYLA"
+    "EttdSU4eYLA",
+    "C_1VixuyS-4"
   ],
   "skipped": [
     {
@@ -164,6 +165,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T10:24:08.102Z",
+      "trigger": "cron",
+      "runId": "53125176550",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "xiaomi-pad-8-pro",
+          "productName": "Xiaomi Pad 8 Pro",
+          "videoId": "C_1VixuyS-4",
+          "videoDate": "2026-09-09",
+          "category": "tablet-handheld",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T09:23:56.215Z",
       "trigger": "cron",
@@ -2258,11 +2281,11 @@
     {
       "videoId": "C_1VixuyS-4",
       "title": "15 Tablet Pilihan - Rekomendasi Tablet Rp 5 - 10 Jutaan Pertengahan 2026",
-      "publishedAt": "2026-10-02",
-      "publishedText": "3 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-09",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1679,
-      "description": ""
+      "description": "Budget 5-10 million but unsure which tablet is worth it? In this video, we'll give you 15 tablet recommendations in the Rp 5-10 million price range. To avoid regretting your purchase, watch this video until the end!\n\nHost: Chrissanto Ukardi, Dzaky Alwan\nScript: Dzaky Alwan\nEditor: Deden Abdul A\n\nTimestamp\n00:00 Opening\n00:30 Disclaimer\n01:18 Considerations in Choosing a Tablet\n02:35 Expectations in the IDR 5-10 Million Price Range\n03:28 Lenovo Idea Tab\n05:19 Xiaomi Pad 7\n06:08 Samsung Galaxy Tab A11+ 5G\n07:15 Motorola Moto Pad 60 Pro\n09:10 Lenovo Legion Tab\n11:27 Xiaomi Pad 8\n12:54 Lenovo Idea Tab Pro Gen 2\n14:45 iPad 11-inch (A16 Chip)\n16:38 Xiaomi Pad 7 Pro\n17:04 Xiaomi Pad 8 Pro\n21:00 Lenovo Yoga Tab\n23:01 OPPO Pad 5 Matte Display Edition\n23:52 Huawei Matepad Mini\n24:54 Lenovo Tab Plus Gen 2\n26:51 Conclusion"
     },
     {
       "videoId": "dE3ReotqynY",

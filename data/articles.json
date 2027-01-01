@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T09:23:59.480Z",
+  "lastSyncedAt": "2027-01-01T10:24:11.291Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 70,
+  "totalArticles": 71,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -3519,6 +3519,56 @@
         "Battery": "10100 mAh, 66W SuperCharge",
         "OS": "HarmonyOS 4.3",
         "Camera": "Belakang 50 MP, Depan 12 MP"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "xiaomi-pad-8-pro",
+      "title": "Rekomendasi 15 Tablet Terbaik Harga 5 Sampai 10 Jutaan",
+      "productName": "Xiaomi Pad 8 Pro",
+      "brand": "Xiaomi",
+      "category": "tablet-handheld",
+      "priceIdr": 9900000,
+      "priceLabel": "~Rp 9,9 jt",
+      "score": 9,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-09",
+      "youtubeUrl": "https://www.youtube.com/watch?v=C_1VixuyS-4",
+      "youtubeTitle": "15 Tablet Pilihan - Rekomendasi Tablet Rp 5 - 10 Jutaan Pertengahan 2026",
+      "image": "xiaomi-pad-8-pro.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Xiaomi Pad 8 Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DXiaomi%2520Pad%25208%2520Pro&affiliate_id=11366240034&sub_id=webapp_jagatreview_tablethandheld_xiaomipad8p",
+      "subId": "webapp_jagatreview_tablethandheld_xiaomipad8pr",
+      "tldr": "Xiaomi Pad 8 Pro menawarkan performa kelas flagship berkat Snapdragon 8 Elite, layar 144Hz mulus, serta kelengkapan stylus dan keyboard dalam paket penjualan dengan harga kisaran Rp 9,9 jutaan.",
+      "highlights": [
+        "Ditenagai chipset kencang Snapdragon 8 Elite dengan performa kelas atas.",
+        "Layar 11.2 inci beresolusi 3.2K dengan dukungan refresh rate 144Hz dan 100% sRGB.",
+        "Paket penjualan sudah termasuk keyboard case dan stylus untuk produktivitas.",
+        "Konektivitas modern dengan dukungan WiFi 7 dan baterai besar 9200 mAh.",
+        "Pilihan solid untuk pengguna yang mencari tablet Android bertenaga di bawah 10 juta."
+      ],
+      "pros": [
+        "Performa CPU dan GPU sangat kencang untuk gaming maupun multitasking berat.",
+        "Aksesoris penting seperti stylus dan keyboard case sudah langsung didapatkan.",
+        "Kualitas visual layar tajam, responsif, dan nyaman untuk konsumsi multimedia."
+      ],
+      "cons": [
+        "Antarmuka HyperOS masih memiliki batasan dalam jumlah jendela multitasking aktif.",
+        "Penyesuaian warna layar condong ke sRGB membuat sebagian pengguna merasa kurang gonjreng dibanding generasi sebelumnya."
+      ],
+      "buyIf": "Anda mencari tablet Android bertenaga monster dengan kelengkapan aksesoris bawaan lengkap untuk kerja dan gaming.",
+      "skipIf": "Anda lebih menyukai ekosistem Apple iPadOS atau membutuhkan fleksibilitas multitasking window yang sangat bebas tanpa batasan.",
+      "specs": {
+        "Layar": "11.2 inci IPS, 3.2K, 144 Hz",
+        "Chipset": "Snapdragon 8 Elite",
+        "RAM": "8 GB",
+        "Storage": "256 GB UFS",
+        "OS": "Android dengan HyperOS",
+        "Konektivitas": "WiFi 7",
+        "Baterai": "9200 mAh dengan 67W charging"
       },
       "featured": false,
       "status": "publish"
