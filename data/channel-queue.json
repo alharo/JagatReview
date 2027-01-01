@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2026-12-31T10:24:21.295Z",
-  "lastRunAt": "2027-01-01T08:23:55.566Z",
-  "lastResult": "published:tcl-ai-inverter-freshin-3-0",
+  "lastRunAt": "2027-01-01T09:23:56.215Z",
+  "lastResult": "published:huawei-matepad-air-2026",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -74,7 +74,8 @@
     "2cPqEnyg2lA",
     "s90XyCbqhF0",
     "bCb676MMAqE",
-    "LwytUGuNeHw"
+    "LwytUGuNeHw",
+    "EttdSU4eYLA"
   ],
   "skipped": [
     {
@@ -163,6 +164,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T09:23:56.215Z",
+      "trigger": "cron",
+      "runId": "53118864388",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "huawei-matepad-air-2026",
+          "productName": "HUAWEI MatePad Air 2026",
+          "videoId": "EttdSU4eYLA",
+          "videoDate": "2026-09-10",
+          "category": "tablet-handheld",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T08:23:55.566Z",
       "trigger": "cron",
@@ -2226,11 +2249,11 @@
     {
       "videoId": "EttdSU4eYLA",
       "title": "Makin Tipis, Premium, dan Canggih dengan Fitur AI! - HUAWEI MatePad Air (2026)",
-      "publishedAt": "2026-10-02",
-      "publishedText": "3 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-10",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 890,
-      "description": ""
+      "description": "The HUAWEI MatePad Air has finally returned to Indonesia after its last launch in 2023. Now, the series is back in Indonesia with several improvements. It features an OLED PaperMatte Display, a faster processor, a thinner body, and support for increasingly advanced AI features. Curious about its full capabilities? Watch this video!\n\n• Shopee: https://bit.ly/4gF8U28\n• Tokopedia: https://bit.ly/4x6I3SX\n• Blibli: https://s.blibli.com/GNtk/wil0n282\n• Lazada: https://s.lazada.co.id/a.dhJDk\n• V-Mall: https://bit.ly/4xErwXC\n• TikTok: https://bit.ly/465J9U1\n\nHost: Dedy Irvan\nScript: Naufal Ramadhan\nTesting: Ihsanul Ikhwan\nEditor: M. Restu Ardiansyah\n\n00:00 Opening\n00:43 HUAWEI MatePad Air 2026\n01:07 Sales Package\n01:27 Design\n02:47 Display\n03:27 Camera\n05:36 Internal Specifications, Benchmarks, and Gaming\n06:37 Battery\n07:05 Connectivity and Security\n07:23 OS and Features\n10:46 Supporting Accessories\n12:29 Price\n12:41 Things to Consider\n13:16 Interesting Points\n13:51 Conclusion"
     },
     {
       "videoId": "C_1VixuyS-4",
