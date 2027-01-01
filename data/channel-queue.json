@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-01T21:23:52.526Z",
-  "lastResult": "published:rekomendasi-tablet-di-bawah-5-juta",
+  "lastRunAt": "2027-01-01T22:23:54.749Z",
+  "lastResult": "published:brodo-comforto-active",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -87,7 +87,8 @@
     "VZjxVfjjg_I",
     "zP4If3pS0Zc",
     "yTxXmAxi6gA",
-    "m3wASwjj8t8"
+    "m3wASwjj8t8",
+    "ZQYX6WLWYjE"
   ],
   "skipped": [
     {
@@ -188,6 +189,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-01T22:23:54.749Z",
+      "trigger": "cron",
+      "runId": "53208866539",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "brodo-comforto-active",
+          "productName": "Brodo Comforto Active",
+          "videoId": "ZQYX6WLWYjE",
+          "videoDate": "2026-08-16",
+          "category": "aksesoris-wearable",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T21:23:52.526Z",
       "trigger": "cron",
@@ -1301,34 +1324,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T20:24:04.130Z",
-      "trigger": "cron",
-      "runId": "52832932748",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 1,
-      "articles": [
-        {
-          "slug": "iqoo-z11",
-          "productName": "iQOO Z11",
-          "videoId": "ZkDJseDbhOM",
-          "videoDate": "2026-11-12",
-          "category": "smartphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "0NwB0O-wDX0",
-          "title": "JAJAL Kecepatan Internet XL di Sirkuit Mandalika!",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "1 artikel diposting, 1 dilewati"
     }
   ],
   "videos": [
@@ -2217,11 +2212,11 @@
     {
       "videoId": "ZQYX6WLWYjE",
       "title": "Ngejar Meeting?! Coba Loafers Lokal Ini! Review Sepatu BRODO Comforto Active",
-      "publishedAt": "2026-09-03",
-      "publishedText": "4 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-16",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 847,
-      "description": ""
+      "description": "BRODO and many local brands in Indonesia have already created retro-designed hybrid loafers that are cool for hanging out. But what about hybrid loafers that are appropriate for hanging out, even for meetings or other formal events? Only the BRODO Comforto Active can do it! Featuring a soft, preppy-style Nappa Leather upper, supported by BRODO's signature Active midsole with comfortable cushioning for intense activity, the Comforto Active seems to address the urban lifestyle's need for high-level mobility. But what should you look for in these slip-ons? Check out the full review in Shoe Review by Jagat Review!\n\nHost: Dedy & Angga\nEditor: Dian\n\nBRODO Comforto Active\nhttps://s.shopee.co.id/30n1YiWbsR\nhttps://s.shopee.co.id/LmGNpgZ2M\nhttps://s.shopee.co.id/8KoXuY2uBt\nhttps://s.shopee.co.id/6VMtjBnCu1"
     },
     {
       "videoId": "X4zJZXlBl-c",

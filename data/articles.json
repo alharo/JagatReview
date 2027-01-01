@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T21:23:55.702Z",
+  "lastSyncedAt": "2027-01-01T22:23:57.782Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 82,
+  "totalArticles": 83,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -4121,6 +4121,54 @@
         "konektivitas": "Wi-Fi Only & 4G LTE",
         "kapasitas_ram": "4GB hingga 8GB",
         "penyimpanan": "128GB hingga 256GB UFS"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "brodo-comforto-active",
+      "title": "Review Brodo Comforto Active: Loafers Hybrid Nyaman",
+      "productName": "Brodo Comforto Active",
+      "brand": "Brodo",
+      "category": "aksesoris-wearable",
+      "priceIdr": 750000,
+      "priceLabel": "~Rp 750 rb",
+      "score": 8.5,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-08-16",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZQYX6WLWYjE",
+      "youtubeTitle": "Ngejar Meeting?! Coba Loafers Lokal Ini! Review Sepatu BRODO Comforto Active",
+      "image": "brodo-comforto-active.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Brodo Comforto Active",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DBrodo%2520Comforto%2520Active&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_brodocom",
+      "subId": "webapp_jagatreview_aksesoriswearable_brodocomfort",
+      "tldr": "Brodo Comforto Active menghadirkan perpaduan unik upper nappa leather dan midsole empuk ala running shoes, sangat cocok untuk mobilitas urban harian.",
+      "highlights": [
+        "Menggunakan material napa leather yang sangat empuk dan lembut di kaki sejak pemakaian pertama",
+        "Mengadopsi midsole aktif khas Krakatau 2.0 yang memberikan bantalan empuk dan nyaman untuk mobilitas tinggi",
+        "Desain hybrid memadukan gaya sepatu resmi loafers dengan kenyamanan sepatu lari",
+        "Dilengkapi dengan struktur tumit yang mengunci posisi kaki dengan baik saat berjalan",
+        "Tampilan sangat presentable untuk kebutuhan commuting, meeting, maupun acara semi-formal"
+      ],
+      "pros": [
+        "Upper napa leather langsung terasa empuk tanpa membuat kaki lecet di awal pemakaian",
+        "Midsole empuk dan ringan membuat aktivitas jalan kaki seharian terasa nyaman",
+        "Tampilan berkelas yang cocok dipadukan dengan blazer atau gaya pakaian semi-formal"
+      ],
+      "cons": [
+        "Bagian strap atas terasa agak lembek dan kurang kokoh dibanding keseluruhan sepatu",
+        "Material kulit napa cenderung lebih mudah terlihat lecet jika tidak dirawat dengan baik",
+        "Bagian depan terasa sedikit longgar bagi sebagian orang karena tidak menggunakan tali pengunci"
+      ],
+      "buyIf": "Anda membutuhkan sepatu slip-on hybrid yang nyaman untuk berjalan aktif di perkotaan sekaligus tetap rapi saat harus meeting.",
+      "skipIf": "Anda mencari sepatu formal klasik yang kaku atau sepatu khusus lari dengan dukungan stabilitas statis yang tinggi.",
+      "specs": {
+        "Upper Material": "Napa Leather",
+        "Midsole": "Active Midsole Krakatau Tech",
+        "Type": "Slip-on Hybrid Loafers",
+        "Category": "Casual & Commuting Footwear"
       },
       "featured": false,
       "status": "publish"
