@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-02T01:24:03.193Z",
-  "lastResult": "published:msi-cyborg-15",
+  "lastRunAt": "2027-01-02T02:23:58.920Z",
+  "lastResult": "published:axioo-pongo-535",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -91,7 +91,8 @@
     "ZQYX6WLWYjE",
     "X4zJZXlBl-c",
     "8bqymUWpJIw",
-    "31HnJ2Y1UFY"
+    "31HnJ2Y1UFY",
+    "2BHemfsW4Ls"
   ],
   "skipped": [
     {
@@ -192,6 +193,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-02T02:23:58.920Z",
+      "trigger": "cron",
+      "runId": "53235390523",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "axioo-pongo-535",
+          "productName": "Axioo Pongo 535",
+          "videoId": "2BHemfsW4Ls",
+          "videoDate": "2026-08-11",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T01:24:03.193Z",
       "trigger": "cron",
@@ -1305,28 +1328,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T00:24:01.034Z",
-      "trigger": "cron",
-      "runId": "52869946477",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "redmi-17",
-          "productName": "Redmi 17",
-          "videoId": "qOGAyXCaSqw",
-          "videoDate": "2026-11-03",
-          "category": "smartphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2251,11 +2252,11 @@
     {
       "videoId": "2BHemfsW4Ls",
       "title": "Review Axioo Pongo 535: Harga Terjangkau Tapi Sekencang Apa?",
-      "publishedAt": "2026-09-03",
-      "publishedText": "4 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-11",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1160,
-      "description": ""
+      "description": "This affordable gaming laptop from Axioo was released in 2026. It features a 13th Gen Intel Core i5 processor with 8 cores. The discrete GPU is an RTX 3050 4GB with a 75W TGP. It comes with 16GB of dual-channel RAM and is upgradeable. The SSD is a half-gigabyte option, with the option of adding a second SSD. It has a 144Hz IPS display, and of course, it comes with Axioo ADP Extra for 3 years.\n\nProduct purchase information:\nhttps://axiooworld.com/product/pongo-...\n\n#Axioo #AxiooPongo #Intel #Core5 #NVIDIA #RTX3050\n\nHost: Dedy Irvan\nScript: Gatot Tri YUWONO\nTesting: Robinsyah\nEditor: Syarifudin Dian\n\nTimestamp:\n00:00 Opening\n00:51 Axioo Pongo 535\n01:19 Specifications\n02:29 Body\n03:11 Display\n04:07 Camera & Microphone\n05:26 Audio\n05:42 Connectors\n06:06 Keyboard\n06:30 Touchpad\n06:54 Cooling System\n07:08 Performance Aspects\n07:31 Synthetic Performance Test\n08:14 Application Test\n10:48 3DMark Test\n11:02 Test Gaming\n1:06 PM Surface Temperature\n1:26 PM Storage Test\n1:39 PM Battery Test\n1:28 PM Price, Bonuses, and Warranty\n1:18 PM Things to Note\n1:58 PM Points of Interest\n1:45 PM Conclusion & Closing"
     },
     {
       "videoId": "MIYwPwIwfqU",
