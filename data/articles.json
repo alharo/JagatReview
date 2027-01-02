@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T03:23:59.545Z",
+  "lastSyncedAt": "2027-01-02T04:24:34.559Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 88,
+  "totalArticles": 89,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -3809,6 +3809,58 @@
         "Konektivitas": "Wi-Fi 6, Bluetooth 5.4, Thunderbolt 4",
         "Baterai": "70 Wh (tahan hingga 19 jam)",
         "Sistem Operasi": "Windows 11 Home"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "hyperx-omen-16-valorant-edition",
+      "title": "Review HyperX OMEN 16 Valorant Edition: Spesifikasi & Harga",
+      "productName": "HyperX OMEN 16 Valorant Edition",
+      "brand": "HP",
+      "category": "laptop",
+      "priceIdr": 34999000,
+      "priceLabel": "~Rp 35 jt",
+      "score": 8.8,
+      "verdictBadge": "Valorant Edition Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-03",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PFkF-GRhLJU",
+      "youtubeTitle": "Desain Keren, Performa Kenceng, Suhu Super Adem! Review HyperX OMEN 16 Valorant Edition",
+      "image": "hyperx-omen-16-valorant-edition.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: HyperX OMEN 16 Valorant Edition",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHyperX%2520OMEN%252016%2520Valorant%2520Edition&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_hyperxomen16",
+      "affiliateLinks": [],
+      "subId": "webapp_jagatreview_laptop_hyperxomen16",
+      "tldr": "HyperX OMEN 16 Valorant Edition menawarkan performa gaming kelas atas dengan Ryzen 9 dan RTX 5060, cocok untuk penggemar Valorant dan content creator seharga Rp34,9 jutaan.",
+      "highlights": [
+        "Kolaborasi eksklusif dengan tema desain Valorant yang unik dan penuh easter egg",
+        "Ditenagai prosesor AMD Ryzen 9 8940H dan GPU NVIDIA GeForce RTX 5060",
+        "Layar IPS 16 inci beresolusi 2.5K dengan refresh rate 240 Hz dan 100% sRGB",
+        "Sistem pendingin Omen Tempest Cooling yang menjaga suhu tetap sangat adem",
+        "Dilengkapi keyboard dengan polling rate hingga 8.000 Hz"
+      ],
+      "pros": [
+        "Desain bodi sangat khas Valorant dengan warna Valorant Blue yang berani",
+        "Performa CPU dan GPU kencang untuk gaming AAA maupun content creation",
+        "Sistem pendingin sangat efektif dengan suhu operasional yang terjaga dingin"
+      ],
+      "cons": [
+        "Konfigurasi RAM bawaan masih menggunakan single channel",
+        "Daya tahan baterai tergolong singkat dalam penggunaan normal",
+        "Bobot laptop dan charger yang cukup berat saat dibawa bepergian"
+      ],
+      "buyIf": "Anda adalah penggemar berat Valorant yang mencari laptop gaming performa tinggi dengan desain tematik yang unik.",
+      "skipIf": "Anda membutuhkan laptop gaming yang ringan dengan baterai tahan lama untuk mobilitas tinggi.",
+      "specs": {
+        "Processor": "AMD Ryzen 9 8940H",
+        "GPU": "NVIDIA GeForce RTX 5060 Laptop GPU 8GB GDDR7",
+        "RAM": "16GB DDR5 5200 MHz (Single Channel, Upgradable)",
+        "Storage": "512GB SSD NVMe PCIe Gen 4",
+        "Display": "16 inci IPS 2.5K (2560 x 1600), 240 Hz, 100% sRGB",
+        "OS": "Windows 11 Home",
+        "Battery": "83 Whr"
       },
       "featured": false,
       "status": "publish"

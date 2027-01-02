@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-02T03:23:57.419Z",
-  "lastResult": "published:soundcore-space-2",
+  "lastRunAt": "2027-01-02T04:24:31.917Z",
+  "lastResult": "published:hyperx-omen-16-valorant-edition",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -93,7 +93,8 @@
     "8bqymUWpJIw",
     "31HnJ2Y1UFY",
     "2BHemfsW4Ls",
-    "MIYwPwIwfqU"
+    "MIYwPwIwfqU",
+    "PFkF-GRhLJU"
   ],
   "skipped": [
     {
@@ -194,6 +195,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-02T04:24:31.917Z",
+      "trigger": "cron",
+      "runId": "53247744806",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "hyperx-omen-16-valorant-edition",
+          "productName": "HyperX OMEN 16 Valorant Edition",
+          "videoId": "PFkF-GRhLJU",
+          "videoDate": "2026-09-03",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T03:23:57.419Z",
       "trigger": "cron",
@@ -1300,28 +1323,6 @@
           "productName": "Infinix XBOOK 14 Neo",
           "videoId": "oXNxiL4ERNU",
           "videoDate": "2026-10-26",
-          "category": "laptop",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T02:24:11.238Z",
-      "trigger": "cron",
-      "runId": "52885906102",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "hp-omnibook-ultra-14",
-          "productName": "HP OmniBook Ultra 14",
-          "videoId": "0pOvcMHWqCs",
-          "videoDate": "2026-10-28",
           "category": "laptop",
           "aiModel": "gemini-3.5-flash-lite",
           "affiliateSource": "shopee_search"
