@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-02T07:23:58.279Z",
-  "lastResult": "published:sony-bravia-9-mark-ii",
+  "lastRunAt": "2027-01-02T08:24:25.675Z",
+  "lastResult": "published:asus-rog-zephyrus-g16",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -97,7 +97,8 @@
     "PFkF-GRhLJU",
     "BcL6ITwrzw0",
     "cfsgTtlwVz0",
-    "Vg_o_5tEhfM"
+    "Vg_o_5tEhfM",
+    "viDSeTGGGwI"
   ],
   "skipped": [
     {
@@ -201,9 +202,43 @@
       "title": "Data Center dan Layanan Cloud Asli Indonesia! Apa Kelebihannya?",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-02T05:23:50.267Z"
+    },
+    {
+      "videoId": "adkdr0vohgQ",
+      "title": "Motorola Siapkan Moto G88",
+      "reason": "short_video:60s",
+      "at": "2027-01-02T08:23:55.239Z"
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-02T08:24:25.675Z",
+      "trigger": "cron",
+      "runId": "53271804701",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "asus-rog-zephyrus-g16",
+          "productName": "ASUS ROG Zephyrus G16",
+          "videoId": "viDSeTGGGwI",
+          "videoDate": "2027-01-02",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "adkdr0vohgQ",
+          "title": "Motorola Siapkan Moto G88",
+          "reason": "short_video:60s"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-02T07:23:58.279Z",
       "trigger": "cron",
@@ -1323,31 +1358,27 @@
         }
       ],
       "message": "1 artikel diposting, 1 dilewati"
-    },
-    {
-      "at": "2026-12-31T06:24:06.687Z",
-      "trigger": "cron",
-      "runId": "52915422176",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "oraimo-space-buds-2",
-          "productName": "Oraimo Space Buds 2",
-          "videoId": "KqxEcjqp_7c",
-          "videoDate": "2026-10-20",
-          "category": "aksesoris-wearable",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
+    {
+      "videoId": "adkdr0vohgQ",
+      "title": "Motorola Siapkan Moto G88",
+      "publishedAt": "2027-01-02",
+      "publishedText": "",
+      "publishedExact": true,
+      "durationSec": 60,
+      "description": "#jagatreview #motorola #beritateknologi"
+    },
+    {
+      "videoId": "viDSeTGGGwI",
+      "title": "Ringan, Kencang, Laptop Gaming Impian Kami! Review ASUS ROG Zephyrus G16",
+      "publishedAt": "2027-01-02",
+      "publishedText": "",
+      "publishedExact": true,
+      "durationSec": null,
+      "description": "Saatnya upgrade ke ROG Zephyrus G16 dengan GeForce RTX 50 Series untuk pengalaman gaming, kreasi, dan AI yang lebih maksimal di liburan akhir tahun! \n\nLaptop Gaming atau High Performance biasanya selalu tebal dan berat, tapi tidak dengan yang satu ini. Bodinya tipis, bobotnya ringan, tapi performa udah maksimal pas banget untuk opsi upgrade di liburan akhir tahun. \n\nGPU sudah pakai NVIDIA®️ GeForce RTX™️ 5070 Ti Laptop GPU, dan Prosesornya pakai Intel Core Ultra 9 386H, jelas kenceng dipakai buat apapun. RAM langsung 32GB LPDDR5X yang kenceng, dan layarnya pakai Nebula Display HDR yang mewah. Bodi tipis, bobot ringan, tapi tetap powerful! Gaming lebih smooth dengan NVIDIA DLSS, editing video lancar, rendering 3D lebih cepat, hingga menjalankan Local AI langsung di laptop. \n https://rog.asus.com/id/laptops/rog-zephyrus/rog-zephyrus-g16-2026/\n\n#ROGZephyrusG16 #TeamROG #NVIDIA #RTX5070Ti\n\nHost: Dedy Irvan & Rifqi Sulthan\nScript: Rifqi Sulthan\nEditor: Nyoman\nPengujian: Hasfi\n\nTimestamp:\n00:00 - Opening\n02:17 - Spesifikasi Utama\n03:34 - Bodi, Material dan Desain\n04:23 - Dimensi dan Bobot\n04:43 - Display\n06:10 - Kamera, Mikrofon dan Audio\n08:40 - Konektor\n09:16 - Keyboard dan Touchpad\n10:21 - Sistem Keamanan\n10:31 - Sistem Pendingin\n11:00 - Aspek Performa\n11:22 - Konsistensi Performa - Cinebench R23 Stability Test\n12:02 - Pengujian Content Creation\n13:30 - Pengujian AI - ComfyUI\n13:47 - 3DMark Graphics Score\n14:06 - Pengujian Gaming\n17:57 - Pengujian Storage\n18:16 - Pengujian Baterai\n19:04 - Harga, Paket Penjualan dan Garansi\n20:19 - Hal yang Perlu Diperhatikan\n20:38 - Poin Menarik\n22:01 - Kesimpulan"
+    },
     {
       "videoId": "fZmpSATUiYw",
       "title": "TECNO Camon 60 Pro Siap Masuk Indonesia!",

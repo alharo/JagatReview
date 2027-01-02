@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T07:24:01.549Z",
+  "lastSyncedAt": "2027-01-02T08:24:28.283Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,8 +26,60 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 92,
+  "totalArticles": 93,
   "articles": [
+    {
+      "slug": "asus-rog-zephyrus-g16",
+      "title": "Review ASUS ROG Zephyrus G16: Tipis, Ringan, dan Sangat Kencang",
+      "productName": "ASUS ROG Zephyrus G16",
+      "brand": "ASUS",
+      "category": "laptop",
+      "priceIdr": 72999000,
+      "priceLabel": "~Rp 73 jt",
+      "score": 9.2,
+      "verdictBadge": "Laptop Gaming Impian",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2027-01-02",
+      "youtubeUrl": "https://www.youtube.com/watch?v=viDSeTGGGwI",
+      "youtubeTitle": "Ringan, Kencang, Laptop Gaming Impian Kami! Review ASUS ROG Zephyrus G16",
+      "image": "asus-rog-zephyrus-g16.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: ASUS ROG Zephyrus G16",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DASUS%2520ROG%2520Zephyrus%2520G16&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_asusrogzephy",
+      "affiliateLinks": [],
+      "subId": "webapp_jagatreview_laptop_asusrogzephy",
+      "tldr": "ASUS ROG Zephyrus G16 menawarkan performa monster RTX 5070 Ti dalam bodi tipis 1.49 cm dan ringan. Harganya Rp72.999.000, sangat layak untuk gamer dan kreator.",
+      "highlights": [
+        "Ditenagai NVIDIA GeForce RTX 5070 Ti dengan VRAM 12GB dan Intel Core Ultra 9 386H.",
+        "Bodi sangat tipis (1.49 cm) dengan bobot ringan di kelas laptop gaming (1.92 kg).",
+        "Layar ROG Nebula HDR OLED 2.4K 240Hz dengan akurasi warna tinggi.",
+        "Dilengkapi slot M.2 SSD tambahan untuk kemudahan upgrade storage.",
+        "Konektivitas lengkap termasuk full-size SD card reader dan Wi-Fi 7."
+      ],
+      "pros": [
+        "Performa tinggi untuk gaming rata kanan dan content creation berat.",
+        "Desain bodi premium, ramping, dan profesional untuk bekerja.",
+        "Kualitas audio sangat baik dengan 6 buah speaker."
+      ],
+      "cons": [
+        "RAM LPDDR5X bersifat onboard dan tidak dapat di-upgrade.",
+        "Suhu permukaan agak tinggi di area tertentu saat bekerja berat."
+      ],
+      "buyIf": "Anda mencari laptop gaming ultra high-performance yang tetap tipis, ringkas, dan andal untuk content creation profesional.",
+      "skipIf": "Anda memiliki budget terbatas atau membutuhkan laptop dengan RAM yang bisa di-upgrade secara bebas.",
+      "specs": {
+        "GPU": "NVIDIA GeForce RTX 5070 Ti Laptop GPU 12GB GDDR7",
+        "Processor": "Intel Core Ultra 9 386H",
+        "RAM": "32GB LPDDR5X 8533 MHz",
+        "Storage": "1TB SSD NVMe PCIe Gen 4",
+        "Display": "16 inch ROG Nebula HDR OLED 2.5K 240Hz",
+        "OS": "Windows 11 Home",
+        "Weight": "1.92 kg",
+        "Thickness": "1.49 cm"
+      },
+      "featured": false,
+      "status": "publish"
+    },
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
       "title": "Review TCL FreshIn 3.0: AC Inverter Canggih dan Sehat",
