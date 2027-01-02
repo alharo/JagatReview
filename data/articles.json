@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T06:24:01.636Z",
+  "lastSyncedAt": "2027-01-02T07:24:01.549Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 91,
+  "totalArticles": 92,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -4714,6 +4714,58 @@
         "Water Resistance": "5 ATM",
         "GPS": "Built-in",
         "OS": "Zepp OS"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "sony-bravia-9-mark-ii",
+      "title": "Review Sony Bravia 9 Mark II: TV Premium True RGB",
+      "productName": "Sony Bravia 9 Mark II",
+      "brand": "Sony",
+      "category": "pc-layar",
+      "priceIdr": 82999000,
+      "priceLabel": "~Rp 83 jt",
+      "score": 9,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-07-31",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Vg_o_5tEhfM",
+      "youtubeTitle": "Review Sony BRAVIA 9 II - Gambar Super Cemerlang dgn True RGB, Premium, dan Kaya Fitur",
+      "image": "sony-bravia-9-mark-ii.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Sony Bravia 9 Mark II",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520Bravia%25209%2520Mark%2520II&affiliate_id=11366240034&sub_id=webapp_jagatreview_pclayar_sonybravia9m",
+      "affiliateLinks": [],
+      "subId": "webapp_jagatreview_pclayar_sonybravia9m",
+      "tldr": "Sony Bravia 9 Mark II adalah Google TV premium berukuran 85 inci dengan True RGB backlight, menawarkan kualitas gambar sangat cerah, warna otentik, dan audio imersif seharga Rp82.999.000 untuk home theater kelas atas.",
+      "highlights": [
+        "Mengusung teknologi True RGB backlight dengan Master Drive Pro untuk warna yang lebih dalam dan hidup.",
+        "Tingkat kecerahan layar sangat tinggi mencapai ribuan nits berkat Luminance Booster.",
+        "Fitur My Cinema baru yang dirancang khusus untuk menikmati konten film ala bioskop di rumah.",
+        "Mendukung port HDMI 2.1 lengkap dengan fitur gaming modern untuk PlayStation 5 dan PC.",
+        "Sistem audio Acoustic Multi Audio Plus dengan up-firing beam tweeter dan subwoofer bertenaga 80 watt."
+      ],
+      "pros": [
+        "Kualitas tampilan sangat tajam, kontras tinggi, dan warna akurat tanpa terlihat berlebihan.",
+        "Kecerahan layar luar biasa tinggi yang membuat konten HDR tampil sangat cemerlang.",
+        "Pengalaman gaming optimal dengan dukungan VRR, ALLM, dan integrasi mulus untuk PlayStation 5."
+      ],
+      "cons": [
+        "Hanya tersedia dalam ukuran 85 inci di pasar Indonesia.",
+        "Hanya dua dari empat port HDMI yang sudah mendukung standar HDMI 2.1."
+      ],
+      "buyIf": "Anda mencari TV premium berukuran sangat besar untuk membangun home theater modern di rumah atau memaksimalkan pengalaman bermain PlayStation 5.",
+      "skipIf": "Anda memiliki keterbatasan ruang atau anggaran yang lebih pas untuk TV kelas menengah.",
+      "specs": {
+        "Layar": "85 inci 4K UHD (3840 x 2160 piksel)",
+        "Backlight": "True RGB LED dengan Full Array Local Dimming",
+        "Refresh Rate": "Hingga 120 Hz",
+        "HDR": "HDR10, HLG, Dolby Vision",
+        "Audio": "2.2.2 Channel Acoustic Multi Audio Plus (80 Watt)",
+        "Sistem Operasi": "Google TV with Gemini AI",
+        "Konektivitas": "Wi-Fi 6E, Bluetooth 5.3, Ethernet, 2x HDMI 2.1, 2x HDMI 2.0",
+        "Dimensi": "189.2 x 107.6 x 42.2 cm (tanpa stand)"
       },
       "featured": false,
       "status": "publish"

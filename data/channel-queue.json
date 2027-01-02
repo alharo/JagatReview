@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-02T06:23:59.378Z",
-  "lastResult": "published:amazfit-bip-6",
+  "lastRunAt": "2027-01-02T07:23:58.279Z",
+  "lastResult": "published:sony-bravia-9-mark-ii",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -96,7 +96,8 @@
     "MIYwPwIwfqU",
     "PFkF-GRhLJU",
     "BcL6ITwrzw0",
-    "cfsgTtlwVz0"
+    "cfsgTtlwVz0",
+    "Vg_o_5tEhfM"
   ],
   "skipped": [
     {
@@ -203,6 +204,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-02T07:23:58.279Z",
+      "trigger": "cron",
+      "runId": "53265790157",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "sony-bravia-9-mark-ii",
+          "productName": "Sony Bravia 9 Mark II",
+          "videoId": "Vg_o_5tEhfM",
+          "videoDate": "2026-07-31",
+          "category": "pc-layar",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T06:23:59.378Z",
       "trigger": "cron",
@@ -1322,28 +1345,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T05:24:04.892Z",
-      "trigger": "cron",
-      "runId": "52908165048",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "axioo-hype-ai-5-g3",
-          "productName": "Axioo Hype AI 5 G3",
-          "videoId": "Oexgqoxo3ZQ",
-          "videoDate": "2026-10-23",
-          "category": "laptop",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2322,11 +2323,11 @@
     {
       "videoId": "Vg_o_5tEhfM",
       "title": "Review Sony BRAVIA 9 II - Gambar Super Cemerlang dgn True RGB, Premium, dan Kaya Fitur",
-      "publishedAt": "2026-08-04",
-      "publishedText": "5 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-07-31",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1276,
-      "description": ""
+      "description": "Google TV andalan Sony di 2026, BRAVIA 9 Mark II hadir dengan teknologi True RGB. Teknologi ini menghadirkan warna yang lebih kaya dengan tingkat kecerahan tinggi. Sistem audionya juga sudah sangat baik. Salah satu fitur menariknya adalah My Cinema yang memudahkan pengguna menikmati pengalaman menonton ala bioskop di rumah. Buat pengguna PlayStation 5, TV ini juga dibekali berbagai fitur gaming yang siap memaksimalkan pengalaman bermain.\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nPengujian: Dzaky Alwan, Yufianto Gunawan\nEditor: M. Restu Ardiansyah\n\nTimestamp:\n00:00 Pembukaan\n01:00 Sony BRAVIA 9 Mark II\n01:26 Paket Penjualan\n01:47 Desain\n03:36 Spesifikasi\n05:08 Konektor I/O\n05:40 Penggunaan\n08:13 Kualitas Tampilan dan Suara\n15:27 Gaming\n16:47 Konsumsi Daya\n17:55 Harga\n18:12 Hal yg Perlu Diperhatikan\n19:10 Poin Menarik\n20:22 Penutup"
     },
     {
       "videoId": "ybK8FRc6nlw",
