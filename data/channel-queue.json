@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-01T23:23:50.715Z",
-  "lastResult": "published:hp-omnibook-3-14-inci",
+  "lastRunAt": "2027-01-02T00:23:59.085Z",
+  "lastResult": "published:samsung-galaxy-z-fold8-ultra",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -89,7 +89,8 @@
     "yTxXmAxi6gA",
     "m3wASwjj8t8",
     "ZQYX6WLWYjE",
-    "X4zJZXlBl-c"
+    "X4zJZXlBl-c",
+    "8bqymUWpJIw"
   ],
   "skipped": [
     {
@@ -190,6 +191,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-02T00:23:59.085Z",
+      "trigger": "cron",
+      "runId": "53222456047",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "samsung-galaxy-z-fold8-ultra",
+          "productName": "Samsung Galaxy Z Fold8 Ultra",
+          "videoId": "8bqymUWpJIw",
+          "videoDate": "2026-08-13",
+          "category": "smartphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T23:23:50.715Z",
       "trigger": "cron",
@@ -1303,28 +1326,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T22:24:17.357Z",
-      "trigger": "cron",
-      "runId": "52852379578",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "asus-vivobook-s14-s5454ma",
-          "productName": "ASUS Vivobook S14 S5454MA",
-          "videoId": "MloD06S9XN8",
-          "videoDate": "2026-11-05",
-          "category": "laptop",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2231,11 +2232,11 @@
     {
       "videoId": "8bqymUWpJIw",
       "title": "Review Samsung Galaxy Z Fold8 Ultra | Makin Matang dgn Baterai Lbh Besar dan Kamera Baru",
-      "publishedAt": "2026-09-03",
-      "publishedText": "4 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-13",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 2351,
-      "description": ""
+      "description": "The Galaxy Z Fold8 Ultra comes with a new, larger battery, but with a body that's still similar to the Z Fold7. Battery life should also improve. The camera also received a slight update, though we wish it had been more extensive. But does all of this make the Z Fold8 Ultra a unique selling point?\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nTesting: Hashfi F\nCamera: Chrissanto Ukardi\nEditor: M. Restu Ardiansyah\n\nTimestamp:\n00:00 Opening\n00:49 Samsung Galaxy Z Fold8 Ultra\n01:04 Sales Package\n01:26 Design\n04:51 Cover Screen\n05:52 Selfie Camera on Cover Screen\n06:13 Main Screen\n08:33 Selfie Camera on Main Screen\n09:10 Main Camera\n10:11 Specifications\n12:21 Operating System\n14:20 Benchmark Results\n15:48 Gaming Testing\n19:40 Camera Testing\n28:55 Battery Life\n31:10 Miscellaneous Testing\n31:33 Price\n32:18 Things to Note\n35:04 Interesting Points\n37:04 Closing"
     },
     {
       "videoId": "31HnJ2Y1UFY",
