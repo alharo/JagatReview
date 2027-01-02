@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T08:24:28.283Z",
+  "lastSyncedAt": "2027-01-02T09:23:54.281Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 93,
+  "totalArticles": 94,
   "articles": [
     {
       "slug": "asus-rog-zephyrus-g16",
@@ -4818,6 +4818,113 @@
         "Sistem Operasi": "Google TV with Gemini AI",
         "Konektivitas": "Wi-Fi 6E, Bluetooth 5.3, Ethernet, 2x HDMI 2.1, 2x HDMI 2.0",
         "Dimensi": "189.2 x 107.6 x 42.2 cm (tanpa stand)"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "motorola-edge-60-pro",
+      "title": "Rekomendasi Smartphone Terbaik Rp 7-10 Juta",
+      "productName": "Motorola Edge 60 Pro",
+      "brand": "Motorola",
+      "category": "smartphone",
+      "priceIdr": 7100000,
+      "priceLabel": "~Rp 7,1 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-07-30",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ybK8FRc6nlw",
+      "youtubeTitle": "10 Smartphone Kencang, Rekomendasi di Harga Rp 7 - 10 Juta",
+      "image": "motorola-edge-60-pro.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Motorola Edge 60 Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMotorola%2520Edge%252060%2520Pro&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge",
+      "affiliateLinks": [
+        {
+          "label": "Motorola Edge 60 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMotorola%2520Edge%252060%2520Pro&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge_p1",
+          "subId": "webapp_jagatreview_smartphone_motorolaedge_p1"
+        },
+        {
+          "label": "POCO X8 Pro Max",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DPOCO%2520X8%2520Pro%2520Max&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge_p2",
+          "subId": "webapp_jagatreview_smartphone_motorolaedge_p2"
+        },
+        {
+          "label": "Xiaomi 15T",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DXiaomi%252015T&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge_p3",
+          "subId": "webapp_jagatreview_smartphone_motorolaedge_p3"
+        },
+        {
+          "label": "iQOO 15R",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DiQOO%252015R&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge_p4",
+          "subId": "webapp_jagatreview_smartphone_motorolaedge_p4"
+        },
+        {
+          "label": "OPPO Reno15 5G",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DOPPO%2520Reno15%25205G&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge_p5",
+          "subId": "webapp_jagatreview_smartphone_motorolaedge_p5"
+        },
+        {
+          "label": "realme 16 Pro+",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3Drealme%252016%2520Pro%252B&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge_p6",
+          "subId": "webapp_jagatreview_smartphone_motorolaedge_p6"
+        },
+        {
+          "label": "vivo V70 5G",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3Dvivo%2520V70%25205G&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge_p7",
+          "subId": "webapp_jagatreview_smartphone_motorolaedge_p7"
+        },
+        {
+          "label": "Xiaomi 17T",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DXiaomi%252017T&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge_p8",
+          "subId": "webapp_jagatreview_smartphone_motorolaedge_p8"
+        },
+        {
+          "label": "POCO F7 Ultra",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DPOCO%2520F7%2520Ultra&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge_p9",
+          "subId": "webapp_jagatreview_smartphone_motorolaedge_p9"
+        },
+        {
+          "label": "Samsung Galaxy S25 FE",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSamsung%2520Galaxy%2520S25%2520FE&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge_p1",
+          "subId": "webapp_jagatreview_smartphone_motorolaedge_p1"
+        },
+        {
+          "label": "00:13 Insertion by Agres.id",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1274014683%2F41479168257&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_motorolaedge_p1",
+          "subId": "webapp_jagatreview_smartphone_motorolaedge_p1"
+        }
+      ],
+      "subId": "webapp_jagatreview_smartphone_motorolaedge",
+      "tldr": "Motorola Edge 60 Pro menawarkan layar lengkung fleksibel, performa kencang dengan Dimensity 8350, baterai 6000 mAh, dan kamera lengkap di kisaran Rp 7 jutaan.",
+      "highlights": [
+        "Ditenagai chipset MediaTek Dimensity 8350 dengan UFS 4.0",
+        "Baterai besar 6000 mAh dengan daya tahan yang sangat baik",
+        "Kamera lengkap dengan sensor utama dan telephoto beresolusi tinggi",
+        "Sistem operasi bersih dengan fitur yang kaya dan UI nyaman",
+        "Sertifikasi ketahanan IP68 dan IP69 untuk durabilitas maksimal"
+      ],
+      "pros": [
+        "Desain bodi tipis yang elegan dan ringan",
+        "Performa stabil dan manajemen suhu yang baik saat gaming",
+        "Dukungan update OS hingga beberapa tahun ke depan"
+      ],
+      "cons": [
+        "Belum tersedia pelindung layar bawaan untuk layar curve",
+        "Ketersediaan aksesoris pihak ketiga masih terbatas di pasaran"
+      ],
+      "buyIf": "Anda mencari smartphone kelas menengah ke atas yang tipis, performa kencang, baterai besar, dan kamera lengkap.",
+      "skipIf": "Anda membutuhkan ketersediaan aksesoris pelindung layar curve yang melimpah secara instan.",
+      "specs": {
+        "Chipset": "MediaTek Dimensity 8350",
+        "RAM": "12 GB",
+        "Storage": "256 GB",
+        "Baterai": "6000 mAh",
+        "Kamera Belakang": "50 MP Utama + 50 MP Ultrawide + 10 MP Telephoto",
+        "Kamera Depan": "50 MP",
+        "Sertifikasi": "IP68 / IP69"
       },
       "featured": false,
       "status": "publish"

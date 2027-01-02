@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-02T08:24:25.675Z",
-  "lastResult": "published:asus-rog-zephyrus-g16",
+  "lastRunAt": "2027-01-02T09:23:53.389Z",
+  "lastResult": "published:motorola-edge-60-pro",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -98,7 +98,8 @@
     "BcL6ITwrzw0",
     "cfsgTtlwVz0",
     "Vg_o_5tEhfM",
-    "viDSeTGGGwI"
+    "viDSeTGGGwI",
+    "ybK8FRc6nlw"
   ],
   "skipped": [
     {
@@ -208,9 +209,54 @@
       "title": "Motorola Siapkan Moto G88",
       "reason": "short_video:60s",
       "at": "2027-01-02T08:23:55.239Z"
+    },
+    {
+      "videoId": "A_ZV7OXFdFY",
+      "title": "2027 Harus Terima AI!",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-02T09:23:48.122Z"
+    },
+    {
+      "videoId": "BRkUaH3hLow",
+      "title": "2027 Harus Terima AI! 📱",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-02T09:23:48.123Z"
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-02T09:23:53.389Z",
+      "trigger": "cron",
+      "runId": "53277976680",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 2,
+      "articles": [
+        {
+          "slug": "motorola-edge-60-pro",
+          "productName": "Motorola Edge 60 Pro",
+          "videoId": "ybK8FRc6nlw",
+          "videoDate": "2026-07-30",
+          "category": "smartphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "A_ZV7OXFdFY",
+          "title": "2027 Harus Terima AI!",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "BRkUaH3hLow",
+          "title": "2027 Harus Terima AI! 📱",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 2 dilewati"
+    },
     {
       "at": "2027-01-02T08:24:25.675Z",
       "trigger": "cron",
@@ -1330,37 +1376,27 @@
         }
       ],
       "message": "1 artikel diposting, 1 dilewati"
-    },
-    {
-      "at": "2026-12-31T07:24:05.202Z",
-      "trigger": "cron",
-      "runId": "52923032936",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 1,
-      "articles": [
-        {
-          "slug": "samsung-galaxy-a08",
-          "productName": "Samsung Galaxy A08",
-          "videoId": "VrJUsCgb_TY",
-          "videoDate": "2026-10-16",
-          "category": "smartphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "H-aJC1vLvMo",
-          "title": "Intip Teknologi Masa Depan dari NVIDIA: JAJAL RTX Editor's Day 2026 di San Francisco",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "1 artikel diposting, 1 dilewati"
     }
   ],
   "videos": [
+    {
+      "videoId": "A_ZV7OXFdFY",
+      "title": "2027 Harus Terima AI!",
+      "publishedAt": "2027-01-02",
+      "publishedText": "",
+      "publishedExact": true,
+      "durationSec": null,
+      "description": "Selamat datang di Obrolan SeJagat Senin pagi bersama Taufik Nobo dan GadgetApa!. \n\nSetiap hari Senin mulai jam 7 pagi, podcast ini akan menemani TemanJagat menyambut minggu baru dengan semangat dan tawa. Dalam episode yang tayang di YouTube JagatReview, Taufik Nobo dan GadgetApa siap mengambil alih layar dan memberikan kamu pengalaman berbeda dengan obrolan hangat, tips menarik, serta humor segar untuk menghilangkan mood jelek yang sering datang di pagi hari. Jangan lewatkan juga tips-tips bermanfaat di setiap akhir podcast untuk memulai minggu dengan lebih produktif dan positif. \n\nJadikan Senin pagimu lebih bermakna hanya di Obrolan Sejagat!\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/6286787933896704"
+    },
+    {
+      "videoId": "BRkUaH3hLow",
+      "title": "2027 Harus Terima AI! 📱",
+      "publishedAt": "2027-01-02",
+      "publishedText": "",
+      "publishedExact": true,
+      "durationSec": null,
+      "description": "Selamat datang di Obrolan SeJagat Senin pagi bersama Taufik Nobo dan GadgetApa!. \n\nSetiap hari Senin mulai jam 7 pagi, podcast ini akan menemani TemanJagat menyambut minggu baru dengan semangat dan tawa. Dalam episode yang tayang di YouTube JagatReview, Taufik Nobo dan GadgetApa siap mengambil alih layar dan memberikan kamu pengalaman berbeda dengan obrolan hangat, tips menarik, serta humor segar untuk menghilangkan mood jelek yang sering datang di pagi hari. Jangan lewatkan juga tips-tips bermanfaat di setiap akhir podcast untuk memulai minggu dengan lebih produktif dan positif. \n\nJadikan Senin pagimu lebih bermakna hanya di Obrolan Sejagat!\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/6286787933896704"
+    },
     {
       "videoId": "adkdr0vohgQ",
       "title": "Motorola Siapkan Moto G88",
@@ -2363,11 +2399,11 @@
     {
       "videoId": "ybK8FRc6nlw",
       "title": "10 Smartphone Kencang, Rekomendasi di Harga Rp 7 - 10 Juta",
-      "publishedAt": "2026-08-04",
-      "publishedText": "5 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-07-30",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 2468,
-      "description": ""
+      "description": "Cari smartphone kelas atas yang harganya masih wajar untuk apa yang ditawarkan? Nah, kali ini kami hadirkan rekomendasi smartphone Rp 7 - 10 juta! Ada apa saja? Apakah masih menarik?\n\nHost: Dedy Irvan, Chrissanto Ukardi\nScript: Yufianto Gunawan\nEditing: Deden Abdul Azis\nRekomendasi ini disusun oleh Tim Jagat Gadget\n\nTimestamp:\n00:00 Rekomendasi Smartphone Rp 7 - 10 Juta\n00:13 Insertion by Agres.id, https://id.shp.ee/oNw5KJC8\n03:06 Disclaimer\n03:35 Definisi Smartphone Rp 7 - 10 Juta\n04:40 Ekspektasi Smartphone Rp 7 - 10 Juta\n05:45 Alasan tidak ada Samsung Galaxy A57\n06:47 Motorola Edge 60 Pro\n10:17 POCO X8 Pro Max\n13:52 Xiaomi 15T\n16:20 iQOO 15R\n20:22 OPPO Reno15 5G\n22:30 realme 16 Pro+\n25:25 vivo V70 5G\n27:37 Xiaomi 17T\n31:08 POCO F7 Ultra\n34:48 Honorable Mention - Samsung Galaxy S25 FE\n37:21 Closing - Beli Sekarang!"
     },
     {
       "videoId": "uH7HFH3xERk",
