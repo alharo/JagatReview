@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T04:24:34.559Z",
+  "lastSyncedAt": "2027-01-02T05:24:27.787Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 89,
+  "totalArticles": 90,
   "articles": [
     {
       "slug": "tcl-ai-inverter-freshin-3-0",
@@ -4588,6 +4588,57 @@
         "Weight": "262 gram",
         "Microphone": "3 mikrofon dengan sistem noise reduction",
         "Charging": "USB Type-C"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "unerd-x-dochi-reso-d1",
+      "title": "Review UNERD x Dochi Reso D1: Sneakers Lokal Y2K",
+      "productName": "UNERD x Dochi Reso D1",
+      "brand": "UNERD",
+      "category": "aksesoris-wearable",
+      "priceIdr": 449000,
+      "priceLabel": "~Rp 449 rb",
+      "score": 8.2,
+      "verdictBadge": "Layak Dibeli",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-08-02",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BcL6ITwrzw0",
+      "youtubeTitle": "Party Dorks Kumpul! Sneakers Lokal dengan Desain Super Kalcer! Review Sepatu UNERD x Dochi Reso - D1",
+      "image": "unerd-x-dochi-reso-d1.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: UNERD x Dochi Reso D1",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F305818928%2F45560100926&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_unerdxdo",
+      "affiliateLinks": [],
+      "subId": "webapp_jagatreview_aksesoriswearable_unerdxdochir",
+      "tldr": "UNERD x Dochi Reso D1 menawarkan desain Y2K runner yang niat dengan harga Rp449.000, cocok untuk daily beater dan penggemar gaya retro.",
+      "highlights": [
+        "Kolaborasi eksklusif antara UNERD dan musisi Dochi Sadega",
+        "Mengusung bahasa desain semi-retro Y2K runner yang kekinian",
+        "Dilengkapi detail unik pada tali sepatu, logo, dan packaging",
+        "Struktur midsole yang stabil dan nyaman untuk penggunaan harian",
+        "Sirkulasi udara maksimal berkat penggunaan material mesh pada upper"
+      ],
+      "pros": [
+        "Desain kolaborasi yang detail dan berkarakter kuat",
+        "Stabilitas pijakan yang sangat baik untuk berjalan dan berdiri",
+        "Harga terjangkau di kisaran 400 ribuan Rupiah"
+      ],
+      "cons": [
+        "Material suede dan warna terang cukup rentan kotor",
+        "Pilihan ukuran belum mengakomodasi kaki berukuran sangat besar"
+      ],
+      "buyIf": "Anda mencari sneakers lokal berdesain retro Y2K yang stabil dan nyaman untuk jalan-jalan atau penggunaan harian.",
+      "skipIf": "Anda memiliki ukuran kaki yang sangat besar atau mencari sepatu khusus untuk lari jarak jauh.",
+      "specs": {
+        "Brand": "UNERD",
+        "Model": "Dochi Reso D1",
+        "Kategori": "Sneakers / Casual Shoes",
+        "Desain": "Semi-retro Y2K Runner",
+        "Material Upper": "Mesh, Synthetic Suede, Synthetic Leather, TPU",
+        "Insole": "EVA Foam",
+        "Harga": "Rp449.000"
       },
       "featured": false,
       "status": "publish"
