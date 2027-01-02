@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T09:23:54.281Z",
+  "lastSyncedAt": "2027-01-02T10:24:15.614Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 94,
+  "totalArticles": 95,
   "articles": [
     {
       "slug": "asus-rog-zephyrus-g16",
@@ -4925,6 +4925,57 @@
         "Kamera Belakang": "50 MP Utama + 50 MP Ultrawide + 10 MP Telephoto",
         "Kamera Depan": "50 MP",
         "Sertifikasi": "IP68 / IP69"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "lenovo-yoga-slim-7i-ultra-aura-edition",
+      "title": "Review Lenovo Yoga Slim 7i Ultra: Laptop Mewah Ringan",
+      "productName": "Lenovo Yoga Slim 7i Ultra Aura Edition",
+      "brand": "Lenovo",
+      "category": "laptop",
+      "priceIdr": 39999000,
+      "priceLabel": "~Rp 40 jt",
+      "score": 9.2,
+      "verdictBadge": "Laptop Mewah Idaman",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-07-29",
+      "youtubeUrl": "https://www.youtube.com/watch?v=uH7HFH3xERk",
+      "youtubeTitle": "Laptop Mewah Idaman Kami! Review Lenovo Yoga Slim 7i Ultra Aura Edition (14IPH11)",
+      "image": "lenovo-yoga-slim-7i-ultra-aura-edition.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Lenovo Yoga Slim 7i Ultra Aura Edition",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DLenovo%2520Yoga%2520Slim%25207i%2520Ultra%2520Aura%2520Edition&affiliate_id=11366240034&sub_id=webapp_jagatreview_laptop_lenovoyogasl",
+      "affiliateLinks": [],
+      "subId": "webapp_jagatreview_laptop_lenovoyogasl",
+      "tldr": "Lenovo Yoga Slim 7i Ultra Aura Edition menawarkan desain sangat ringan, performa Intel Core Ultra X9 yang kencang, dan baterai tahan lama.",
+      "highlights": [
+        "Bobot sangat ringan di kisaran 960 gram dengan bodi tipis dan material magnesium aluminium alloy.",
+        "Ditenagai prosesor Intel Core Ultra X9 378H dan RAM 32 GB LPDDR5X-9600 yang sangat kencang.",
+        "Layar 14 inci pOLED Pure Sight Pro 2.8K 120Hz dengan cakupan warna 100% DCI-P3.",
+        "Daya tahan baterai sangat impresif mencapai lebih dari 20 jam untuk pemutaran video lokal.",
+        "Paket penjualan lengkap mencakup USB-C Hub, mouse, sleeve, dan garansi 3 tahun plus ADP."
+      ],
+      "pros": [
+        "Desain mewah berbalut yoga coat yang nyaman disentuh dan lolos uji militer.",
+        "Performa stabil dan konsisten untuk multitasking berat, content creation, hingga gaming.",
+        "Fitur AI lengkap dengan NPU bertenaga yang mendukung Copilot Plus PC."
+      ],
+      "cons": [
+        "Kapasitas RAM onboard tidak dapat di-upgrade.",
+        "Port konektivitas hanya mengandalkan Thunderbolt 4."
+      ],
+      "buyIf": "Anda mencari laptop premium berperforma tinggi dengan bobot sangat ringan untuk mobilitas tinggi.",
+      "skipIf": "Anda memerlukan laptop dengan RAM yang dapat di-upgrade atau port konektivitas lengkap tanpa dongle.",
+      "specs": {
+        "Processor": "Intel Core Ultra X9 378H",
+        "Graphics": "Intel Arc B390 GPU",
+        "RAM": "32 GB LPDDR5X-9600",
+        "Storage": "1 TB SSD M.2 NVMe PCIe Gen 4",
+        "Display": "14 inci pOLED 2.8K 120Hz",
+        "Battery": "75 Wh",
+        "OS": "Windows 11 Home"
       },
       "featured": false,
       "status": "publish"

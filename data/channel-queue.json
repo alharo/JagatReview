@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-02T09:23:53.389Z",
-  "lastResult": "published:motorola-edge-60-pro",
+  "lastRunAt": "2027-01-02T10:24:13.513Z",
+  "lastResult": "published:lenovo-yoga-slim-7i-ultra-aura-edition",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -99,7 +99,8 @@
     "cfsgTtlwVz0",
     "Vg_o_5tEhfM",
     "viDSeTGGGwI",
-    "ybK8FRc6nlw"
+    "ybK8FRc6nlw",
+    "uH7HFH3xERk"
   ],
   "skipped": [
     {
@@ -224,6 +225,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-02T10:24:13.513Z",
+      "trigger": "cron",
+      "runId": "53284197470",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "lenovo-yoga-slim-7i-ultra-aura-edition",
+          "productName": "Lenovo Yoga Slim 7i Ultra Aura Edition",
+          "videoId": "uH7HFH3xERk",
+          "videoDate": "2026-07-29",
+          "category": "laptop",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T09:23:53.389Z",
       "trigger": "cron",
@@ -1348,34 +1371,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T08:24:10.815Z",
-      "trigger": "cron",
-      "runId": "52930829053",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 1,
-      "articles": [
-        {
-          "slug": "asus-vivobook-s14-s5408qa",
-          "productName": "ASUS Vivobook S14 S5408QA",
-          "videoId": "Gwiw_ATwU9Q",
-          "videoDate": "2026-12-31",
-          "category": "laptop",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "B9DYbPHNCjM",
-          "title": "Spek dan Harga Samsung Galaxy Fit 4 Mulai Terungkap",
-          "reason": "short_video:60s"
-        }
-      ],
-      "message": "1 artikel diposting, 1 dilewati"
     }
   ],
   "videos": [
@@ -2408,11 +2403,11 @@
     {
       "videoId": "uH7HFH3xERk",
       "title": "Laptop Mewah Idaman Kami! Review Lenovo Yoga Slim 7i Ultra Aura Edition (14IPH11)",
-      "publishedAt": "2026-08-04",
-      "publishedText": "5 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-07-29",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1277,
-      "description": ""
+      "description": "Kalau membahas laptop mewah idaman, apa yang ada di pikiran kalian? Kalau menurut kami sih, laptop yang satu ini beneran pantas disebut Laptop Mewah Idaman. Desain bodinya beneran terasa mewah-premium, bobot super ringan di 960 Gram, dan bodinya juga tipis dan ringkas. Walaupun tipis, performanya gak main-main, karena pakai prosesor Intel® Core™ Ultra X9 378H dengan RAM 32 GB LPDDR5-9600. Integrated Graphics-nya juga super kencang, pakai Intel® Arc™ B390 GPU yang kenceng buat Gaming dan Content Creation. Layarnya premium, pakai panel pOLED 2.8K, 120 Hz, dan sudah 100% DCI-P3. Garansi juga mewah, 3 tahun dengan ADP khas Lenovo.\n\nHost: Dedy Irvan\nScript: Rifqi\nEditor: Deden\n\nTimestamp:\n00:00 - Opening\n01:25 - Spesifikasi Utama\n03:10 - Bodi, Material dan Desain\n04:00 - Dimensi dan Bobot\n04:33 - Display\n06:54 - Kamera, Mikrofon dan Audio\n08:42 - Konektor & Tombol\n09:19 - Keyboard dan Touchpad\n10:30 - Sistem Keamanan\n10:39 - Sistem Pendingin\n11:07 - Aspek Performa\n11:22 - Konsistensi Performa - Cinebench R23\n12:22 - Pengujian Content Creation - 3D Render & Video Editing\n14:06 - AI Image Generation Benchmark - UL Procyon\n14:59 - Pengujian Gaming\n17:00 - Pengujian Storage - CrystalDiskMark\n17:13 - Pengujian Baterai\n18:14 - Harga, Paket Penjualan dan Garansi\n18:54 - Hal yang Perlu Diperhatikan\n19:18 - Poin Menarik\n20:23 - Kesimpulan"
     },
     {
       "videoId": "Mli4YQrnKhA",
