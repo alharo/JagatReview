@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-02T05:24:25.673Z",
-  "lastResult": "published:unerd-x-dochi-reso-d1",
+  "lastRunAt": "2027-01-02T06:23:59.378Z",
+  "lastResult": "published:amazfit-bip-6",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -95,7 +95,8 @@
     "2BHemfsW4Ls",
     "MIYwPwIwfqU",
     "PFkF-GRhLJU",
-    "BcL6ITwrzw0"
+    "BcL6ITwrzw0",
+    "cfsgTtlwVz0"
   ],
   "skipped": [
     {
@@ -202,6 +203,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-02T06:23:59.378Z",
+      "trigger": "cron",
+      "runId": "53259738742",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "amazfit-bip-6",
+          "productName": "Amazfit Bip 6",
+          "videoId": "cfsgTtlwVz0",
+          "videoDate": "2026-08-01",
+          "category": "aksesoris-wearable",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T05:24:25.673Z",
       "trigger": "cron",
@@ -1321,28 +1344,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T04:27:02.421Z",
-      "trigger": "cron",
-      "runId": "52900889255",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "samsung-odyssey-oled-g8-g80sh",
-          "productName": "Samsung Odyssey OLED G8 G80SH",
-          "videoId": "cpZLdYq4gRU",
-          "videoDate": "2026-10-25",
-          "category": "pc-layar",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2312,11 +2313,11 @@
     {
       "videoId": "cfsgTtlwVz0",
       "title": "Rekomendasi Smartband dan Smartwatch Rp 1 - 2 Juta Pertengahan 2026!",
-      "publishedAt": "2026-08-04",
-      "publishedText": "5 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-01",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1408,
-      "description": ""
+      "description": "Setelah video rekomendasi smartwatch/smartband di bawah 1 juta, ternyata banyak nih yang minta untuk bikin juga versi di atas 1 jutanya. Mungkin banyak yang pengen upgrade dari wearable entry level ke level yang lebih serius?. Mungkin juga ada yang mau cari wearable pertama, tapi budget nya langsung 1 juta++?. Nah biar gak bingung kali ini kita bikinin rekomendasinya untuk rentang harga 1 - 2 juta!\n\nHost: Dedy Irvan dan Naufal Ramadhan\nScript: Naufal Ramadhan\nEditing: Syarifudin Dian\n\n00:00 Opening\n00:17 Rekomendasi Smartwatch dan Smartband pertengahan 2026\n02:22 Disclaimer\n02:38 Harapan kami\n04:03 Amazfit BIP 6\n05:51 Amazfit BIP MAX\n06:55 REDMI Watch 6\n08:45 Garmin Forerunner 55\n11:52 HUAWEI Watch Fit 4\n13:02 Amazfit Active 2 Premium\n16:33 Honorable Mention\n16:36 Xiaomi Band 10 Pro\n18:12 Moto Watch\n20:31 HUAWEI Watch Fit 5\n22:20 Penutup dan Kesimpulan"
     },
     {
       "videoId": "Vg_o_5tEhfM",
