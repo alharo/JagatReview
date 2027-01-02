@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-02T02:23:58.920Z",
-  "lastResult": "published:axioo-pongo-535",
+  "lastRunAt": "2027-01-02T03:23:57.419Z",
+  "lastResult": "published:soundcore-space-2",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -92,7 +92,8 @@
     "X4zJZXlBl-c",
     "8bqymUWpJIw",
     "31HnJ2Y1UFY",
-    "2BHemfsW4Ls"
+    "2BHemfsW4Ls",
+    "MIYwPwIwfqU"
   ],
   "skipped": [
     {
@@ -193,6 +194,28 @@
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-02T03:23:57.419Z",
+      "trigger": "cron",
+      "runId": "53241615110",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "soundcore-space-2",
+          "productName": "Soundcore Space 2",
+          "videoId": "MIYwPwIwfqU",
+          "videoDate": "2026-08-10",
+          "category": "aksesoris-wearable",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T02:23:58.920Z",
       "trigger": "cron",
@@ -1306,28 +1329,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T01:29:23.152Z",
-      "trigger": "cron",
-      "runId": "52878206556",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "lenovo-legion-pro-5i-gen-10",
-          "productName": "Lenovo Legion Pro 5i Gen 10",
-          "videoId": "wrmDIMSqw-o",
-          "videoDate": "2026-10-29",
-          "category": "laptop",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2261,11 +2262,11 @@
     {
       "videoId": "MIYwPwIwfqU",
       "title": "Review Soundcore Space 2 | Baterai SUPER Awet, ANC Mantap, Premium dgn Harga Murah",
-      "publishedAt": "2026-09-03",
-      "publishedText": "4 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-10",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1196,
-      "description": ""
+      "description": "Headphone Soundcore Space 2 ini tawarkan daya tahan yang luar biasa, dijanjikan sampai 70 jam! ANC-nya juga diklaim bisa sampai 85%, efektif untuk meredam suara mesin pesawat terbang. Kualitas suaranya potensial berkelas. Kali ini, kita akan bahas headphone menarik ini!\n\nInformasi pembelian produk:\nTokopedia Soundcore Space 2 https://tk.tokopedia.com/ZS4qgSgCh/\n\nShopee Soundcore Space 2 https://s.shopee.co.id/2LXKlRsVb3?sha...\n\nTiktok Shop Soundcore Space 2 https://vt.tokopedia.com/t/ZS9hwjgTqu...\n\nHost: Dedy Irvan\nScript: Yufianto Gunawan\nPengujian: Ihsanul Ikhwan, Yufianto Gunawan\nEditor: Deden Abdul A\n\nTimestamp:\n00:00 Pembukaan\n00:53 Soundcore Space 2\n01:18 Paket Penjualan\n01:36 Desain\n04:27 Penggunaan dan Dukungan Aplikasi\n08:45 Kualitas Suara\n11:11 Noise Cancelling\n12:41 Volume dan Latency\n13:39 Microphone\n15:03 Kenyamanan Penggunaan\n15:27 Daya Tahan Baterai\n16:51 Harga\n17:13 Hal yg Perlu Diperhatikan\n17:48 Poin Menarik\n19:04 Penutup"
     },
     {
       "videoId": "PFkF-GRhLJU",
