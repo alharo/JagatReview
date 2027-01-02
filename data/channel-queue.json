@@ -3,8 +3,8 @@
   "channelHandle": "@JagatReview",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T11:24:08.087Z",
-  "lastRunAt": "2027-01-02T10:24:13.513Z",
-  "lastResult": "published:lenovo-yoga-slim-7i-ultra-aura-edition",
+  "lastRunAt": "2027-01-02T11:23:56.816Z",
+  "lastResult": "published:aerostreet-cortado-loafers",
   "processedIds": [
     "Aw8t71arevI",
     "VUyt1Dgmbbc",
@@ -100,7 +100,8 @@
     "Vg_o_5tEhfM",
     "viDSeTGGGwI",
     "ybK8FRc6nlw",
-    "uH7HFH3xERk"
+    "uH7HFH3xERk",
+    "WIsCyHfi5BI"
   ],
   "skipped": [
     {
@@ -222,9 +223,43 @@
       "title": "2027 Harus Terima AI! 📱",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-02T09:23:48.123Z"
+    },
+    {
+      "videoId": "Mli4YQrnKhA",
+      "title": "JAJAL AC AcerPure Chill di Bali: Bukan Cuma Pendingin!",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-02T11:23:51.513Z"
     }
   ],
   "runLogs": [
+    {
+      "at": "2027-01-02T11:23:56.816Z",
+      "trigger": "cron",
+      "runId": "53290475430",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "aerostreet-cortado-loafers",
+          "productName": "Aerostreet Cortado Loafers",
+          "videoId": "WIsCyHfi5BI",
+          "videoDate": "2026-07-27",
+          "category": "aksesoris-wearable",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "Mli4YQrnKhA",
+          "title": "JAJAL AC AcerPure Chill di Bali: Bukan Cuma Pendingin!",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-02T10:24:13.513Z",
       "trigger": "cron",
@@ -1349,28 +1384,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T09:23:55.777Z",
-      "trigger": "cron",
-      "runId": "52939071951",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "mediatek-dimensity-9600m",
-          "productName": "MediaTek Dimensity 9600M",
-          "videoId": "hXO29uCam1E",
-          "videoDate": "2026-12-31",
-          "category": "smartphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2421,11 +2434,11 @@
     {
       "videoId": "WIsCyHfi5BI",
       "title": "Tampil Rapi Berkelas, Tapi Terjangkau?! Bisa Pakai Ini! Review Sepatu Aerostreet Cortado Loafers",
-      "publishedAt": "2026-08-04",
-      "publishedText": "5 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-07-27",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 814,
-      "description": ""
+      "description": "Aerostreet yang dulu dikenal dengan vulcanized shoes super terjangkau, kini memperluas entri artikelnya dengan menghadirkan loafers bergaya premium dengan harga di bawah pasaran! Lewat Aerostreet Cortado Loafers, Aerostreet seakan coba menawarkan solusi untuk kamu yang ingin berpenampilan rapi, berkelas, namun di harga sangat merakyat. Tapi, apa yang harus ditanggalkan demi harga terjangkau ini? Simak ulasan lengkapnya di Review Sepatu by Jagat Review!\n\nHost: Dedy & Angga\nEditor: Deden\n\nAerostreet Cortado Loafers\nhttps://s.shopee.co.id/20u3C1IILO\nhttps://s.shopee.co.id/4fuoMvljxl\nhttps://s.shopee.co.id/9zwKik5Aht\nhttps://s.shopee.co.id/5Ar4xrwHxH\nhttps://s.shopee.co.id/5q6ll6cMmq\nhttps://s.shopee.co.id/2qTABftwqE\nhttps://s.shopee.co.id/50XelfYqwC"
     },
     {
       "videoId": "FD0YoKcKuVQ",

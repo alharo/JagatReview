@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T10:24:15.614Z",
+  "lastSyncedAt": "2027-01-02T11:24:00.157Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 95,
+  "totalArticles": 96,
   "articles": [
     {
       "slug": "asus-rog-zephyrus-g16",
@@ -4976,6 +4976,57 @@
         "Display": "14 inci pOLED 2.8K 120Hz",
         "Battery": "75 Wh",
         "OS": "Windows 11 Home"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "aerostreet-cortado-loafers",
+      "title": "Review Aerostreet Cortado Loafers: Sepatu Nyaman Harga Merakyat",
+      "productName": "Aerostreet Cortado Loafers",
+      "brand": "Aerostreet",
+      "category": "aksesoris-wearable",
+      "priceIdr": 139000,
+      "priceLabel": "~Rp 139 rb",
+      "score": 8.5,
+      "verdictBadge": "Best Value Loafers",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-07-27",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WIsCyHfi5BI",
+      "youtubeTitle": "Tampil Rapi Berkelas, Tapi Terjangkau?! Bisa Pakai Ini! Review Sepatu Aerostreet Cortado Loafers",
+      "image": "aerostreet-cortado-loafers.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Aerostreet Cortado Loafers",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F177400943%2F52161346218&affiliate_id=11366240034&sub_id=webapp_jagatreview_aksesoriswearable_aerostre",
+      "affiliateLinks": [],
+      "subId": "webapp_jagatreview_aksesoriswearable_aerostreetco",
+      "tldr": "Aerostreet Cortado Loafers menawarkan gaya semi-formal yang rapi dan fleksibel dengan harga di bawah Rp200.000, sangat worth it untuk kaum mendang-mending.",
+      "highlights": [
+        "Harga sangat terjangkau di bawah Rp200.000",
+        "Desain loafers semi-formal yang cocok untuk meeting maupun nongkrong",
+        "Konstruksi upper bahan tekstil berasa nubak dengan jahitan depan yang rapi",
+        "Bagian midsol dan sol bawah sangat fleksibel dan empuk saat dipakai",
+        "Tersedia dalam beberapa pilihan warna menarik seperti cokelat dan biru tua"
+      ],
+      "pros": [
+        "Harga sangat ramah di kantong dengan kualitas jahitan yang rapi",
+        "Sangat fleksibel dan nyaman langsung dipakai sebagai slip-on tanpa kaku",
+        "Sol bawah tidak licin dan menggunakan pola grip yang terinspirasi sepatu klasik"
+      ],
+      "cons": [
+        "Bukan material kulit asli sehingga kesan mewah ada batasnya",
+        "Pilihan ukuran terbatas hanya sampai ukuran 44",
+        "Bahan mudah berkerut seiring pemakaian"
+      ],
+      "buyIf": "Kamu mencari sepatu loafers harian yang murah, nyaman, dan fleksibel untuk acara santai hingga semi-formal.",
+      "skipIf": "Kamu mencari sepatu loafers material kulit asli dengan daya tahan dan kemewahan tingkat tinggi.",
+      "specs": {
+        "Brand": "Aerostreet",
+        "Model": "Cortado Loafers",
+        "Kategori": "Loafers",
+        "Bahan Upper": "Tekstil Nubak",
+        "Kisaran Harga": "Rp139.000 - Rp209.000",
+        "Pilihan Ukuran": "39 - 44"
       },
       "featured": false,
       "status": "publish"
