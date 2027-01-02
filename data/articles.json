@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T11:24:00.157Z",
+  "lastSyncedAt": "2027-01-02T12:24:28.171Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Gadget Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 96,
+  "totalArticles": 97,
   "articles": [
     {
       "slug": "asus-rog-zephyrus-g16",
@@ -5027,6 +5027,58 @@
         "Bahan Upper": "Tekstil Nubak",
         "Kisaran Harga": "Rp139.000 - Rp209.000",
         "Pilihan Ukuran": "39 - 44"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "tecno-pova-8-5g",
+      "title": "Review Tecno Pova 8 5G: Baterai Jumbo 8000 mAh dan Layar 144Hz",
+      "productName": "Tecno Pova 8 5G",
+      "brand": "Tecno",
+      "category": "smartphone",
+      "priceIdr": 3999000,
+      "priceLabel": "~Rp 4 jt",
+      "score": 8.2,
+      "verdictBadge": "Baterai Raksasa",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-07-26",
+      "youtubeUrl": "https://www.youtube.com/watch?v=FD0YoKcKuVQ",
+      "youtubeTitle": "Review TECNO POVA 8 5G - Tetap Mantap Untuk Standar Tahun 2026!",
+      "image": "tecno-pova-8-5g.webp",
+      "imageAlt": "Thumbnail video YouTube JagatReview: Tecno Pova 8 5G",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DTecno%2520Pova%25208%25205G&affiliate_id=11366240034&sub_id=webapp_jagatreview_smartphone_tecnopova85g",
+      "affiliateLinks": [],
+      "subId": "webapp_jagatreview_smartphone_tecnopova85g",
+      "tldr": "Tecno Pova 8 5G menawarkan baterai jumbo 8000 mAh dan layar 144Hz dengan harga mulai Rp3.999.000, cocok untuk pengguna yang mengutamakan daya tahan.",
+      "highlights": [
+        "Kapasitas baterai raksasa 8000 mAh dengan pengisian daya 45 watt",
+        "Layar IPS 6,76 inci beresolusi Full HD+ dengan refresh rate adaptif hingga 144 Hz",
+        "Ditenagai chipset MediaTek Dimensity 7100 yang mendukung konektivitas 5G",
+        "Desain bodi futuristik dengan fitur Alive Matrix Display yang interaktif",
+        "Sistem operasi HiOS 16 berbasis Android dengan fitur AI dan bebas iklan"
+      ],
+      "pros": [
+        "Daya tahan baterai sangat impresif dan lebih irit dari pendahulunya",
+        "Paket penjualan lengkap termasuk charger, case, dan pelindung layar",
+        "Sensor gyroscope hardware sudah tersedia dan berfungsi sangat baik"
+      ],
+      "cons": [
+        "Speaker masih menggunakan konfigurasi mono",
+        "Perekaman video belum mendukung stabilisasi EIS di atas resolusi 1080p 30fps"
+      ],
+      "buyIf": "Anda mencari smartphone dengan baterai super besar dan performa stabil untuk penggunaan seharian penuh.",
+      "skipIf": "Anda membutuhkan kualitas speaker stereo atau kemampuan perekaman video kamera yang profesional.",
+      "specs": {
+        "Layar": "IPS 6,76 inci Full HD+, 144 Hz",
+        "Chipset": "MediaTek Dimensity 7100 5G",
+        "RAM": "6 GB / 8 GB LPDDR5X",
+        "Storage": "128 GB / 256 GB UFS 2.2",
+        "Kamera Belakang": "50 MP utama sensor Sony LYT-600 + kamera bonus",
+        "Kamera Depan": "13 MP",
+        "Baterai": "8000 mAh, 45W charging",
+        "Sistem Operasi": "HiOS 16 berbasis Android"
       },
       "featured": false,
       "status": "publish"
